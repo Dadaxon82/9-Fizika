@@ -1,0 +1,53 @@
+Umumiy fizika — interaktiv ovozli elektron darslik
+© 2026 Meliqo‘ziyev D.J.
+
+1. Darslik mazmuni — CC BY-NC-SA 4.0
+
+   2- va 3-bandlarda sanalmagan barcha fayllar: ma’ruza, laboratoriya,
+   mustaqil ta’lim va lug‘at matnlari (jumladan gen/lec_*.py, gen/labs_*.py,
+   gen/lab_intro.py, gen/other.py va gen/tours.py dagi matnlar), barcha HTML
+   sahifalar (koinot-modellari.html, optika-modellari.html va
+   yadro-modellari.html ham), img/hero-lab.webp, img/favicon.svg va ovoz
+   fayllari (audio/) Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+   International (CC BY-NC-SA 4.0) litsenziyasi asosida tarqatiladi:
+
+     https://creativecommons.org/licenses/by-nc-sa/4.0/
+     Rasmiy matni: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+   Shartlari: muallifni ko‘rsatish (BY), faqat notijorat maqsadda foydalanish
+   (NC), o‘zgartirilgan nusxani shu litsenziyada tarqatish (SA).
+
+2. Dastur kodi — MIT
+
+   gen/build.py, gen/common.py, gen/alifbo.py hamda js/, css/, tools/ va
+   .github/ papkalaridagi kod MIT litsenziyasi asosida tarqatiladi.
+   To‘liq matni: LICENSE-CODE.
+
+3. Uchinchi tomon fayllari — o‘z litsenziyalarida qoladi
+
+   - vendor/katex/   KaTeX, MIT (vendor/katex/LICENSE)
+   - vendor/three/   Three.js r128, MIT (vendor/three/LICENSE)
+   - vendor/fonts/   Inter, Figtree, JetBrains Mono va STIX Two Text
+                     shriftlari, SIL Open Font License 1.1
+                     (vendor/fonts/LICENSE-*.txt)
+   - img/textures/   Yer va Oy teksturalari, three.js r128
+                     (examples/textures/planets), MIT (img/textures/MANBA.txt)
+
+4. Istisno
+
+   Muallif surati (img/muallif.webp) litsenziyaga kirmaydi — barcha huquqlar
+   himoyalangan.
+
+----------------------------------------------------------------------------
+English summary
+
+Umumiy fizika (General Physics), an interactive e-textbook.
+© 2026 Meliqo‘ziyev D.J.
+
+- Textbook content (texts, all HTML pages, img/hero-lab.webp,
+  img/favicon.svg, audio/ and every file not listed below): CC BY-NC-SA 4.0,
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Code (gen/build.py, gen/common.py, gen/alifbo.py, js/, css/, tools/,
+  .github/): MIT License, see LICENSE-CODE.
+- Third-party files (vendor/, img/textures/) keep their own licenses.
+- The author's photo (img/muallif.webp) is not licensed; all rights reserved.
