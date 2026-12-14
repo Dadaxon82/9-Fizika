@@ -9,8 +9,8 @@ NAV = [
     ("annotatsiya.html", "Darslik haqida"),
     ("index.html#mavzular", "Mavzular"),
     ("index.html#laboratoriya", "Laboratoriya"),
+    ("index.html#diagnostika", "Testlar"),
     ("annotatsiya.html#standartlar", "Xalqaro talablar"),
-    ("index.html#model", "O‘quv modeli"),
     ("index.html#muallif", "Muallif"),
 ]
 
@@ -52,8 +52,9 @@ def header(active=""):
 """
 
 
-def footer():
+def footer(sims=False):
     return f"""<footer class="footer"><div class="container">{SITE} — interaktiv elektron darslik · Umumiy o‘rta ta’lim maktablarining 9-sinfi uchun · © 2026 · Muallif: <a href="index.html#muallif">{AUTHOR}</a> · Litsenziya: <a rel="license noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></div></footer>
+{'<script src="js/sims.js?v=' + V + '" defer></script>' if sims else ''}
 <script src="js/app.js?v={V}" defer></script>
 </body></html>
 """
@@ -99,3 +100,11 @@ def card_link(href, badge, title, text):
 # Hali yozilmagan bo'limlar uchun belgi
 def todo(what):
     return f'<div class="callout info"><b>Tayyorlanmoqda</b>{what}</div>'
+
+
+def quiz(items, qid):
+    out = []
+    for i, (qs, opts, a, ex) in enumerate(items):
+        o = "".join(f'<label><input type="radio" name="{qid}-{i}" value="{j}"> <span>{"ABCD"[j]}) {t}</span></label>' for j, t in enumerate(opts))
+        out.append(f'<div class="q" data-a="{a}"><p>{i+1}. {qs}</p>{o}<div class="fb">To‘g‘ri javob: <b>{"ABCD"[a]}</b>. {ex}</div></div>')
+    return f'<div class="quiz">{"".join(out)}<div class="actions"><button class="primary" type="button" data-check>Tekshirish</button><button class="secondary" type="button" data-reset-quiz>Qayta boshlash</button></div><div class="quiz-result" aria-live="polite"></div></div>'
