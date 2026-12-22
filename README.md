@@ -21,50 +21,32 @@ Bu nashr rasmiy sertifikat yoki xalqaro dasturga to‘liq muvofiqlik xulosasiga 
 | `oqituvchi.html`, `annotatsiya.html`, `minnatdorlik.html` | o‘qituvchiga, darslik haqida, mualliflar |
 | `mavzu1.html` … `mavzu70.html`, `chorak1.html` … `chorak4.html`, `*-modellari.html` | avvalgi 70 darslik nashr, manzillari o‘zgarmagan (`MIGRATSIYA.csv`) |
 
-## Qayta yig‘ish
+## Tahrirlash
 
-Python 3.10 yoki yangiroq; qo‘shimcha kutubxona kerak emas. HTML fayllarni qo‘lda tahrirlamang.
+Saytning manbasi HTML fayllarning o‘zi: sahifa matnini to‘g‘ridan-to‘g‘ri shu yerda tahrirlang. Yig‘ish bosqichi yo‘q.
+
+- Matn elementida `data-i="kod"` bo‘lsa, ruscha va inglizcha tarjimasi `js/til/*.ru.js` va `js/til/*.en.js` da shu kod bilan turadi. Matn o‘zgarsa, uchalasini ham yangilang.
+- Bitta masala mavzu sahifasida ham, `masalalar.html` da ham bor: ikkalasini birga o‘zgartiring.
+- To‘g‘ri javob `data-ans='[[son, "birlik"]]'`, ruxsat etilgan nisbiy farq `data-tol` da.
+- JS yoki CSS o‘zgarsa, sahifalardagi `?v=` raqamini oshiring, aks holda brauzer eski nusxani ko‘rsatadi.
+
+Har o‘zgarishdan keyin ichki havola, langar va resurslarni tekshiring:
 
 ```bash
-python3 -W error gen/build.py .     # sahifalar, tarjima fayllari va CSV jadvallar (taxminan 35 soniya)
-python3 tools/check_pages.py .      # ichki havola, langar va resurslar
+python3 tools/check_pages.py .
 ```
 
-To‘liq sinov (Node.js, Playwright va Chrome kerak):
-
-```bash
-export PLAYWRIGHT=/yo‘l/node_modules/playwright CHROME=/usr/bin/google-chrome
-python3 tools/check_pages.py . && node tools/sinov.js && node tools/ekran.js
-```
-
-- `tools/sinov.js`: 33 sahna va 8 zichlik sahnasining nazorat hisoblari, javob tekshirgich, bo‘limlar tartibi, mashq rejimi. Natijasi `gen/model_sinov.json` ga yoziladi, keyingi yig‘ishda `MODELLAR.csv` ga o‘tadi.
-- `tools/ekran.js`: 6 ta kenglik, uch til, yorug‘ va qorong‘i ko‘rinish, klaviatura, saqlash, WebGLsiz ishlash. Sayt `/9-Fizika/` yo‘li ostidagi lokal serverda sinaladi.
-
-## Manba tuzilishi
+## Dastur tuzilishi
 
 | Joy | Nima |
 |---|---|
-| `gen/kitob9/`, `gen/kitobdan.py` | kitob mazmuni va undan mavzu yasash |
-| `gen/daftar9/`, `gen/daftar_veb.py` | mashq daftari topshiriqlari |
-| `gen/yechim.py` | 8 bosqichli yechimlar |
-| `gen/qosh/`, `gen/qosh.py`, `gen/mavzu_x.py` | testlar, mashqdagi yashirin kattaliklar, qo‘shimcha matnlar |
-| `gen/modellar9.py` | sahnalarning qonuni, cheklovi va nazorat misoli |
 | `js/lab3d.js`, `js/sahna.js` | 3D dvigatel va sahnalar |
 | `js/model-zichlik.js` | zichlik moduli |
-| `gen/alifbo.py` | yangi o‘zbek yozuviga (ö, ğ, ş, ç) o‘tkazish |
+| `js/darslik9.js`, `js/mashq.js` | javob tekshirgich, birliklar, testlar, natija |
+| `js/f7.js`, `js/alifbo.js` | til, ovoz, yangi o‘zbek yozuvi (ö, ğ, ş, ç) |
+| `js/eski-*.js`, `js/sims.js`, `css/eski-darslik.css` | avvalgi 70 darslik nashr |
 
-`gen/` ichida javoblar bor. O‘quvchiga beriladigan ZIP nusxada `gen/` yo‘q.
-
-## Tarjima
-
-Tarjima tashqi xizmatsiz, `gen/tarjima/*.tsv` fayllaridan olinadi («o‘zbekcha TAB ruscha TAB inglizcha»). Yangi matn qo‘shilganda:
-
-```bash
-python3 gen/tarjima_chiqar.py chiqar ''            # tarjimasiz birliklar: «raqam TAB matn»
-python3 gen/tarjima_chiqar.py qosh FAYL 10-yangi   # «raqam|ruscha|inglizcha» satrlarini tekshirib qo‘shadi
-```
-
-`gen/tarjima/navbat.json` ni o‘chirmang: raqamlar shu yerda turadi.
+Avvalgi nashrning Python generatori (`gen/`) olib tashlandi: u yangi sahifalarni eski nashr bilan almashtirib yuborardi. Kerak bo‘lsa, git tarixida turibdi.
 
 ## Litsenziya
 

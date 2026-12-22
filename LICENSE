@@ -4,10 +4,8 @@
 1. Darslik mazmuni — CC BY-NC-SA 4.0
 
    2- va 3-bandlarda sanalmagan barcha fayllar: ma’ruza, laboratoriya,
-   mustaqil ta’lim va lug‘at matnlari (jumladan gen/lec_*.py, gen/labs_*.py,
-   gen/lab_intro.py, gen/other.py va gen/tours.py dagi matnlar), barcha HTML
-   sahifalar (koinot-modellari.html, optika-modellari.html va
-   yadro-modellari.html ham), img/hero-lab.webp, img/favicon.svg va ovoz
+   mustaqil ta’lim va lug‘at matnlari, barcha HTML sahifalar
+   (*-modellari.html ham), js/til/ dagi tarjimalar, img/hero-lab.webp, img/favicon.svg va ovoz
    fayllari (audio/) Creative Commons Attribution-NonCommercial-ShareAlike 4.0
    International (CC BY-NC-SA 4.0) litsenziyasi asosida tarqatiladi:
 
@@ -19,8 +17,7 @@
 
 2. Dastur kodi — MIT
 
-   gen/build.py, gen/common.py, gen/alifbo.py hamda js/, css/, tools/ va
-   .github/ papkalaridagi kod MIT litsenziyasi asosida tarqatiladi.
+   js/ (js/til/ dan tashqari), css/ va tools/ papkalaridagi kod MIT litsenziyasi asosida tarqatiladi.
    To‘liq matni: LICENSE-CODE.
 
 3. Uchinchi tomon fayllari — o‘z litsenziyalarida qoladi
@@ -30,8 +27,6 @@
    - vendor/fonts/   Inter, Figtree, JetBrains Mono va STIX Two Text
                      shriftlari, SIL Open Font License 1.1
                      (vendor/fonts/LICENSE-*.txt)
-   - img/textures/   Yer va Oy teksturalari, three.js r128
-                     (examples/textures/planets), MIT (img/textures/MANBA.txt)
 
 4. Istisno
 
@@ -41,13 +36,12 @@
 ----------------------------------------------------------------------------
 English summary
 
-Umumiy fizika (General Physics), an interactive e-textbook.
+Fizika 9 (Physics, Grade 9), an interactive e-textbook.
 © 2026 Meliqo‘ziyev D.J.
 
-- Textbook content (texts, all HTML pages, img/hero-lab.webp,
+- Textbook content (texts, all HTML pages, js/til/ translations, img/hero-lab.webp,
   img/favicon.svg, audio/ and every file not listed below): CC BY-NC-SA 4.0,
   https://creativecommons.org/licenses/by-nc-sa/4.0/
-- Code (gen/build.py, gen/common.py, gen/alifbo.py, js/, css/, tools/,
-  .github/): MIT License, see LICENSE-CODE.
-- Third-party files (vendor/, img/textures/) keep their own licenses.
+- Code (js/ except js/til/, css/, tools/): MIT License, see LICENSE-CODE.
+- Third-party files (vendor/) keep their own licenses.
 - The author's photo (img/muallif.webp) is not licensed; all rights reserved.

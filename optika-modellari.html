@@ -550,15 +550,15 @@ defStation({id:'linza',num:'01',name:'Yupqa linzada tasvir yasash',pos:OP(1),
   // masofalar
   const Pd=this.Pd,yd=-(a+4);Pd.begin();
   if(this.dims){const c1=0xffe7b0,c2=0x9fd8ff,tick=(x,y,c)=>Pd.seg(V3(x,y-1.1,0),V3(x,y+1.1,0),c,.85);
-   Pd.seg(V3(-d,yd,0),V3(0,yd,0),c1,.85);tick(-d,yd,c1);tick(0,yd,c1);setSpriteText(this.lD,'d = '+fmt(d,1)+' sm');this.lD.position.set(-d/2,yd-2.4,0);this.lD.visible=true;
-   if(isFinite(dp)&&Math.abs(dp)<98){const y2=yd-5.5;Pd.seg(V3(0,y2,0),V3(dp,y2,0),c2,.85);tick(0,y2,c2);tick(dp,y2,c2);setSpriteText(this.lD2,'d′ = '+fmt(dp,1)+' sm');this.lD2.position.set(dp/2,y2-2.4,0);this.lD2.visible=true;}else this.lD2.visible=false;
+   Pd.seg(V3(-d,yd,0),V3(0,yd,0),c1,.85);tick(-d,yd,c1);tick(0,yd,c1);setSpriteText(this.lD,'d = '+fmt(d,1)+' cm');this.lD.position.set(-d/2,yd-2.4,0);this.lD.visible=true;
+   if(isFinite(dp)&&Math.abs(dp)<98){const y2=yd-5.5;Pd.seg(V3(0,y2,0),V3(dp,y2,0),c2,.85);tick(0,y2,c2);tick(dp,y2,c2);setSpriteText(this.lD2,'d′ = '+fmt(dp,1)+' cm');this.lD2.position.set(dp/2,y2-2.4,0);this.lD2.visible=true;}else this.lD2.visible=false;
   }else this.lD.visible=this.lD2.visible=false;
   Pd.end();
   const kind=!isFinite(dp)?'Tasvir yo‘q: nurlar parallel chiqadi':(dp>0?'Haqiqiy, teskari, ':'Mavhum, to‘g‘ri, ')+(Math.abs(Math.abs(G)-1)<.005?'buyumga teng':Math.abs(G)>1?'kattalashgan':'kichraygan');
   setSpriteText(this.lImg,kind+(far&&isFinite(dp)?' (sahnadan tashqarida)':''));
   if(showImg)this.lImg.position.set(dp,Math.max(hp,0)+4.5,0);else this.lImg.position.set(34,30,0);
-  setTxt('lDv',fmt(d,1)+' sm');setTxt('lHv',fmt(h,1)+' sm');setTxt('lFv',fmt(F,1)+' sm');const sl=$('#lD');if(sl&&+sl.value!==d)sl.value=d;
-  setTxt('lDp',isFinite(dp)?fmt(dp,1)+' sm':'∞');setTxt('lG',isFinite(G)?fmt(G,2):'∞');setTxt('lHp',isFinite(hp)?fmt(hp,1)+' sm':'∞');setTxt('lPw',fmtS(100/F,2)+' dptr');
+  setTxt('lDv',fmt(d,1)+' cm');setTxt('lHv',fmt(h,1)+' cm');setTxt('lFv',fmt(F,1)+' cm');const sl=$('#lD');if(sl&&+sl.value!==d)sl.value=d;
+  setTxt('lDp',isFinite(dp)?fmt(dp,1)+' cm':'∞');setTxt('lG',isFinite(G)?fmt(G,2):'∞');setTxt('lHp',isFinite(hp)?fmt(hp,1)+' cm':'∞');setTxt('lPw',fmtS(100/F,2)+' dptr');
   const st=$('#lSt');if(st){st.className='state '+(isFinite(dp)&&dp>0?'ok':'warn');setTxt('lSt',kind);}
   const T=$('#lTab');if(T){const r=d/Math.abs(F),key=F<0?'':Math.abs(r-2)<.02?'2':Math.abs(r-1)<.02?'1':r>2?'3':r>1?'1.5':'0.5';T.querySelectorAll('tr.clickable').forEach(tr=>tr.classList.toggle('hl',tr.dataset.k===key));}
  },
@@ -577,7 +577,7 @@ defStation({id:'linza',num:'01',name:'Yupqa linzada tasvir yasash',pos:OP(1),
 <tr class="clickable" data-k="3"><td>d &gt; 2F</td><td>F &lt; d′ &lt; 2F</td><td>haqiqiy, teskari, kichraygan (fotoapparat, ko‘z)</td></tr>
 <tr class="clickable" data-k="2"><td>d = 2F</td><td>d′ = 2F</td><td>haqiqiy, teskari, teng</td></tr>
 <tr class="clickable" data-k="1.5"><td>F &lt; d &lt; 2F</td><td>d′ &gt; 2F</td><td>haqiqiy, teskari, kattalashgan (proyektor)</td></tr>
-<tr class="clickable" data-k="1"><td>d = F</td><td>∞</td><td>tasvir yo‘q — nurlar parallel (projektor)</td></tr>
+<tr class="clickable" data-k="1"><td>d = F</td><td>∞</td><td>tasvir yo‘q — nurlar parallel (proyektor)</td></tr>
 <tr class="clickable" data-k="0.5"><td>d &lt; F</td><td>d′ &lt; 0</td><td>mavhum, to‘g‘ri, kattalashgan (lupa)</td></tr></table>
 <div class="note">Qatorni bosing — buyum shu holatga o‘tadi. Sochuvchi linzada tasvir doim mavhum, to‘g‘ri va kichraygan.</div></div>
 <div class="fbox">1/d + 1/d′ = 1/F &nbsp;·&nbsp; Γ = h′/h = −d′/d</div>`;},
@@ -652,10 +652,10 @@ defStation({id:'formula',num:'02',name:'Linza formulasi: egrilik va sindirish ko
   const typ=this.typeName(),conv=D>1e-4?'yig‘uvchi':D<-1e-4?'sochuvchi':'optik kuchi nolga teng';setSpriteText(this.lT,typ);this.lT.position.set(0,-a-4.6,0);
   setTxt('mC1v',fmt(this.c1,2)+' m⁻¹');setTxt('mC2v',fmt(this.c2,2)+' m⁻¹');setTxt('mN2v',fmt(this.n2,2));
   [['mC1',this.c1],['mC2',this.c2],['mN2',this.n2]].forEach(([id,v])=>{const e=$('#'+id);if(e&&Math.abs(+e.value-v)>1e-6)e.value=v;});
-  const Rs=c=>Math.abs(c)<1e-9?'∞':fmt(100/c,1)+' sm';setTxt('mR1',Rs(this.c1));setTxt('mR2',Rs(this.c2));
-  setTxt('mD',fmtS(D,2)+' dptr');setTxt('mF',isFinite(F)?fmt(F,1)+' sm':'∞');
+  const Rs=c=>Math.abs(c)<1e-9?'∞':fmt(100/c,1)+' cm';setTxt('mR1',Rs(this.c1));setTxt('mR2',Rs(this.c2));
+  setTxt('mD',fmtS(D,2)+' dptr');setTxt('mF',isFinite(F)?fmt(F,1)+' cm':'∞');
   const st=$('#mSt');if(st){st.className='state '+(D>1e-4?'ok':D<-1e-4?'warn':'bad');setTxt('mSt',typ[0].toUpperCase()+typ.slice(1)+' linza — '+conv);}
-  const xs=t=>t&&isFinite(t.xc)?fmt(t.xc,1)+' sm':'—';
+  const xs=t=>t&&isFinite(t.xc)?fmt(t.xc,1)+' cm':'—';
   setHTML('mAb',D>1e-4?'O‘qqa yaqin nurlar o‘qni linza markazidan <b>'+xs(par)+'</b>, chekka nurlar <b>'+xs(mar)+'</b> masofada kesib o‘tadi — sferik aberratsiya.':D<-1e-4?'Chiqqan nurlar davomi o‘qni '+xs(par)+' da kesadi — mavhum fokus.':'');
  },
  panel(){return `<div class="kicker">02 · Linza formulasi</div><h2>Linzaning optik kuchi nimaga bog‘liq?</h2>
@@ -673,7 +673,7 @@ defStation({id:'formula',num:'02',name:'Linza formulasi: egrilik va sindirish ko
 <div class="ro"><span>Optik kuch D</span><b id="mD">—</b></div><div class="ro"><span>Fokus masofasi F</span><b id="mF">—</b></div></div>
 <div class="state" id="mSt"></div><div class="note" id="mAb"></div>
 <div class="fbox">D = 1/F = (n₂/n₁ − 1)(1/R₁ + 1/R₂)</div>
-<div class="card"><h4>Bilib oling</h4><ul><li>Rasmdagi misol: R₁ = 30 sm, R₂ = 263 sm, n₂ = 1,6, havoda → D = 0,6·(3,33 + 0,38) ≈ 2,23 dptr, F ≈ 0,45 m.</li>
+<div class="card"><h4>Bilib oling</h4><ul><li>Rasmdagi misol: R₁ = 30 cm, R₂ = 263 cm, n₂ = 1,6, havoda → D = 0,6·(3,33 + 0,38) ≈ 2,23 dptr, F ≈ 0,45 m.</li>
 <li>Linzani suvga botirsangiz n₂/n₁ − 1 kamayadi va linza kuchsizlanadi; n₂ &lt; n₁ bo‘lsa, qavariq linza sochuvchiga aylanadi (suvdagi havo pufagi kabi).</li>
 <li>Chekka nurlar o‘qqa yaqin nurlarga qaraganda linzaga yaqinroq kesishadi — <b>sferik aberratsiya</b>; egrilik katta bo‘lganda u yaqqol ko‘rinadi.</li></ul></div>`;},
  bind(){const up=()=>{this.dirty=true;},snap=v=>Math.abs(v)<.08?0:v;
@@ -760,15 +760,15 @@ defStation({id:'skamya',num:'03',name:'Optik skam’ya: buyum, linza va ekran',p
   const P=this.P;P.begin();[1,-1].forEach(sn=>{const O=V3(xo,h,0),Lp=V3(xl,sn*aL,0),Sp=V3(xs,Zs*h+sn*aL*q,0);P.seg(O,Lp,0xffcf5a,.85,{arrow:.5});P.seg(Lp,Sp,0xffcf5a,.85,{arrow:.5});});P.end();
   const Pd=this.Pd,yd=-12.5;Pd.begin();const tick=(x,c)=>Pd.seg(V3(x,yd-1,0),V3(x,yd+1,0),c,.85);
   Pd.seg(V3(xo,yd,0),V3(xl,yd,0),0xffe7b0,.85);tick(xo,0xffe7b0);tick(xl,0xffe7b0);Pd.seg(V3(xl,yd-.01,0),V3(xs,yd-.01,0),0x9fd8ff,.85);tick(xs,0x9fd8ff);Pd.end();
-  setSpriteText(this.lD,'d = '+fmt(d,1)+' sm');this.lD.position.set((xo+xl)/2,yd+2.3,0);setSpriteText(this.lS,'s = '+fmt(s,1)+' sm');this.lS.position.set((xl+xs)/2,yd+2.3,0);
+  setSpriteText(this.lD,'d = '+fmt(d,1)+' cm');this.lD.position.set((xo+xl)/2,yd+2.3,0);setSpriteText(this.lS,'s = '+fmt(s,1)+' cm');this.lS.position.set((xl+xs)/2,yd+2.3,0);
   this.paintScreen(Zs,rho);
   const ok=isFinite(dp)&&dp>0,sharp=ok&&rho<.12,near=ok&&rho<.7;this.frameM.color.setHex(sharp?0x2fd48a:0x3a404c);
   [['bPo',this.po],['bPl',this.pl],['bPs',this.ps],['bF',this.F],['bH',this.h]].forEach(([id,v])=>{const e=$('#'+id);if(e&&Math.abs(+e.value-v)>1e-6)e.value=v;});
-  setTxt('bPov',fmt(this.po,1)+' sm');setTxt('bPlv',fmt(this.pl,1)+' sm');setTxt('bPsv',fmt(this.ps,1)+' sm');setTxt('bFv',fmt(F,1)+' sm');setTxt('bHv',fmt(h,1)+' sm');
-  const U=this.unknown;setTxt('bD',fmt(d,1)+' sm');setTxt('bS',fmt(s,1)+' sm');
-  setTxt('bDp',U?'?':ok?fmt(dp,1)+' sm':(isFinite(dp)?fmt(dp,1)+' sm (mavhum)':'∞'));setTxt('bG',U?'?':isFinite(G)?fmt(G,2)+' · h′ = '+fmt(G*h,1)+' sm':'∞');
+  setTxt('bPov',fmt(this.po,1)+' cm');setTxt('bPlv',fmt(this.pl,1)+' cm');setTxt('bPsv',fmt(this.ps,1)+' cm');setTxt('bFv',fmt(F,1)+' cm');setTxt('bHv',fmt(h,1)+' cm');
+  const U=this.unknown;setTxt('bD',fmt(d,1)+' cm');setTxt('bS',fmt(s,1)+' cm');
+  setTxt('bDp',U?'?':ok?fmt(dp,1)+' cm':(isFinite(dp)?fmt(dp,1)+' cm (mavhum)':'∞'));setTxt('bG',U?'?':isFinite(G)?fmt(G,2)+' · h′ = '+fmt(G*h,1)+' cm':'∞');
   const st=$('#bSt');if(st){st.className='state '+(sharp?'ok':near?'warn':'bad');
-   setTxt('bSt',sharp?'Tasvir aniq! Ekran linzadan d′ = '+fmt(s,1)+' sm masofada':ok?(near?'Tasvir biroz xira — ekranni ':'Tasvir xira — ekranni ')+(s<dp?'linzadan uzoqlashtiring':'linzaga yaqinlashtiring'):'d ≤ F: haqiqiy tasvir yo‘q, ekranda faqat yorug‘ dog‘');}
+   setTxt('bSt',sharp?'Tasvir aniq! Ekran linzadan d′ = '+fmt(s,1)+' cm masofada':ok?(near?'Tasvir biroz xira — ekranni ':'Tasvir xira — ekranni ')+(s<dp?'linzadan uzoqlashtiring':'linzaga yaqinlashtiring'):'d ≤ F: haqiqiy tasvir yo‘q, ekranda faqat yorug‘ dog‘');}
  },
  uiU(){const U=this.unknown,e=id=>$('#'+id);if(!e('bAsk'))return;e('bFbox').style.display=U?'none':'';e('bAuto').style.display=U?'none':'';e('bAsk').style.display=U?'block':'none';if(!U){e('bRes').style.display='none';}},
  panel(){return `<div class="kicker">03 · Optik skam’ya</div><h2>Optik skam’ya: buyum, linza va ekran</h2>
@@ -786,7 +786,7 @@ defStation({id:'skamya',num:'03',name:'Optik skam’ya: buyum, linza va ekran',p
 <h4 style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:12px 0 6px">Ekrandagi tasvir</h4><canvas class="plot" id="bView"></canvas>
 <div class="card"><h4>Topshiriq: noma’lum linza</h4><p style="margin:4px 0 8px;font-size:12.5px">Linzaning fokus masofasi yashiriladi. Ekranda aniq tasvir hosil qiling, d va d′ ni lineykadan o‘qing va F = d·d′/(d + d′) ni hisoblang.</p>
 <button class="btn gold wide" id="bRnd">🎲 Noma’lum linza</button>
-<div id="bAsk" style="display:none;margin-top:8px"><div class="row"><span style="font-size:13px">F =</span><input class="num" type="text" inputmode="decimal" id="bGuess"><span style="font-size:13px">sm</span><button class="btn green" id="bChk">Tekshirish</button></div>
+<div id="bAsk" style="display:none;margin-top:8px"><div class="row"><span style="font-size:13px">F =</span><input class="num" type="text" inputmode="decimal" id="bGuess"><span style="font-size:13px">cm</span><button class="btn green" id="bChk">Tekshirish</button></div>
 <div class="state" id="bRes" style="display:none"></div><button class="btn wide" id="bShow">Javobni ko‘rsatish</button></div></div>
 <div class="fbox">1/d + 1/d′ = 1/F &nbsp;·&nbsp; Γ = h′/h = −d′/d</div>`;},
  bind(){const up=()=>{this.dirty=true;};
@@ -795,12 +795,12 @@ defStation({id:'skamya',num:'03',name:'Optik skam’ya: buyum, linza va ekran',p
   bindRange('bPs',this.ps,v=>{this.ps=clamp(v,this.pl+3,100);up();});
   bindRange('bF',this.F,v=>{this.F=v;up();});bindRange('bH',this.h,v=>{this.h=v;up();});
   $('#bAuto').onclick=()=>{const d=this.pl-this.po;if(d<=this.F+.01){toast('d ≤ F: haqiqiy tasvir hosil bo‘lmaydi — buyumni linzadan uzoqlashtiring');return;}const dp=d*this.F/(d-this.F);
-   if(this.pl+dp>100){toast('Aniq tasvir lineykadan tashqarida (d′ = '+fmt(dp,1)+' sm). Buyumni linzadan uzoqlashtiring.');return;}this.ps=Math.round((this.pl+dp)*10)/10;up();};
+   if(this.pl+dp>100){toast('Aniq tasvir lineykadan tashqarida (d′ = '+fmt(dp,1)+' cm). Buyumni linzadan uzoqlashtiring.');return;}this.ps=Math.round((this.pl+dp)*10)/10;up();};
   $('#bRnd').onclick=()=>{const L=[8,9,10,11,12,14,16,18,20,22,24];let f;do{f=L[Math.floor(Math.random()*L.length)];}while(f===this.F);this.F=f;this.unknown=true;$('#bGuess').value='';this.uiU();up();toast('Linza almashtirildi: fokus masofasi noma’lum');};
   $('#bChk').onclick=()=>{const v=parseFloat(String($('#bGuess').value).replace(',','.')),r=$('#bRes');r.style.display='block';
    if(!isFinite(v)||v<=0){r.className='state bad';setTxt('bRes','Son kiriting (masalan, 12,5)');return;}const err=Math.abs(v-this.F)/this.F;
-   r.className='state '+(err<=.05?'ok':'bad');setTxt('bRes',err<=.05?'To‘g‘ri! F = '+fmt(this.F,1)+' sm':'Hali emas: d va d′ ni aniqroq o‘lchang (farq '+fmt(err*100,0)+' %)');};
-  $('#bShow').onclick=()=>{toast('Linzaning fokus masofasi: F = '+fmt(this.F,1)+' sm',3500);this.unknown=false;this.uiU();up();};
+   r.className='state '+(err<=.05?'ok':'bad');setTxt('bRes',err<=.05?'To‘g‘ri! F = '+fmt(this.F,1)+' cm':'Hali emas: d va d′ ni aniqroq o‘lchang (farq '+fmt(err*100,0)+' %)');};
+  $('#bShow').onclick=()=>{toast('Linzaning fokus masofasi: F = '+fmt(this.F,1)+' cm',3500);this.unknown=false;this.uiU();up();};
   this.cvs=setupCanvas($('#bView'),170);this.uiU();up();}
 });
 
@@ -881,7 +881,7 @@ defStation({id:'koz',num:'04',name:'Ko‘z va ko‘zoynak',pos:OP(4),
   const ft=x=>{const d=x-xR;return !isFinite(d)?'—':Math.abs(d)<.03?'to‘r pardada':fmt(Math.abs(d),2)+' mm '+(d<0?'oldida':'orqasida');};
   setTxt('eFoc',cyl?'↕ '+ft(tv.xF)+' · ↔ '+ft(th.xF):ft(tv.xF));
   const V=eyeFar(dP,kx),du=Math.abs(V)<1e-3?Infinity:-1/V;
-  setTxt('eFar',!isFinite(du)?'∞ (cheksizlikda)':du>0?fmt(du*100,0)+' sm oldida':'mavhum: '+fmt(-du*100,0)+' sm orqada');
+  setTxt('eFar',!isFinite(du)?'∞ (cheksizlikda)':du>0?fmt(du*100,0)+' cm oldida':'mavhum: '+fmt(-du*100,0)+' cm orqada');
   setTxt('eLen',fmt(EYE.dR*kx,2)+' mm');const need=V/(1+EYE.dS*V);setTxt('eNeed',(Math.abs(need)<.01?'kerak emas':fmtS(need,2)+' dptr')+(cyl?' (silindr)':''));
   const sharp=Math.max(bv,bh)<.006,st=$('#eSt'),dF=tv.xF-xR;
   if(st){st.className='state '+(sharp?'ok':cyl?'warn':'bad');
@@ -1055,8 +1055,8 @@ defStation({id:'tola',num:'05',name:'To‘la ichki qaytish: suv oqimi va optik t
 <div class="fbox">sin α<sub>kr</sub> = n₂/n₁</div>`;},
  bind(){const up=()=>{this.dirty=true;};
   bindSeg('tMode',this.mode,v=>{this.mode=v;$('#tJet').style.display=v==='oqim'?'block':'none';$('#tFib').style.display=v==='oqim'?'none':'block';up();});
-  bindRange('tH',this.hd,v=>{this.hd=v;up();},v=>fmt(v,1)+' sm');bindRange('tR',this.rj,v=>{this.rj=v;up();},v=>fmt(v,2)+' sm');
-  bindRange('tB',this.Rb,v=>{this.Rb=v;up();},v=>fmt(v,0)+' sm');bindRange('tT',this.thIn,v=>{this.thIn=v;up();},v=>fmt(v,1)+'°');bindRange('tN2',this.n2f,v=>{this.n2f=v;up();},v=>fmt(v,2));
+  bindRange('tH',this.hd,v=>{this.hd=v;up();},v=>fmt(v,1)+' cm');bindRange('tR',this.rj,v=>{this.rj=v;up();},v=>fmt(v,2)+' cm');
+  bindRange('tB',this.Rb,v=>{this.Rb=v;up();},v=>fmt(v,0)+' cm');bindRange('tT',this.thIn,v=>{this.thIn=v;up();},v=>fmt(v,1)+'°');bindRange('tN2',this.n2f,v=>{this.n2f=v;up();},v=>fmt(v,2));
   this.cvs=setupCanvas($('#tDiag'),150);up();}
 });
 
@@ -1145,9 +1145,9 @@ Object.assign(EXPLAIN,{
  snell:{t:'Snellius qonuni (sinish qonuni)',h:'<p><b>n₁ sin α = n₂ sin β</b>. α — tushish burchagi, β — sinish burchagi (ikkalasi ham chegaraga o‘tkazilgan normaldan o‘lchanadi), n₁ va n₂ — muhitlarning sindirish ko‘rsatkichlari (n = c/v).</p><p>Nur optik zichroq muhitga o‘tganda normalga yaqinlashadi. Suvning sindirish ko‘rsatkichi to‘lqin uzunligiga bog‘liq: qizil uchun ≈ 1,331, binafsha uchun ≈ 1,342 — bu <b>dispersiya</b>. Shu kichik farq tomchida ranglarni ajratadi.</p>'},
  bow:{t:'Kamalak burchagi',h:'<p>Tomchiga b nishon masofasida tushgan nur uchun sin α = b/R, sin β = sin α / n. Bir marta ichki qaytishda chiqqan nur Quyoshga qarama-qarshi yo‘nalish bilan <b>θ = 4β − 2α</b> burchak hosil qiladi; ikki marta qaytishda <b>θ = 180° + 2α − 6β</b>.</p><p>θ(b) funksiyasi b ≈ 0,86R da eng katta qiymatga (≈ 42°) erishadi. Ekstremum yaqinida ko‘plab nurlar deyarli bir xil yo‘nalishda chiqadi — yorug‘lik shu burchakda to‘planadi. Shuning uchun kamalak Quyoshga qarama-qarshi nuqta atrofida ≈ 42° radiusli yoy bo‘lib ko‘rinadi: qizil 42,4°, binafsha 40,8°. Ikkilamchi kamalak ≈ 51° da, ranglari teskari tartibda.</p>'},
  lens:{t:'Yupqa linza formulasi',h:'<p><b>1/d + 1/d′ = 1/F</b>. d — buyumdan linzagacha, d′ — linzadan tasvirgacha masofa, F — fokus masofasi. Yig‘uvchi linza uchun F &gt; 0, sochuvchi uchun F &lt; 0; mavhum tasvir uchun d′ &lt; 0.</p><p>Formula o‘xshash uchburchaklardan keltirib chiqariladi: o‘qqa parallel nur fokusdan o‘tadi, optik markazdan o‘tgan nur sinmaydi. Optik kuch D = 1/F dioptriyalarda o‘lchanadi (1 dptr = 1 m⁻¹).</p>'},
- gamma:{t:'Chiziqli kattalashtirish',h:'<p><b>Γ = h′/h = −d′/d</b>. Γ &lt; 0 — tasvir teskari (haqiqiy tasvir), Γ &gt; 0 — to‘g‘ri (mavhum tasvir). |Γ| &gt; 1 bo‘lsa tasvir kattalashgan, |Γ| &lt; 1 bo‘lsa kichraygan.</p><p>Masalan, d = 40 sm, F = 15 sm: d′ = 24 sm, Γ = −0,6 — tasvir haqiqiy, teskari va 0,6 marta kichraygan (fotoapparatdagi kabi).</p>'},
- lmaker:{t:'Linzaning optik kuchi',h:'<p><b>D = 1/F = (n₂/n₁ − 1)(1/R₁ + 1/R₂)</b>. n₂ — linza moddasining, n₁ — atrof-muhitning sindirish ko‘rsatkichi; R₁, R₂ — sirtlarning egrilik radiuslari: qavariq sirt uchun R &gt; 0, botiq sirt uchun R &lt; 0, yassi sirt uchun R = ∞ (1/R = 0).</p><p>Misol: R₁ = 30 sm, R₂ = 263 sm, n₂ = 1,6, havoda: D = 0,6·(3,33 + 0,38) ≈ 2,23 dptr, F ≈ 0,45 m. Shu linza suvda (n₁ = 1,33) ancha kuchsiz bo‘ladi; n₂ &lt; n₁ bo‘lsa, qavariq linza ham sochuvchi bo‘lib qoladi.</p><p>Formula yupqa linza va o‘qqa yaqin (paraksial) nurlar uchun to‘g‘ri. Chekka nurlar fokusga yaqinroq kesishadi — sferik aberratsiya; modelda nurlar har ikki sirtda Snellius qonuni bo‘yicha aniq hisoblanadi.</p>'},
- bench:{t:'Optik skam’yada fokus masofasini o‘lchash',h:'<p>Buyum (yoritilgan strelka), linza va ekran bitta o‘q bo‘ylab joylashadi. Ekranni surib, tasvir aniq bo‘lgan holat topiladi; so‘ng <b>1/d + 1/d′ = 1/F</b> dan F = d·d′/(d + d′).</p><p>Masalan, d = 20 sm, d′ = 60 sm: F = 1200/80 = 15 sm, Γ = −d′/d = −3; h = 5 sm bo‘lsa h′ = −15 sm (tasvir teskari, uch marta katta).</p><p>Ekran aniq tasvir tekisligidan siljigan bo‘lsa, har bir nuqtaning tasviri doiracha bo‘lib yoyiladi (diametri ≈ D·|s − d′|/d′, D — linza diametri) va tasvir xiralashadi. Buyum–ekran masofasi L &gt; 4F bo‘lsa, linzaning ikki holatida aniq tasvir olinadi (Bessel usuli).</p>'},
+ gamma:{t:'Chiziqli kattalashtirish',h:'<p><b>Γ = h′/h = −d′/d</b>. Γ &lt; 0 — tasvir teskari (haqiqiy tasvir), Γ &gt; 0 — to‘g‘ri (mavhum tasvir). |Γ| &gt; 1 bo‘lsa tasvir kattalashgan, |Γ| &lt; 1 bo‘lsa kichraygan.</p><p>Masalan, d = 40 cm, F = 15 cm: d′ = 24 cm, Γ = −0,6 — tasvir haqiqiy, teskari va 0,6 marta kichraygan (fotoapparatdagi kabi).</p>'},
+ lmaker:{t:'Linzaning optik kuchi',h:'<p><b>D = 1/F = (n₂/n₁ − 1)(1/R₁ + 1/R₂)</b>. n₂ — linza moddasining, n₁ — atrof-muhitning sindirish ko‘rsatkichi; R₁, R₂ — sirtlarning egrilik radiuslari: qavariq sirt uchun R &gt; 0, botiq sirt uchun R &lt; 0, yassi sirt uchun R = ∞ (1/R = 0).</p><p>Misol: R₁ = 30 cm, R₂ = 263 cm, n₂ = 1,6, havoda: D = 0,6·(3,33 + 0,38) ≈ 2,23 dptr, F ≈ 0,45 m. Shu linza suvda (n₁ = 1,33) ancha kuchsiz bo‘ladi; n₂ &lt; n₁ bo‘lsa, qavariq linza ham sochuvchi bo‘lib qoladi.</p><p>Formula yupqa linza va o‘qqa yaqin (paraksial) nurlar uchun to‘g‘ri. Chekka nurlar fokusga yaqinroq kesishadi — sferik aberratsiya; modelda nurlar har ikki sirtda Snellius qonuni bo‘yicha aniq hisoblanadi.</p>'},
+ bench:{t:'Optik skam’yada fokus masofasini o‘lchash',h:'<p>Buyum (yoritilgan strelka), linza va ekran bitta o‘q bo‘ylab joylashadi. Ekranni surib, tasvir aniq bo‘lgan holat topiladi; so‘ng <b>1/d + 1/d′ = 1/F</b> dan F = d·d′/(d + d′).</p><p>Masalan, d = 20 cm, d′ = 60 cm: F = 1200/80 = 15 cm, Γ = −d′/d = −3; h = 5 cm bo‘lsa h′ = −15 cm (tasvir teskari, uch marta katta).</p><p>Ekran aniq tasvir tekisligidan siljigan bo‘lsa, har bir nuqtaning tasviri doiracha bo‘lib yoyiladi (diametri ≈ D·|s − d′|/d′, D — linza diametri) va tasvir xiralashadi. Buyum–ekran masofasi L &gt; 4F bo‘lsa, linzaning ikki holatida aniq tasvir olinadi (Bessel usuli).</p>'},
  eye:{t:'Ko‘z va ko‘zoynak',h:'<p>Ko‘zning optik kuchi ≈ 60 dptr: shox parda ≈ 43 dptr, gavhar ≈ 20 dptr. Bo‘shashgan sog‘lom ko‘zda cheksiz uzoqdagi buyum tasviri to‘r pardada hosil bo‘ladi.</p><p><b>Miopiya</b> (yaqindan ko‘rish): ko‘z olmasi uzunroq, tasvir to‘r parda oldida, uzoq nuqta chekli masofada — sochuvchi linza kerak: <b>D = −1/d_u</b> (d_u — uzoq nuqta masofasi, metrda). <b>Gipermetropiya</b> (uzoqdan ko‘rish): ko‘z kalta, tasvir to‘r parda orqasida — yig‘uvchi linza kerak. <b>Astigmatizm</b>: shox pardaning vertikal va gorizontal kesimlardagi egriligi har xil, nuqta chiziqqa cho‘ziladi — silindrik linza bilan tuzatiladi.</p><p>Modelda ko‘z sxematik: bo‘shashgan (akkomodatsiyasiz) holat; ko‘zoynak shox pardadan 11,4 mm oldida bo‘lgani uchun kerakli kuch −1/d_u dan biroz farq qiladi.</p>'},
  tir:{t:'To‘la ichki qaytish',h:'<p>Nur optik zichroq muhitdan (n₁) siyrakroq muhitga (n₂ &lt; n₁) o‘tayotganda sinish burchagi tushish burchagidan katta bo‘ladi. Tushish burchagi kritik qiymatga yetganda sinish burchagi 90° ga teng: <b>sin α_kr = n₂/n₁</b>. α &gt; α_kr bo‘lsa, yorug‘lik chegaradan to‘liq qaytadi.</p><p>Suv–havo: α_kr = arcsin(1/1,33) ≈ 48,8°. Lazer nuri oqim devoriga ≈ 70–80° burchak ostida tushadi — kritikdan katta, shuning uchun nur oqim ichida qoladi va oqim bilan birga egiladi. Optik tolada o‘zak n₁ = 1,48, qobiq n₂ = 1,46: α_kr ≈ 80,6°. Tola keskin egilsa, tushish burchagi kamayadi va yorug‘lik chiqib ketadi.</p>'},
  malus:{t:'Malyus qonuni',h:'<p>Chiziqli qutblangan yorug‘lik qutblagichdan o‘tganda intensivligi <b>I = I₀ cos²ψ</b> bo‘ladi; ψ — qutblanish tekisligi bilan qutblagichning o‘tkazish o‘qi orasidagi burchak.</p><p>Umumiy (elliptik) holatda: I/I₀ = (E₂² cos²ψ + E₁² sin²ψ + 2E₁E₂ sinψ cosψ cos Δφ)/(E₁² + E₂²). Aylanma qutblangan yorug‘lik uchun (E₁ = E₂, Δφ = 90°) I = I₀/2 — qutblagich qanday burilmasin, intensivlik o‘zgarmaydi (tabiiy yorug‘lik ham shunday). Ularni chorak to‘lqin plastinkasi yordamida farqlash mumkin.</p>'},

@@ -113,10 +113,10 @@ input[type="checkbox"]{width:24px;height:24px}
 // =====================================================================
 //  MIKROSKOP — 3D model (27-laboratoriya ishi). Dunyo birligi = 1 m; stol sirti y = 0; optik o'q x = 0, z = 0 (shtativ orqada, −z).
 //  Sahna 1 «tuzilish»: biologik mikroskop qismlari (nomlari bilan) + masshtabsiz nurlar sxemasi: obyektiv → oraliq tasvir (haqiqiy,
-//     teskari, kattalashgan) → okulyar (lupa) → 25 sm dagi mavhum tasvir; Γ = Γ_ob·Γ_ok ≈ (δ/F_ob)(D/F_ok), δ ≈ 16 sm, D = 25 sm.
+//     teskari, kattalashgan) → okulyar (lupa) → 25 cm dagi mavhum tasvir; Γ = Γ_ob·Γ_ok ≈ (δ/F_ob)(D/F_ok), δ ≈ 16 cm, D = 25 cm.
 //  Sahna 2 «kattalashtirish»: obyekt-mikrometr (1 mm — 100 bo'lim), makro/mikrovint bilan fokuslash; ikki ko'z bilan kuzatish:
-//     chap ko'z okulyarda, o'ng ko'z 25 sm dagi millimetrli qog'ozda; l kesma tasvirining uzunligi L belgilanadi, Γ = L/l.
-//  Sahna 3 «kalibrlash»: okulyar-mikrometr bo'lim qiymati (40×: 50 bo'lim = 0,12 mm → 2,4 mkm), soch/kristall o'lchami,
+//     chap ko'z okulyarda, o'ng ko'z 25 cm dagi millimetrli qog'ozda; l kesma tasvirining uzunligi L belgilanadi, Γ = L/l.
+//  Sahna 3 «kalibrlash»: okulyar-mikrometr bo'lim qiymati (40×: 50 bo'lim = 0,12 mm → 2,4 µm), soch/kristall o'lchami,
 //     ajrata olish chegarasi d_min ≈ 0,61λ/A (Reley mezoni), foydali va «bo'sh» kattalashtirish.
 //  Barcha o'lchov natijalari — virtual o'lchash (model): seed li PRNG (mulberry32 + Box–Muller), shkala aniqligigacha yaxlitlanadi.
 //  ?embed=1 — laboratoriya sahifasi ichida; #tuzilish, #kattalashtirish, #kalibrlash — introsiz shu sahnadan.
@@ -132,9 +132,9 @@ const DEG=Math.PI/180, HEX=c=>'#'+c.toString(16).padStart(6,'0');
 const SCN=['tuzilish','kattalashtirish','kalibrlash'];
 
 // ---------------- laboratoriya ma'lumotlari ----------------
-// Lab matni: δ ≈ 16 sm — tubusning optik uzunligi, D = 25 sm — eng yaxshi ko'rish masofasi; Γ = Γ_ob·Γ_ok ≈ (δ/F_ob)(D/F_ok);
-// Γ = L/l (qog'oz ko'zdan 25 sm da); belgilash aniqligi ±1 mm; 40× bilan 50 okulyar bo'limi = 0,12 mm; soch 28 bo'lim ≈ 67 mkm;
-// d_min ≈ 0,61λ/(n sin u) ≈ 0,2 mkm (eng yaxshi holda); foydali kattalashtirish ~1000–1500 gacha.
+// Lab matni: δ ≈ 16 cm — tubusning optik uzunligi, D = 25 cm — eng yaxshi ko'rish masofasi; Γ = Γ_ob·Γ_ok ≈ (δ/F_ob)(D/F_ok);
+// Γ = L/l (qog'oz ko'zdan 25 cm da); belgilash aniqligi ±1 mm; 40× bilan 50 okulyar bo'limi = 0,12 mm; soch 28 bo'lim ≈ 67 µm;
+// d_min ≈ 0,61λ/(n sin u) ≈ 0,2 µm (eng yaxshi holda); foydali kattalashtirish ~1000–1500 gacha.
 const DELTA=160, DV=250;   // mm
 // MODEL TANLOVI: obyektiv va okulyarlarning «haqiqiy» kattalashtirishi markirovkadan biroz kichik (tayyorlash toleransi) —
 // lab jadvalidagidek umumiy Γ nominaldan 1–3 % kam chiqadi. Sonli apertura A: 8×/0,20 va 40×/0,65 — akromat obyektivlarning
@@ -145,16 +145,16 @@ const OKV={7:{tr:6.92,FN:18},10:{tr:9.98,FN:18},15:{tr:14.9,FN:12}};
 const COMBOS=[[8,7],[8,10],[8,15],[40,7],[40,10],[40,15]];
 const LSTD={'8x7':1,'8x10':.5,'8x15':.3,'40x7':.1,'40x10':.1,'40x15':.05};   // tasviri qog'ozga sig'adigan l, mm
 const LLIST=[1,.5,.3,.1,.05];
-const C40=2.4;   // mkm/bo'lim — lab matni: 40× bilan 50 bo'lim = 0,12 mm
+const C40=2.4;   // µm/bo'lim — lab matni: 40× bilan 50 bo'lim = 0,12 mm
 // mikrovint barabani: 1 bo'lim = 0,002 mm; parfokal masofa 33 mm, tubusning mexanik uzunligi 160 mm — talaba mikroskoplarining tipik qiymatlari (model)
-const C8=C40*OBV[40].tr/OBV[8].tr;   // ≈ 11,86 mkm/bo'lim: oraliq tasvir kattalashtirishiga teskari proporsional
+const C8=C40*OBV[40].tr/OBV[8].tr;   // ≈ 11,86 µm/bo'lim: oraliq tasvir kattalashtirishiga teskari proporsional
 const cOf=ob=>ob===40?C40:C8;
-const LAMH=.55;   // mkm — ko'z eng sezgir bo'lgan yashil yorug'lik (Landsberg «Optika»)
-const EYE=250*Math.tan(DEG/60);   // 1′ — ko'zning ajrata olish burchagi: 25 sm da ≈ 0,073 mm (Landsberg «Optika»)
+const LAMH=.55;   // µm — ko'z eng sezgir bo'lgan yashil yorug'lik (Landsberg «Optika»)
+const EYE=250*Math.tan(DEG/60);   // 1′ — ko'zning ajrata olish burchagi: 25 cm da ≈ 0,073 mm (Landsberg «Optika»)
 const T95=[0,0,12.71,4.30,3.18,2.78,2.57,2.45,2.36,2.31,2.26];   // Styudent koeffitsiyenti, P = 0,95
 const SAMPLE={soch:{n:'Odam sochi',d:67.2,sd:2.0},kristall:{n:'Osh tuzi kristali',d:96,sd:.5}};
-// soch: lab matnidagi ≈67 mkm; uzunligi bo'ylab qalinligi bir necha foizga o'zgaradi (σ ≈ 2 mkm — model qiymati);
-// kristall: NaCl kubchasi qirrasi 96 mkm (model namunasi), qirra tekis — tarqoqlik faqat chegarani ko'z bilan baholashdan.
+// soch: lab matnidagi ≈67 µm; uzunligi bo'ylab qalinligi bir necha foizga o'zgaradi (σ ≈ 2 µm — model qiymati);
+// kristall: NaCl kubchasi qirrasi 96 µm (model namunasi), qirra tekis — tarqoqlik faqat chegarani ko'z bilan baholashdan.
 
 // ---------------- tasodifiy sonlar (seed) ----------------
 function mulberry32(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
@@ -383,7 +383,7 @@ function drawScheme(prog){
 }
 
 // ---------------- 2-sahna: ikki ko'z bilan kuzatish, millimetrli qog'oz ----------------
-const OFF={},EL=V3(0,.372,0),ER=V3(.065,.372,0),PP={cx:.175,W:.16,D:.08};   // ko'zlar orasidagi masofa ≈ 6,5 sm
+const OFF={},EL=V3(0,.372,0),ER=V3(.065,.372,0),PP={cx:.175,W:.16,D:.08};   // ko'zlar orasidagi masofa ≈ 6,5 cm
 const paperY=()=>{const d=S2.paper/100,dx=PP.cx-ER.x;return ER.y-Math.sqrt(Math.max(1e-4,d*d-dx*dx));};
 function makeEye(){const g=new THREE.Group(),w=new THREE.Mesh(new THREE.SphereGeometry(.012,24,16),std(0xf4f6fb,{roughness:.3}));
   const ir=new THREE.Mesh(new THREE.SphereGeometry(.01215,24,8,0,Math.PI*2,0,.55),std(0x2f7fd0,{roughness:.3}));ir.rotation.x=Math.PI/2;
@@ -413,8 +413,8 @@ function placePaper(){const y=paperY(),h=y-.01;PA.y=y;PA.paper.position.set(PP.c
   PA.arms.forEach((m,i)=>{const z=i<2?.047:-.047,s=i%2?-1:1;m.scale.x=L;m.position.set(PP.cx,(h+.01)/2+.003,z);m.rotation.set(0,0,s*a);});
   setLine(PA.sl[0],[EL.clone().add(V3(0,.003,0)),V3(0,YES+.03,0)]);setLine(PA.sl[1],[ER.clone().add(V3(0,.004,0)),V3(PP.cx,y+.001,0)]);}
 // ko'rinadigan tasvir: qog'oz koordinatalari mm (chap chetdan x, yuqoridan z); 12,8 px/mm
-function blurMM(){const O=OBV[MIC.ob],Gt=O.tr*OKV[MIC.ok].tr,dz=Math.abs(S2.zc+S2.zf)*1000,tol=(LAMH/(O.A*O.A)+DV*1000/(Gt*Gt))/2;   // mkm: maydon chuqurligi + akkomodatsiya
-  return 2*O.A*Gt*Math.max(0,dz-tol)/1000;}   // 25 sm dagi xiralik doirasi diametri, mm
+function blurMM(){const O=OBV[MIC.ob],Gt=O.tr*OKV[MIC.ok].tr,dz=Math.abs(S2.zc+S2.zf)*1000,tol=(LAMH/(O.A*O.A)+DV*1000/(Gt*Gt))/2;   // µm: maydon chuqurligi + akkomodatsiya
+  return 2*O.A*Gt*Math.max(0,dz-tol)/1000;}   // 25 cm dagi xiralik doirasi diametri, mm
 function geo2(){const Gt=OBV[MIC.ob].tr*OKV[MIC.ok].tr,k=Gt*S2.paper/25,Lt=k*S2.l,xa=10*Math.round((80-Lt/2)/10);
   return{Gt,k,Lt,xa,xb:xa+Lt,R:S2.paper*10*OKV[MIC.ok].FN*OKV[MIC.ok].tr/500};}
 function drawOverlay(){
@@ -543,11 +543,11 @@ function renderPanel(){
     <div class="card"><h4>Kattalashtirish</h4><table class="sci facts"><tbody>
     <tr><td>Obyektiv, Γ<sub>ob</sub></td><td>${o}</td></tr><tr><td>Okulyar, Γ<sub>ok</sub></td><td>${k}</td></tr>
     <tr><td>Umumiy Γ = Γ<sub>ob</sub>·Γ<sub>ok</sub></td><td><b>${o*k}</b></td></tr>
-    <tr><td>Tubusning optik uzunligi δ</td><td>16 sm</td></tr><tr><td>Eng yaxshi ko‘rish masofasi D</td><td>25 sm</td></tr>
+    <tr><td>Tubusning optik uzunligi δ</td><td>16 cm</td></tr><tr><td>Eng yaxshi ko‘rish masofasi D</td><td>25 cm</td></tr>
     <tr><td>F<sub>ob</sub> ≈ δ/Γ<sub>ob</sub></td><td>${fF(DELTA/o)} mm</td></tr><tr><td>F<sub>ok</sub> = D/Γ<sub>ok</sub></td><td>${fF(DV/k)} mm</td></tr></tbody></table>
-    <p class="note">Γ ≈ (δ/F<sub>ob</sub>)·(D/F<sub>ok</sub>). Obyektiv fokusidan sal uzoqroqdagi buyum AB ning haqiqiy, teskari, kattalashgan oraliq tasviri A′B′ okulyar fokusi yaqinida hosil bo‘ladi; okulyar lupa kabi undan ko‘zdan 25 sm masofada mavhum tasvir A″B″ beradi.</p></div>
+    <p class="note">Γ ≈ (δ/F<sub>ob</sub>)·(D/F<sub>ok</sub>). Obyektiv fokusidan sal uzoqroqdagi buyum AB ning haqiqiy, teskari, kattalashgan oraliq tasviri A′B′ okulyar fokusi yaqinida hosil bo‘ladi; okulyar lupa kabi undan ko‘zdan 25 cm masofada mavhum tasvir A″B″ beradi.</p></div>
     <div class="card"><h4>Sxemadagi belgilar</h4><div class="legend"><span><i style="background:#ff7a6b"></i>AB — buyum</span><span><i style="background:#ff9f43"></i>A′B′ — oraliq tasvir</span><span><i style="background:#a98bff"></i>A″B″ — mavhum tasvir</span><span><i style="background:#f5c45e"></i>o‘qqa parallel nur</span><span><i style="background:#4ef2b0"></i>markaz orqali nur</span></div>
-    <p class="note">Sxema masshtabsiz: haqiqatda δ = 16 sm, F<sub>ob</sub> = ${fF(DELTA/o)} mm, F<sub>ok</sub> = ${fF(DV/k)} mm.</p></div>`;}
+    <p class="note">Sxema masshtabsiz: haqiqatda δ = 16 cm, F<sub>ob</sub> = ${fF(DELTA/o)} mm, F<sub>ok</sub> = ${fF(DV/k)} mm.</p></div>`;}
   else if(SCENE==='kattalashtirish'){const k=key2(),r=S2.rec[k],B=blurMM();let rows='',pr='';
     if(r){const p=proc2(r);rows=r.L.map((v,i)=>`<tr><td>${i+1}</td><td>${f(v,1)}</td><td>${f(v-p.m,2)}</td></tr>`).join('');const[Lm,dL]=pm(p.m,p.dL),[Gm,dG]=pm(p.Gm,p.dG);
       pr=`<table class="sci facts"><tbody><tr><td>O‘rtacha qiymat L̄</td><td>${f(p.m,2)} mm</td></tr><tr><td>S<sub>L̄</sub> = √(Σ(Lᵢ − L̄)²/(n(n − 1)))</td><td>${f(p.S,2)} mm</td></tr>
@@ -556,39 +556,39 @@ function renderPanel(){
       <tr><td>Nisbiy xatolik ε = ΔL/L̄</td><td>${f(p.eps*100,1)} %</td></tr><tr><td>Γ = L̄/l = ${f(p.m,2)} mm / ${f(r.l,2)} mm</td><td><b>${f(p.Gm,1)}</b></td></tr>
       <tr><td>ΔΓ = ε·Γ</td><td>${f(p.dG,1)}</td></tr></tbody></table>
       <div class="res">L = (${Lm} ± ${dL}) mm; Γ = ${Gm} ± ${dG}, P = 0,95</div>
-      <p class="note">Nominal Γ<sub>ob</sub>·Γ<sub>ok</sub> = ${r.ob*r.ok}; farq ${f((p.Gm/(r.ob*r.ok)-1)*100,1)} %.${r.paper!==25?` Qog‘oz ${r.paper} sm da: Γ = L/l formulasi qog‘oz 25 sm da bo‘lishini talab qiladi — sistematik xato ≈ ${f((r.paper/25-1)*100,0)} %.`:''}</p>`;}
+      <p class="note">Nominal Γ<sub>ob</sub>·Γ<sub>ok</sub> = ${r.ob*r.ok}; farq ${f((p.Gm/(r.ob*r.ok)-1)*100,1)} %.${r.paper!==25?` Qog‘oz ${r.paper} cm da: Γ = L/l formulasi qog‘oz 25 cm da bo‘lishini talab qiladi — sistematik xato ≈ ${f((r.paper/25-1)*100,0)} %.`:''}</p>`;}
     const sum=COMBOS.map(([o,q])=>{const R=S2.rec[o+'x'+q];if(!R)return`<tr${o+'x'+q===k?' class="cur"':''}><td>${o}× · ${q}×</td><td>${o*q}</td><td colspan="4">—</td></tr>`;const p=proc2(R);
       return`<tr${o+'x'+q===k?' class="cur"':''}><td>${o}× · ${q}×</td><td>${o*q}</td><td>${f(R.l,2)}</td><td>${f(p.m,1)}</td><td>${f(p.Gm,0)}</td><td>${f((p.Gm/(o*q)-1)*100,1)} %</td></tr>`;}).join('');
     el.innerHTML=`<div class="kicker">2-sahna · kattalashtirishni aniqlash</div><h2>Ikki ko‘z bilan kuzatish usuli</h2>
-    <p>Stolda obyekt-mikrometr: 1 mm 100 bo‘limga bo‘lingan, bo‘lim qiymati 0,01 mm. Chap ko‘z okulyarga, o‘ng ko‘z ko‘zdan 25 sm masofadagi millimetrli qog‘ozga qaraydi — shkala tasviri qog‘oz ustida ko‘rinadi. l kesma tasvirining uchlari qalam bilan belgilanib, uzunligi L o‘lchanadi: Γ = L/l.</p>
+    <p>Stolda obyekt-mikrometr: 1 mm 100 bo‘limga bo‘lingan, bo‘lim qiymati 0,01 mm. Chap ko‘z okulyarga, o‘ng ko‘z ko‘zdan 25 cm masofadagi millimetrli qog‘ozga qaraydi — shkala tasviri qog‘oz ustida ko‘rinadi. l kesma tasvirining uchlari qalam bilan belgilanib, uzunligi L o‘lchanadi: Γ = L/l.</p>
     <div class="card"><h4>Asbob</h4><label class="lbl">Obyektiv</label>${OBSEG()}<label class="lbl">Okulyar</label>${OKSEG()}
     <label class="lbl">Obyekt-mikrometr kesmasi l</label>${seg('l',LLIST.map(v=>[v,f(v,2)+' mm']),S2.l)}
     ${slider('szc','Makrovint (tubus holati)',-3,3,.05,'S2','zc','mm',2)}${slider('szf','Mikrovint (baraban: 1 bo‘lim = 0,002 mm)',-.1,.1,.002,'S2','zf','mm',3)}
     <div class="row"><button type="button" class="btn" id="bfoc">Fokuslash: makrovint, so‘ng mikrovint</button></div>
-    ${slider('spp','Qog‘ozgacha masofa',20,30,.5,'S2','paper','sm',1)}${slider('snn','Belgilashlar soni n',3,10,1,'S2','n','',0)}
+    ${slider('spp','Qog‘ozgacha masofa',20,30,.5,'S2','paper','cm',1)}${slider('snn','Belgilashlar soni n',3,10,1,'S2','n','',0)}
     ${chk('ckzm',S2.zoom,'#ff9f43','Qog‘ozni yaqindan ko‘rish')}${goRow('O‘lchash: n marta belgilash')}
     <div class="row" style="margin-top:8px"><button type="button" class="btn" id="ball">Barcha juftliklarni o‘lchash</button><button type="button" class="btn" id="bone">+1 belgilash</button></div>${newRow()}</div>
     <div class="card"><h4>O‘lchovlar · ${MIC.ob}× · ${MIC.ok}× · l = ${f(r?r.l:S2.l,2)} mm</h4><div class="virt">virtual o‘lchash (model)</div>
     <table class="sci"><tr><th>№</th><th>Lᵢ, mm</th><th>Lᵢ − L̄, mm</th></tr>${rows||'<tr><td colspan="3">Hali o‘lchanmagan</td></tr>'}</table>${pr}</div>
     <div class="card"><h4>Juftliklar jadvali</h4><table class="sci"><tr><th>Ob · Ok</th><th>Γ<sub>nom</sub></th><th>l, mm</th><th>L̄, mm</th><th>Γ = L̄/l</th><th>farq</th></tr>${sum}</table>
-    <p class="note">Asosiy xatolik — tasvir uchlarini belgilash (±1 mm): L qancha katta bo‘lsa, nisbiy xatolik shuncha kichik. Qog‘oz aniq 25 sm da bo‘lishi va tasvir aniq fokuslangan bo‘lishi kerak.</p></div>
+    <p class="note">Asosiy xatolik — tasvir uchlarini belgilash (±1 mm): L qancha katta bo‘lsa, nisbiy xatolik shuncha kichik. Qog‘oz aniq 25 cm da bo‘lishi va tasvir aniq fokuslangan bo‘lishi kerak.</p></div>
     ${chk('cktr',S2.truth,'#4ef2b0','Modeldagi haqiqiy qiymat')}<p class="note" id="tru2"></p>`;}
   else{const md=S3.mode;let body='';
     if(md==='shkala'){const cm=coinc(MIC.ob),al=Math.abs(S3.xs)<.05,c=10*cm.M/cm.N;
       body=`<p>Okulyar-mikrometr shkalasi okulyarning fokus tekisligida turadi va obyektivga bog‘liq emas, shuning uchun uning bo‘lim qiymati har bir obyektiv uchun obyekt-mikrometr yordamida aniqlanadi. Ikkala shkalaning nol chiziqlari ustma-ust qo‘yiladi va yana ustma-ust tushgan chiziqlar topiladi.</p>
-      <div class="card"><h4>Kalibrlash</h4><label class="lbl">Obyektiv</label>${OBSEG()}${slider('sxs','Predmet stolini surish',-60,60,.5,'S3','xs','mkm',1)}
+      <div class="card"><h4>Kalibrlash</h4><label class="lbl">Obyektiv</label>${OBSEG()}${slider('sxs','Predmet stolini surish',-60,60,.5,'S3','xs','µm',1)}
       <div class="row" style="margin-top:8px"><button type="button" class="btn gold" id="bgo">▶ Nollarni ustma-ust qo‘yish <small>(probel)</small></button></div>
       <table class="sci facts" style="margin-top:8px"><tbody>${al?`<tr><td>Mos kelgan chiziqlar</td><td>okulyar: <b>${cm.N}</b> bo‘lim ↔ obyekt-mikrometr: <b>${cm.M}</b> bo‘lim</td></tr>
-      <tr><td>Kesma uzunligi l = M·0,01 mm</td><td>${f(cm.M/100,2)} mm</td></tr><tr><td>Bo‘lim qiymati c = l/N</td><td>${f(c/1000,4)} mm = <b>${f(c,c<10?1:2)} mkm</b></td></tr>
+      <tr><td>Kesma uzunligi l = M·0,01 mm</td><td>${f(cm.M/100,2)} mm</td></tr><tr><td>Bo‘lim qiymati c = l/N</td><td>${f(c/1000,4)} mm = <b>${f(c,c<10?1:2)} µm</b></td></tr>
       <tr><td>Nisbiy xatolik ε<sub>c</sub> ≈ 0,5/N</td><td>${f(50/cm.N,1)} %</td></tr>`:'<tr><td colspan="2">Nol chiziqlari hali ustma-ust emas: stolni suring yoki tugmani bosing.</td></tr>'}</tbody></table></div>`;}
     else if(md==='olchash'){const ok=S3.rec.length>1&&S3.rk===S3.sample+MIC.ob;let pr='',rows='';
       if(ok){const p=proc3(),[dm,dd]=pm(p.d,p.dd);rows=S3.rec.map((v,i)=>`<tr><td>${i+1}</td><td>${v}</td><td>${f(v-p.m,2)}</td></tr>`).join('');
         pr=`<table class="sci facts"><tbody><tr><td>O‘rtacha qiymat N̄</td><td>${f(p.m,2)} bo‘lim</td></tr><tr><td>S<sub>N̄</sub></td><td>${f(p.S,2)} bo‘lim</td></tr>
         <tr><td>Styudent koeffitsiyenti t (n = ${p.n})</td><td>${f(p.t,2)}</td></tr><tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>N̄</sub></td><td>${f(p.dt,2)} bo‘lim</td></tr>
         <tr><td>Asbob xatoligi Δ<sub>a</sub></td><td>1 bo‘lim</td></tr><tr><td>ΔN = √(Δ<sub>t</sub>² + Δ<sub>a</sub>²)</td><td>${f(p.dN,2)} bo‘lim</td></tr>
-        <tr><td>Bo‘lim qiymati c (kalibrlash)</td><td>${f(p.cal,p.cal<10?1:2)} mkm</td></tr><tr><td>d = c·N̄</td><td><b>${f(p.d,1)} mkm</b></td></tr>
-        <tr><td>ε = √(ε<sub>N</sub>² + ε<sub>c</sub>²) = √(${f(p.eN*100,1)}² + ${f(p.ec*100,1)}²) %</td><td>${f(p.ed*100,1)} %</td></tr><tr><td>Absolyut xatolik Δd = ε·d</td><td>${f(p.dd,1)} mkm</td></tr></tbody></table>
-        <div class="res">d = (${dm} ± ${dd}) mkm, P = 0,95</div>`;}
+        <tr><td>Bo‘lim qiymati c (kalibrlash)</td><td>${f(p.cal,p.cal<10?1:2)} µm</td></tr><tr><td>d = c·N̄</td><td><b>${f(p.d,1)} µm</b></td></tr>
+        <tr><td>ε = √(ε<sub>N</sub>² + ε<sub>c</sub>²) = √(${f(p.eN*100,1)}² + ${f(p.ec*100,1)}²) %</td><td>${f(p.ed*100,1)} %</td></tr><tr><td>Absolyut xatolik Δd = ε·d</td><td>${f(p.dd,1)} µm</td></tr></tbody></table>
+        <div class="res">d = (${dm} ± ${dd}) µm, P = 0,95</div>`;}
       body=`<p>Namuna stolga qo‘yiladi va uning qalinligi okulyar-mikrometrning necha bo‘limini egallashi sanaladi. Har gal stol surilib, namunaning boshqa joyi o‘lchanadi: d = c·N̄, bunda c — kalibrlashda topilgan bo‘lim qiymati.</p>
       <div class="card"><h4>Namuna</h4>${seg('smp',[['soch','Odam sochi'],['kristall','Osh tuzi kristali']],S3.sample)}<label class="lbl">Obyektiv</label>${OBSEG()}
       ${slider('sn3','O‘lchashlar soni n',3,10,1,'S3','n','',0)}${goRow('O‘lchash: n joyda')}${newRow()}</div>
@@ -597,10 +597,10 @@ function renderPanel(){
     else{const R=res3();
       body=`<p>Obyektiv nuqtani nuqta qilib emas, difraksion dog‘ (Eyri dog‘i) qilib tasvirlaydi. Ikki nuqta Reley mezoniga ko‘ra, oraliq masofa d<sub>min</sub> ≈ 0,61λ/(n sin u) dan kichik bo‘lmasa ajraladi; A = n sin u — sonli apertura.</p>
       <div class="card"><h4>Parametrlar</h4><label class="lbl">Obyektiv aperturasi A</label>${seg('A',[[.2,'0,20 (8×)'],[.65,'0,65 (40×)'],[1.25,'1,25 (immersion)']],S3.A)}
-      ${slider('slm','To‘lqin uzunligi λ',400,700,10,'S3','lam','nm',0)}${slider('ssp','Nuqtalar orasidagi masofa',.1,3,.02,'S3','sep','mkm',2)}${slider('sgg','Umumiy kattalashtirish Γ',50,2000,10,'S3','G','',0)}</div>
+      ${slider('slm','To‘lqin uzunligi λ',400,700,10,'S3','lam','nm',0)}${slider('ssp','Nuqtalar orasidagi masofa',.1,3,.02,'S3','sep','µm',2)}${slider('sgg','Umumiy kattalashtirish Γ',50,2000,10,'S3','G','',0)}</div>
       <div class="card"><h4>Natija</h4><table class="sci facts"><tbody id="lv3"></tbody></table><canvas class="plot" id="pl3"></canvas>
       <div class="legend"><span><i style="background:#f5c45e"></i>obyektiv bergan tasvir</span><span><i style="background:#5fb4ff"></i>ko‘z sezgan (1′ ajrata olish bilan)</span></div>
-      <p class="note">Foydali kattalashtirish ≈ (500…1000)·A: undan kichikda ko‘z obyektiv ajratgan detallarni ko‘ra olmaydi, kattasida yangi detal ko‘rinmaydi — «bo‘sh» kattalashtirish. 1,25 — moyli immersion obyektiv (laboratoriya to‘plamida yo‘q, taqqoslash uchun). Eng yaxshi holda (immersion, A ≈ 1,25, binafsha nur λ ≈ 400 nm) d<sub>min</sub> ≈ 0,2 mkm.</p></div>`;}
+      <p class="note">Foydali kattalashtirish ≈ (500…1000)·A: undan kichikda ko‘z obyektiv ajratgan detallarni ko‘ra olmaydi, kattasida yangi detal ko‘rinmaydi — «bo‘sh» kattalashtirish. 1,25 — moyli immersion obyektiv (laboratoriya to‘plamida yo‘q, taqqoslash uchun). Eng yaxshi holda (immersion, A ≈ 1,25, binafsha nur λ ≈ 400 nm) d<sub>min</sub> ≈ 0,2 µm.</p></div>`;}
     el.innerHTML=`<div class="kicker">3-sahna · okulyar-mikrometr</div><h2>${{shkala:'Okulyar-mikrometrni kalibrlash',olchash:'Kichik obyekt o‘lchamini aniqlash',ajratish:'Ajrata olish chegarasi'}[md]}</h2>
     ${seg('mode',[['shkala','Kalibrlash'],['olchash','O‘lchash'],['ajratish','Ajrata olish']],md)}${body}
     ${md!=='ajratish'?chk('cktr',S3.truth,'#4ef2b0','Modeldagi haqiqiy qiymat')+'<p class="note" id="tru3"></p>':''}`;}
@@ -621,16 +621,16 @@ function bindPanel(el){
   ch('cktr',v=>{if(SCENE==='kattalashtirish')S2.truth=v;else S3.truth=v;live();});
 }
 function live(){
-  const t2=$('#tru2');if(t2){const g=geo2();t2.textContent=AL(S2.truth?`Modeldagi haqiqiy qiymat: Γ = ${f(OBV[MIC.ob].tr,2)} · ${f(OKV[MIC.ok].tr,2)} = ${f(g.Gt,1)}; qog‘oz ${f(S2.paper,1)} sm da l = ${f(S2.l,2)} mm kesma tasviri L = ${f(g.Lt,2)} mm.`:'');}
-  const t3=$('#tru3');if(t3)t3.textContent=AL(S3.truth?`Modeldagi haqiqiy qiymat: c = ${f(cOf(MIC.ob),2)} mkm/bo‘lim (${MIC.ob}×); ${SAMPLE[S3.sample].n.toLowerCase()} o‘rtacha qalinligi ${f(SAMPLE[S3.sample].d,1)} mkm.`:'');
-  const lv=$('#lv3');if(lv){const R=res3();lv.innerHTML=AL(`<tr><td>d<sub>min</sub> = 0,61·λ/A</td><td><b>${f(R.dmin,2)} mkm</b></td></tr>
+  const t2=$('#tru2');if(t2){const g=geo2();t2.textContent=AL(S2.truth?`Modeldagi haqiqiy qiymat: Γ = ${f(OBV[MIC.ob].tr,2)} · ${f(OKV[MIC.ok].tr,2)} = ${f(g.Gt,1)}; qog‘oz ${f(S2.paper,1)} cm da l = ${f(S2.l,2)} mm kesma tasviri L = ${f(g.Lt,2)} mm.`:'');}
+  const t3=$('#tru3');if(t3)t3.textContent=AL(S3.truth?`Modeldagi haqiqiy qiymat: c = ${f(cOf(MIC.ob),2)} µm/bo‘lim (${MIC.ob}×); ${SAMPLE[S3.sample].n.toLowerCase()} o‘rtacha qalinligi ${f(SAMPLE[S3.sample].d,1)} µm.`:'');
+  const lv=$('#lv3');if(lv){const R=res3();lv.innerHTML=AL(`<tr><td>d<sub>min</sub> = 0,61·λ/A</td><td><b>${f(R.dmin,2)} µm</b></td></tr>
     <tr><td>Obyektiv (Reley mezoni)</td><td class="${R.ok?'ok':'bad'}">${R.ok?'nuqtalar ajraladi':'ajralmaydi'} (botiqlik ${f(R.dip*100,0)} %)</td></tr>
-    <tr><td>Tasvirlar orasi 25 sm da Γ·d</td><td>${f(R.app,3)} mm</td></tr><tr><td>Ko‘z (2′ ≈ ${f(2*EYE,2)} mm)</td><td class="${R.eye?'ok':'bad'}">${R.eye?'yetarli':'kattalashtirish yetarli emas'}</td></tr>
+    <tr><td>Tasvirlar orasi 25 cm da Γ·d</td><td>${f(R.app,3)} mm</td></tr><tr><td>Ko‘z (2′ ≈ ${f(2*EYE,2)} mm)</td><td class="${R.eye?'ok':'bad'}">${R.eye?'yetarli':'kattalashtirish yetarli emas'}</td></tr>
     <tr><td>Foydali kattalashtirish 500A…1000A</td><td>${fi(R.u0)} … ${fi(R.u1)}${R.empty?' <span class="bad">(bo‘sh kattalashtirish)</span>':''}</td></tr>`);plot3();}
 }
 function plot3(){const cv=$('#pl3');if(!cv||!VW.R)return;const R=VW.R,N=R.N,j=N>>1,a=[],b=[];let m1=0,m2=0;for(let i=0;i<N;i++){m1=Math.max(m1,R.I[j*N+i]);m2=Math.max(m2,R.E[j*N+i]);}
   for(let i=0;i<N;i++){const X=(i+.5)/N*R.Wo-R.Wo/2;a.push([X,R.I[j*N+i]/m1]);b.push([X,R.E[j*N+i]/m2]);}
-  plotXY('pl3',-R.Wo/2,R.Wo/2,0,1.05,'x, mkm','I',[[a,'#f5c45e',2],[b,'#5fb4ff',2]]);}
+  plotXY('pl3',-R.Wo/2,R.Wo/2,0,1.05,'x, µm','I',[[a,'#f5c45e',2],[b,'#5fb4ff',2]]);}
 function plotBase(cv){const r=cv.getBoundingClientRect(),dpr=Math.min(devicePixelRatio,2);if(!r.width)return null;cv.width=r.width*dpr;cv.height=r.height*dpr;const x=cv.getContext('2d');x.scale(dpr,dpr);return{x,w:r.width,h:r.height};}
 function plotXY(id,x0,x1,y0,y1,xl,yl,series,dots){const cv=$('#'+id);if(!cv)return;const o=plotBase(cv);if(!o)return;const{x,w,h}=o,pl=36,pb=16,dg=v=>Math.abs(v)>=100?0:Math.abs(v)>=10?1:2;
   const X=v=>pl+(v-x0)/(x1-x0)*(w-pl-8),Y=v=>h-pb-(v-y0)/(y1-y0)*(h-pb-8);
@@ -679,10 +679,10 @@ function labels1(){const on=S1.names;leaders(on&&!document.body.classList.contai
   label('1sob',sh?'Obyektiv':'','#9fd0ff',sh&&Sw(P.ob));label('1sok',sh?'Okulyar':'','#9fd0ff',sh&&Sw(P.ok));
   label('1sF1',fl?'F_ob':'','#5fb4ff',fl&&Sw(P.Fo),1);label('1sF2',fl?'F′_ob':'','#5fb4ff',fl&&Sw(P.Fo2),1);label('1sF3',fl?'F_ok':'','#a98bff',fl&&Sw(P.Fk),1);label('1sF4',fl?'F′_ok':'','#a98bff',fl&&Sw(P.Fk2),1);
   label('1sAB',sh?'AB':'','#ff8f80',sh&&Sw(P.AB));label('1sA1',sh&&w?'A′B′':'','#ffb066',sh&&Sw(P.A1),1);label('1sA2',sh&&v?'A″B″':'','#c3adff',sh&&Sw(P.A2),1);
-  label('1sd',sh?'δ = 16 sm':'','#f5c45e',sh&&Sw(P.d));label('1sD',sh&&v?'D = 25 sm':'','#c3adff',sh&&Sw(P.D));label('1se',sh?'Ko‘z':'','#e9eef8',sh&&Sw(P.eye));}
+  label('1sd',sh?'δ = 16 cm':'','#f5c45e',sh&&Sw(P.d));label('1sD',sh&&v?'D = 25 cm':'','#c3adff',sh&&Sw(P.D));label('1se',sh?'Ko‘z':'','#e9eef8',sh&&Sw(P.eye));}
 function labels2(){const z=S2.zoom,r=S2.last&&S2.last.key===key2()?S2.rec[key2()]:null,y=PA.y;
   const nw=innerWidth<560;label('2el',z?'':nw?'Chap ko‘z':'Chap ko‘z — okulyarda','#9fd0ff',EL.clone().add(V3(-.016,.02,0)),1);label('2er',z?'':nw?'O‘ng ko‘z':'O‘ng ko‘z — qog‘ozda','#f5c45e',ER.clone().add(V3(.014,.022,0)));
-  label('2d',z?'':fF(S2.paper)+' sm','#f5c45e',ER.clone().lerp(V3(PP.cx,y,0),.55).add(V3(.008,0,0)));
+  label('2d',z?'':fF(S2.paper)+' cm','#f5c45e',ER.clone().lerp(V3(PP.cx,y,0),.55).add(V3(.008,0,0)));
   label('2om',z?'':'Obyekt-mikrometr','#dbe6ff',V3(-.04,YO,.014),1);label('2mm',z?'':'Millimetrli qog‘oz','#dbe6ff',V3(PP.cx+.02,y,.042));
   if(z&&r){const L=r.L[r.L.length-1],xm=(S2.last.pa+S2.last.pb)/2;label('2L','L = '+f(L,1)+' mm','#ffe7b0',V3(PP.cx+(xm-80)/1000-.013,y+.001,(62-40)/1000));}else label('2L','');
   label('2l',z?`l = ${f(S2.l,2)} mm tasviri`:'','#cfe0ff',V3(PP.cx-.07,y+.001,-.034));}
@@ -705,12 +705,12 @@ function draw(dt){
   if(SCENE==='tuzilish'){SB.g.visible=S1.scheme;if(S1.scheme&&S1.prog<1){S1.prog=clamp((performance.now()/1000-(S1.t0||0))/1.2,0,1);drawScheme(S1.prog);DIRTY.sch=false;}else if(DIRTY.sch){drawScheme(S1.prog);DIRTY.sch=false;}labels1();
     hud(`<span class="k">Mikroskop · tuzilish</span><br>Obyektiv <b>${MIC.ob}×</b> · okulyar <b>${MIC.ok}×</b> · Γ = Γ<sub>ob</sub>·Γ<sub>ok</sub> = <b>${MIC.ob*MIC.ok}</b>`);}
   else if(SCENE==='kattalashtirish'){if(DIRTY.ov){drawOverlay();DIRTY.ov=false;}labels2();const B=blurMM(),r=S2.rec[key2()];
-    hud(`<span class="k">Virtual o‘lchash (model)</span><br>${MIC.ob}× · ${MIC.ok}× · l = ${f(S2.l,2)} mm · qog‘oz <b>${fF(S2.paper)} sm</b> · fokus: <b>${B<=0?'aniq':B<=2?'biroz xira':'xira'}</b>${r?` · L̄ = <b>${f(stats(r.L).m,2)} mm</b>`:''}`);}
+    hud(`<span class="k">Virtual o‘lchash (model)</span><br>${MIC.ob}× · ${MIC.ok}× · l = ${f(S2.l,2)} mm · qog‘oz <b>${fF(S2.paper)} cm</b> · fokus: <b>${B<=0?'aniq':B<=2?'biroz xira':'xira'}</b>${r?` · L̄ = <b>${f(stats(r.L).m,2)} mm</b>`:''}`);}
   else{if(DIRTY.view){drawView();DIRTY.view=false;plot3();}labels3();VW.con.visible=true;
     if(!VW.ck){VW.ck=1;VW.g.updateWorldMatrix(true,false);setLine(VW.con,[V3(0,YES+.03,0),VW.g.localToWorld(V3(-.118,.02,0))]);}
     const md=S3.mode,cm=coinc(MIC.ob),al=Math.abs(S3.xs)<.05,R=md==='ajratish'?res3():null;
-    hud(`<span class="k">${md==='ajratish'?'Ajrata olish chegarasi':'Okulyar-mikrometr · '+MIC.ob+'×'}</span><br>`+(md==='shkala'?(al?`${cm.N} bo‘lim ↔ ${cm.M}·0,01 mm · c = <b>${f(10*cm.M/cm.N,MIC.ob===40?1:2)} mkm</b>`:'nol chiziqlarini ustma-ust qo‘ying'):
-      md==='olchash'?(S3.last?`oxirgi hisob: <b>${S3.last.N} bo‘lim</b>`:'namunani o‘lchang'):`λ = ${S3.lam} nm · A = ${f(S3.A,2)} · d<sub>min</sub> = <b>${f(R.dmin,2)} mkm</b> · Γ = ${S3.G}`));}
+    hud(`<span class="k">${md==='ajratish'?'Ajrata olish chegarasi':'Okulyar-mikrometr · '+MIC.ob+'×'}</span><br>`+(md==='shkala'?(al?`${cm.N} bo‘lim ↔ ${cm.M}·0,01 mm · c = <b>${f(10*cm.M/cm.N,MIC.ob===40?1:2)} µm</b>`:'nol chiziqlarini ustma-ust qo‘ying'):
+      md==='olchash'?(S3.last?`oxirgi hisob: <b>${S3.last.N} bo‘lim</b>`:'namunani o‘lchang'):`λ = ${S3.lam} nm · A = ${f(S3.A,2)} · d<sub>min</sub> = <b>${f(R.dmin,2)} µm</b> · Γ = ${S3.G}`));}
 }
 
 // ---------------- boshqaruv ----------------
@@ -747,8 +747,8 @@ function bindUI(){
     if(k>='1'&&k<='3')setScene(SCN[+k-1]);else if(k==='f'||k==='F')toggleFull();else if(k==='r'||k==='R')resetScene(SCENE);
     else if(k===' '&&e.target.nodeName!=='BUTTON'){e.preventDefault();go();}});
 }
-// ota sahifadagi «Ovozli namoyish»: {k3d:1, s, seed, ob (8|40), ok (7|10|15), scheme, names, iris, l (mm), zc, zf (mm), focus, paper (sm), n,
-//   zoom, truth, measure, all, rec, mode ('shkala'|'olchash'|'ajratish'), xs (mkm), align, sample ('soch'|'kristall'), A, lam (nm), sep (mkm), G, go, reset}
+// ota sahifadagi «Ovozli namoyish»: {k3d:1, s, seed, ob (8|40), ok (7|10|15), scheme, names, iris, l (mm), zc, zf (mm), focus, paper (cm), n,
+//   zoom, truth, measure, all, rec, mode ('shkala'|'olchash'|'ajratish'), xs (µm), align, sample ('soch'|'kristall'), A, lam (nm), sep (µm), G, go, reset}
 const NUM={iris:['MIC',10,100],paper:['S2',20,30],zc:['S2',-3,3],zf:['S2',-.1,.1],xs:['S3',-60,60],lam:['S3',400,700],sep:['S3',.1,3],G:['S3',50,2000]};
 function tellParent(){if(INFRAME)try{window.parent.postMessage({k3d:'ready'},location.origin==='null'?'*':location.origin);}catch(e){}}
 function command(d){

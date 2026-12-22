@@ -144,7 +144,7 @@ const C_TH=3.0;            // termometrning suvga botgan qismi: shisha ≈ 3,1 g
 const CK=C_AL*M_CUP/1000+C_TH; // modeldagi «haqiqiy» C_k = 40,0 + 3,0 = 43,0 J/K
 const TROOM=22;            // xona temperaturasi, °C (model)
 // Atrof bilan issiqlik almashinuvi (Nyuton qonuni) — model baholari:
-//  KW: ichki stakan → havo qatlami → tashqi idish: λ_havo = 0,026 W/(m·K) (CRC) × yuza ≈ 0,022 m² / qatlam ≈ 1,2 sm, nurlanish va qopqoq bilan ≈ 0,05 W/K;
+//  KW: ichki stakan → havo qatlami → tashqi idish: λ_havo = 0,026 W/(m·K) (CRC) × yuza ≈ 0,022 m² / qatlam ≈ 1,2 cm, nurlanish va qopqoq bilan ≈ 0,05 W/K;
 //  KO: qopqoq ochiq turganda ochiq suv sirtidan (konveksiya + bug'lanish) qo'shimcha ≈ 0,09 W/K;
 //  RB: quyish paytida issiq suvning sovishi: ochiq stakandagi 70 °C li suv ≈ 1,6 K/min soviydi (baho) → 5,6·10⁻⁴ 1/s × (t₂ − t_xona).
 const KW=.05, KO=.09, RB=5.6e-4;
@@ -236,8 +236,8 @@ const cutCyl=(r,h,mat,open=true,n=48)=>new THREE.Mesh(new THREE.CylinderGeometry
 const BY=.76;
 const K={RO:.056,HO:.125,RI:.034,HI:.09,cb:BY+.018,lid:BY+.129,rod:-.12,up:.15,sw:1.2,
   BX:-.31,BZ:.03,pan:BY+.051,MX:-.17,MZ:-.13,HX:.25,hp:BY+.032,MH:.24,MR:.0195,BR:.034,BH:.09};
-const A_CUP=Math.PI*3.32*3.32, A_MZ=Math.PI*1.85*1.85, A_BK=Math.PI*3.3*3.3, EXTRA=80; // ichki yuzalar, sm²; stakanda ortiqcha issiq suv, g
-const YT=T=>.09+T*.002; // termometr: 0 °C belgisi kolba tubidan 9 sm yuqorida, 1 °C = 2 mm (model)
+const A_CUP=Math.PI*3.32*3.32, A_MZ=Math.PI*1.85*1.85, A_BK=Math.PI*3.3*3.3, EXTRA=80; // ichki yuzalar, cm²; stakanda ortiqcha issiq suv, g
+const YT=T=>.09+T*.002; // termometr: 0 °C belgisi kolba tubidan 9 cm yuqorida, 1 °C = 2 mm (model)
 const O={};               // harakatlanuvchi qismlar
 function scaleTex(){return cvTex(48,1024,(x,w,h)=>{x.fillStyle='#f2f0e8';x.fillRect(0,0,w,h);x.fillStyle=x.strokeStyle='#1d2433';x.font='bold 15px Inter,Arial';x.textAlign='left';
   for(let T=-2;T<=102;T++){const y=h-(T+2)/104*h,L=T%10===0?20:T%5===0?14:8;x.lineWidth=T%10===0?2:1;x.beginPath();x.moveTo(0,y);x.lineTo(L,y);x.stroke();if(T%10===0&&T>=0&&T<=100)x.fillText(String(T),22,y+5);}});}

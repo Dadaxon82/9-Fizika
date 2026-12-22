@@ -330,7 +330,7 @@ const TP={};
 function tapeTex(){return cvTex(4096,74,(x,w,h)=>{x.fillStyle='#f2d03b';x.fillRect(0,0,w,h);const s=w/720;x.textAlign='left';
   for(let mm=0;mm<=720;mm++){const px=mm*s,c=mm%10===0,hf=mm%5===0;x.fillStyle='#111';x.fillRect(px-.8,0,c?2.4:1.6,c?30:hf?20:12);
     if(c&&mm>0){x.fillStyle=mm%100===0?'#c41919':'#111';x.font='bold 27px Inter,Arial';x.fillText(String(mm/10),px+3,60);}}
-  x.fillStyle='#111';x.font='bold 16px Inter,Arial';x.fillText('sm',6,66);});}
+  x.fillStyle='#111';x.font='bold 16px Inter,Arial';x.fillText('cm',6,66);});}
 function buildTape(){const g=new THREE.Group();TP.g=g;scene.add(g);const m=new THREE.Mesh(new THREE.PlaneGeometry(7.2,.13),scl(tapeTex(),{emissive:0x9a9a9a}));m.position.x=3.6;g.add(m);
   box(g,.012,.15,.07,-.006,0,-.03,std(0x9a7a2a,{metalness:.7,roughness:.35}));g.position.set(0,YK-.075,Z0+.475);}
 // ---- soat tipidagi indikator (0,01 mm; to'liq aylanish 1 mm; kichik shkala — millimetrlar) ----

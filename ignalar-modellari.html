@@ -321,7 +321,7 @@ function protTex(){return cvTex(1024,1024,(x,w)=>{const c=w/2,R=c-4,k=R/PRR;x.fi
 function rulerTex(bot){return cvTex(2048,256,(x,w,h)=>{const k=w/160,Y=v=>bot?h-v*k:v*k;x.fillStyle='rgba(236,244,255,.42)';x.fillRect(0,0,w,h);
   x.fillStyle='rgba(16,26,52,.95)';x.textAlign='center';x.textBaseline=bot?'bottom':'top';x.font=`600 ${3.6*k}px Inter,Arial`;
   for(let mm=0;mm<=150;mm++){const X=(5+mm)*k,L=mm%10===0?6.2:mm%5===0?4.4:2.8;x.fillRect(X-1.3,bot?h-L*k:0,2.6,L*k);if(mm%10===0)x.fillText(String(mm/10),X,Y(L+.8));}
-  x.font=`600 ${2.6*k}px Inter,Arial`;x.fillText('sm',157*k,Y(7.2));x.fillRect(0,bot?h-1.5:0,w,1.5);});}
+  x.font=`600 ${2.6*k}px Inter,Arial`;x.fillText('cm',157*k,Y(7.2));x.fillRect(0,bot?h-1.5:0,w,1.5);});}
 function makeRuler(tex,zc){const g=new THREE.Group(),b=new THREE.Mesh(new THREE.BoxGeometry(160,1.5,20),new THREE.MeshStandardMaterial({color:0xdcecff,transparent:true,opacity:.28,roughness:.15,depthWrite:false}));
   b.position.set(75,-.75,zc);const p=new THREE.Mesh(new THREE.PlaneGeometry(160,20),new THREE.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}));p.rotation.x=-Math.PI/2;p.position.set(75,.06,zc);p.renderOrder=6;b.renderOrder=5;
   g.add(b,p);G[1].add(g);return g;}

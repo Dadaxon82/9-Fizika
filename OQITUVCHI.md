@@ -21,13 +21,13 @@ To‘liq shakli saytda: `oqituvchi.html`.
 
 | Kod | Ish |
 |---|---|
-| `lab-01.html` | Molekula ölçamini mexanik modelda baholaş |
-| `lab-02.html` | Sinf xonasidagi havoning ziçligi va massasi |
-| `lab-03.html` | Boyl–Mariott qonunini tekşiriş |
-| `lab-04.html` | Şarl qonunini tekşiriş |
-| `lab-05.html` | Jismlarda issiqlik muvozanatini örganiş |
-| `lab-06.html` | Qattiq jismning soliştirma issiqlik siğimini aniqlaş |
-| `lab-07.html` | Turli temperaturali suv aralaştirilganda issiqlik miqdorlarini taqqoslaş |
+| `lab-01.html` | Molekula o‘lchamini mexanik modelda baholash |
+| `lab-02.html` | Sinf xonasidagi havoning zichligi va massasi |
+| `lab-03.html` | Boyl–Mariott qonunini tekshirish |
+| `lab-04.html` | Sharl qonunini tekshirish |
+| `lab-05.html` | Jismlarda issiqlik muvozanatini o‘rganish |
+| `lab-06.html` | Qattiq jismning solishtirma issiqlik sig‘imini aniqlash |
+| `lab-07.html` | Turli temperaturali suv aralashtirilganda issiqlik miqdorlarini taqqoslash |
 
 Rejimlar: «Avval kuzataman» va «O‘zim bajaraman». Baholash 10 ball: jihoz va xavfsizlik, o‘lchash, hisob, jadval, xulosa (har biri 2 ball).
 

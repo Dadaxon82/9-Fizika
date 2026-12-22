@@ -116,10 +116,10 @@ input[type="checkbox"]{width:24px;height:24px}
 //  Sahna 1 «yassi»: qaytish qonuni (lazer, transportir, normal), shamning mavhum tasviri; ikki ko'zgu: N = 360°/φ − 1.
 //  Sahna 2 «kozgu»: botiq va qavariq sferik ko'zgu, to'rt qulay nur, 1/d + 1/d′ = 1/F, F = R/2; fara va avtomobil ko'zgusi.
 //  Sahna 3 «linza»: yig'uvchi va sochuvchi yupqa linza, uch qulay nur, ekran (aniq tasvir faqat d′ da), D = 1/F.
-//  Sahna 4 «asbob»: lupa (Γ ≈ 25 sm/F), mikroskop (Γ ≈ δ·25 sm/(F₁F₂)), Kepler teleskopi (Γ = F₁/F₂).
+//  Sahna 4 «asbob»: lupa (Γ ≈ 25 cm/F), mikroskop (Γ ≈ δ·25 cm/(F₁F₂)), Kepler teleskopi (Γ = F₁/F₂).
 //  Ishoralar ma'ruzadagidek: F > 0 — yig'uvchi linza / botiq ko'zgu; d′ < 0 — mavhum tasvir; Γ = −d′/d.
-//  Masshtab: 2–3-sahnalarda 1 birlik = 10 sm, balandliklar 3 marta cho'zilgan (affin cho'zish nurlar yasashini buzmaydi);
-//  lupa — 1 birlik = 2 sm; mikroskop va teleskop — masshtabsiz sxema (jadvaldagi qiymatlar haqiqiy).
+//  Masshtab: 2–3-sahnalarda 1 birlik = 10 cm, balandliklar 3 marta cho'zilgan (affin cho'zish nurlar yasashini buzmaydi);
+//  lupa — 1 birlik = 2 cm; mikroskop va teleskop — masshtabsiz sxema (jadvaldagi qiymatlar haqiqiy).
 //  ?embed=1 — ma'ruza ichida; #yassi, #kozgu, #linza, #asbob — introsiz shu sahnadan. Ota sahifa postMessage orqali boshqaradi.
 // =====================================================================
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -244,7 +244,7 @@ function setPost(m,x,yt){const h=yt-FLY-.1;m.visible=h>.05;m.scale.y=Math.max(h,
 function bench(G,x0,x1){const fl=new THREE.Group();fl.position.y=FLY;floor(fl);G.add(fl);
   const r=cast(new THREE.Mesh(new THREE.BoxGeometry(x1-x0,.1,.42),std(0x3a465e,{metalness:.5,roughness:.4})));r.position.set((x0+x1)/2,FLY+.05,0);G.add(r);
   const ax=new THREE.Mesh(new THREE.CylinderGeometry(.007,.007,x1-x0,6),new THREE.MeshBasicMaterial({color:0x8fa6cf,transparent:true,opacity:.5}));ax.rotation.z=Math.PI/2;ax.position.x=(x0+x1)/2;G.add(ax);}
-// relsdagi chizg'ich: belgilar har 5 sm da, sonlar — ko'zgu (linza) dan masofa, sm
+// relsdagi chizg'ich: belgilar har 5 cm da, sonlar — ko'zgu (linza) dan masofa, cm
 function ruler(G,x0,x1,sx){const L=x1-x0,W=Math.min(2048,Math.round(L*80)),st=5*sx,t=cTex(W,64,(x,w,h)=>{x.fillStyle='#132546';x.fillRect(0,0,w,h);x.fillStyle='#cfe0ff';x.font='bold 22px Inter,Arial';x.textAlign='center';
     for(let i=Math.ceil(x0/st-1e-9);i*st<=x1+1e-9;i++){const v=i*st,px=(v-x0)/L*w,s=Math.round(Math.abs(v)/sx);x.fillRect(px-1,0,2,s%10?12:22);if(s%20===0)x.fillText(String(s),px,50);}});
   t.anisotropy=8;const m=new THREE.Mesh(new THREE.PlaneGeometry(L,.34),new THREE.MeshStandardMaterial({map:t,roughness:.8}));m.rotation.x=-Math.PI/2;m.position.set((x0+x1)/2,FLY+.105,.02);G.add(m);}
@@ -308,7 +308,7 @@ function updYassi(go){const S=ST.yassi,paths=[],Lb=[];YJ.one.visible=!S.two;YJ.t
       paths.push({p:[P0,M,T],c,lit:true},{p:[M,Pi],c,d:true,t0:P0.distanceTo(M)});});
     YJ.eye.position.copy(E);YJ.eye.lookAt(Mav.multiplyScalar(1/3));
     paths.push({p:[V3(x,.015,z),V3(-x,.015,z)],c:0xcfe0ff,d:true,o:.55,w:.008});
-    Lb.push(['y_c','sham','#ffd9a0',V3(x,1.4,z)],['y_i','mavhum tasvir','#8fc4ff',V3(-x,1.4,z)],['y_d1',`${S.a} sm`,'#cfe0ff',V3(x/2,.06,z+.2)],['y_d2',`${S.a} sm`,'#cfe0ff',V3(-x/2,.06,z+.2)],['y_e','ko‘z','#ffffff',E.clone().add(V3(0,.3,0))]);}
+    Lb.push(['y_c','sham','#ffd9a0',V3(x,1.4,z)],['y_i','mavhum tasvir','#8fc4ff',V3(-x,1.4,z)],['y_d1',`${S.a} cm`,'#cfe0ff',V3(x/2,.06,z+.2)],['y_d2',`${S.a} cm`,'#cfe0ff',V3(-x/2,.06,z+.2)],['y_e','ko‘z','#ffffff',E.clone().add(V3(0,.3,0))]);}
   else{const ph=S.mang*DEG,n=Math.round(360/S.mang),T=new THREE.Matrix4().makeTranslation(0,0,YJ.r);
     YJ.mA.rotation.y=-ph/2-Math.PI/2;YJ.mB.rotation.y=ph/2-Math.PI/2;
     // m-tasvir bissektrisadan m·φ burchakda: juft m — burish, toq m — m·φ/2 chiziqqa nisbatan aks (o'ng-chap almashadi)
@@ -321,7 +321,7 @@ function updYassi(go){const S=ST.yassi,paths=[],Lb=[];YJ.one.visible=!S.two;YJ.t
 function drawYassi(dt){if(!ST.yassi.two)return;if(!paused)YJ.t+=dt*SLOW;
   YJ.imgs.forEach(g=>{if(!g.visible)return;const o=clamp((YJ.t-g.userData.t)/.5,0,1);g.userData.mats.forEach(([m,o0])=>m.opacity=o0*o);});}
 
-// ---- 2-sahna: sferik ko'zgular (q — ko'zgu oldidagi masofa, sm; displeyda x = −q·0,1) ----
+// ---- 2-sahna: sferik ko'zgular (q — ko'zgu oldidagi masofa, cm; displeyda x = −q·0,1) ----
 const KJ={};
 function buildKozgu(){bench(G2,-15,5);ruler(G2,-15,0,.1);
   KJ.mir=new THREE.Mesh(new THREE.BufferGeometry(),std(0xd6e4fa,{metalness:.2,roughness:.2,emissive:0x1a2a48,transparent:true,opacity:.6,depthWrite:false,side:THREE.DoubleSide}));KJ.mir.renderOrder=3;
@@ -359,27 +359,27 @@ function updKozgu(go){
       if(!conc&&(t==='f'||t==='p'))paths.push({p:[H,V3(X(F),0)],c,d:true,t0});
       if(!conc&&t==='c')paths.push({p:[H,V3(X(2*F),0)],c,d:true,t0});}
     if(I&&Math.abs(dp)<=150&&Math.abs(I.y)<7){KJ.img.visible=true;KJ.xs.push(I.x);KJ.top=Math.max(KJ.top,I.y);KJ.img.position.set(I.x,0,0);KJ.img.setH(I.y);KJ.img.setCol(dp>0?COL.img:COL.vimg);
-      Lb.push(['k_i',dp>0?'haqiqiy tasvir':'mavhum tasvir',dp>0?'#ffb36b':'#8fc4ff',V3(I.x+.1,I.y+(I.y>0?.32:-.32))],['k_dp',`d′ = ${fx(dp,1)} sm`,'#ffd9a8',V3(I.x,FLY+.5,.3)]);}
+      Lb.push(['k_i',dp>0?'haqiqiy tasvir':'mavhum tasvir',dp>0?'#ffb36b':'#8fc4ff',V3(I.x+.1,I.y+(I.y>0?.32:-.32))],['k_dp',`d′ = ${fx(dp,1)} cm`,'#ffd9a8',V3(I.x,FLY+.5,.3)]);}
     else Lb.push(['k_i',isFinite(dp)?'tasvir juda uzoqda':'tasvir cheksizlikda: qaytgan nurlar parallel','#ffb36b',V3(-4,2.6)]);
-    Lb.push(['k_o','buyum','#ff8a8a',V3(P0.x,P0.y+.32)],['k_d',`d = ${fx(d,1)} sm`,'#ffffff',V3(P0.x,FLY+.5,.3)]);
+    Lb.push(['k_o','buyum','#ff8a8a',V3(P0.x,P0.y+.32)],['k_d',`d = ${fx(d,1)} cm`,'#ffffff',V3(P0.x,FLY+.5,.3)]);
     KJ.top=Math.max(KJ.top,yb)+.5;Object.assign(res,{d,dp,Gm,hp});}
   else if(S.app==='fara'){const Lp=V3(X(F),0);KJ.lamp.visible=true;KJ.lamp.position.copy(Lp);A=3;
     for(const k of [-.92,-.66,-.4,-.14,.14,.4,.66,.92]){const Y0=k*A,H=V3(xs(Math.abs(Y0)),Y0);paths.push({p:[Lp,H,V3(B[0],Y0)],c:COL.r1,lit:true});}
     const x1=xs(A),len=x1-B[0];KJ.beam.visible=true;KJ.beam.scale.set(A*.97,len,A*.97);KJ.beam.position.set((x1+B[0])/2,0,0);
-    Lb.push(['k_l',`lampa fokusda: ${fx(F,1)} sm`,'#ffe7a0',V3(Lp.x,.5)],['k_b','parallel dasta','#ffd27a',V3(-11,A+.35)]);}
-  else{// qavariq ko'zguning ko'rish maydoni — yuqoridan, gorizontal tekislikda: ko'z o'qda 50 sm da, ko'zgu diametri 20 sm; chetki nurlar sferadan aniq qaytadi
+    Lb.push(['k_l',`lampa fokusda: ${fx(F,1)} cm`,'#ffe7a0',V3(Lp.x,.5)],['k_b','parallel dasta','#ffd27a',V3(-11,A+.35)]);}
+  else{// qavariq ko'zguning ko'rish maydoni — yuqoridan, gorizontal tekislikda: ko'z o'qda 50 cm da, ko'zgu diametri 20 cm; chetki nurlar sferadan aniq qaytadi
     const e=50,a=10,qs=-(R-Math.sqrt(R*R-a*a)),Ed=V3(X(e),0),fc=[],fp=[],Lf=7.5;let thc=0;A=a*SX;
     KJ.eye.visible=true;KJ.eye.position.copy(Ed);KJ.eye.lookAt(V3(0,0,0));
     for(const sg of [1,-1]){const nq=(qs+R)/R,ny=sg*a/R,vq0=qs-e,vy0=sg*a,vl=Math.hypot(vq0,vy0),vq=vq0/vl,vy=vy0/vl,dn=vq*nq+vy*ny,rq=vq-2*dn*nq,ry=vy-2*dn*ny;
       thc=Math.atan2(Math.abs(ry),rq);const Md=V3(X(qs),0,sg*A),Mp=V3(0,0,sg*A),Ec=Md.clone().addScaledVector(V3(-rq,0,ry).normalize(),Lf),Ep=Mp.clone().addScaledVector(V3(-e,0,sg*a).normalize(),Lf);
       fc.push(Md,Ec);fp.push(Mp,Ep);paths.push({p:[Ec,Md,Ed],c:COL.fov,lit:true},{p:[Ep,Mp,Ed],c:COL.pl,d:true,o:.75});}
     const thp=Math.atan(a/e);fan(KJ.cc,[fc[0],fc[1],fc[3],fc[2]]);fan(KJ.cp,[fp[0],fp[1],fp[3],fp[2]]);KJ.cc.visible=KJ.cp.visible=true;Object.assign(res,{thc,thp});
-    Lb.push(['k_e','ko‘z (50 sm)','#ffffff',V3(Ed.x,.35)],['k_fc',`qavariq ko‘zgu: ${fx(2*thc/DEG,0)}°`,'#5fe8ff',fc[3].clone().add(V3(.2,.15,0))],['k_fp',`yassi ko‘zgu: ${fx(2*thp/DEG,0)}°`,'#cfd9ef',fp[3].clone().add(V3(-1.4,.15,.3))]);}
+    Lb.push(['k_e','ko‘z (50 cm)','#ffffff',V3(Ed.x,.35)],['k_fc',`qavariq ko‘zgu: ${fx(2*thc/DEG,0)}°`,'#5fe8ff',fc[3].clone().add(V3(.2,.15,0))],['k_fp',`yassi ko‘zgu: ${fx(2*thp/DEG,0)}°`,'#cfd9ef',fp[3].clone().add(V3(-1.4,.15,.3))]);}
   KJ.mir.geometry.dispose();if(tv){KJ.mir.geometry=stripGeo(ya,yb,xs,.5);setPost(KJ.mpost,xs(-ya)+.04,ya);}else{KJ.mir.geometry=capGeo(A,xs);setPost(KJ.mpost,xs(A)+.04,-A);}
   KJ.rim.visible=!tv;KJ.rim.scale.setScalar(A);KJ.rim.position.x=xs(A)+.035;
   KJ.beams.set(paths);if(go)KJ.beams.go();setLabels('kozgu',Lb);KJ.res=res;liveKozgu();}
 
-// ---- 3-sahna: yupqa linza (x — linzadan masofa, sm; displeyda x·0,1, balandlik y·0,3) ----
+// ---- 3-sahna: yupqa linza (x — linzadan masofa, cm; displeyda x·0,1, balandlik y·0,3) ----
 const LJ={};
 function buildLinza(){bench(G3,-9,13);ruler(G3,-9,13,.1);LJ.l=lensObj(G3);
   const pl=new THREE.Line(new THREE.BufferGeometry().setFromPoints([V3(0,-4.2),V3(0,4.2)]),new THREE.LineDashedMaterial({color:0x8fb3e8,dashSize:.1,gapSize:.08,transparent:true,opacity:.35}));pl.computeLineDistances();G3.add(pl);
@@ -407,10 +407,10 @@ function updLinza(go){const S=ST.linza,Fs=(S.lens==='yig'?1:-1)*S.F,d=S.d,h=S.h,
     if(t==='p'&&Fs<0)paths.push({p:[H,V3(X(Fs),0)],c,d:true,t0});}
   LJ.imgR.visible=LJ.imgV.visible=false;
   if(I&&Math.abs(dp)<=130&&Math.abs(I.y)<6){const g=dp>0?LJ.imgR:LJ.imgV,sc=k*Math.abs(Gm);g.visible=!(dp>0&&S.screen&&Math.abs(S.scr-dp)<3);g.position.set(I.x,0,0);g.scale.set(sc,k*Gm,sc);LJ.xs.push(I.x);LJ.top=Math.max(LJ.top,I.y);
-    Lb.push(['l_i',dp>0?'haqiqiy tasvir':'mavhum tasvir',dp>0?'#ffb36b':'#8fc4ff',V3(I.x+.15,I.y+(I.y>0?.3:-.3))],['l_dp',`d′ = ${fx(dp,1)} sm`,'#ffd9a8',V3(I.x,FLY+.5,.3)]);}
+    Lb.push(['l_i',dp>0?'haqiqiy tasvir':'mavhum tasvir',dp>0?'#ffb36b':'#8fc4ff',V3(I.x+.15,I.y+(I.y>0?.3:-.3))],['l_dp',`d′ = ${fx(dp,1)} cm`,'#ffd9a8',V3(I.x,FLY+.5,.3)]);}
   else Lb.push(['l_i',isFinite(dp)?'tasvir juda uzoqda':'tasvir cheksizlikda: singan nurlar parallel','#ffb36b',V3(4,2.6)]);
   Lb.push(['l_F','F','#5fb4ff',V3(X(-S.F),-.3)],['l_F2','F′','#5fb4ff',V3(X(S.F),-.3)],['l_2F','2F','#f5c45e',V3(X(-2*S.F),-.3)],['l_2F2','2F′','#f5c45e',V3(X(2*S.F),-.3)],['l_O','O','#cfd9ef',V3(.12,-.3)],
-    ['l_o','buyum','#ff8a8a',V3(P0.x,P0.y+.3)],['l_d',`d = ${fx(d,1)} sm`,'#ffffff',V3(P0.x,FLY+.5,.3)],['l_s',S.screen?'ekran':'','#cfe0ff',LJ.sL]);
+    ['l_o','buyum','#ff8a8a',V3(P0.x,P0.y+.3)],['l_d',`d = ${fx(d,1)} cm`,'#ffffff',V3(P0.x,FLY+.5,.3)],['l_s',S.screen?'ekran':'','#cfe0ff',LJ.sL]);
   LJ.top+=.4;LJ.beams.set(paths);if(go)LJ.beams.go();setLabels('linza',Lb);LJ.res={Fs,d,h,dp,Gm,hp};placeScreen();liveLinza();}
 function placeScreen(){const S=ST.linza;LJ.scr.visible=S.screen;LJ.scr.position.x=S.scr*.1;LJ.sL.set(S.scr*.1,1.05,0);drawScreen();}
 // ekrandagi manzara: shamning teskari tasviri; har bir nuqta diametri b = 2A·|s − d′|/d′ bo'lgan dog'ga yoyiladi (xiralik)
@@ -423,7 +423,7 @@ function drawScreen(){const S=ST.linza,R=LJ.res;if(!R)return;const c=LJ.scv,x=c.
   const g=x.createRadialGradient(0,0,0,0,0,1);g.addColorStop(0,`rgba(255,250,225,${q})`);g.addColorStop(.45,`rgba(255,200,90,${.8*q})`);g.addColorStop(1,'rgba(255,150,40,0)');
   x.fillStyle=g;x.beginPath();x.arc(0,0,1,0,7);x.fill();x.restore();LJ.stex.needsUpdate=true;}
 function focusScr(){const S=ST.linza,R=LJ.res;if(!R||!isFinite(R.dp)||R.dp<=0){toast('Tasvir mavhum yoki cheksizlikda — uni ekranda tutib bo‘lmaydi.');return;}
-  if(R.dp>120){toast('Tasvir ekran yeta oladigan masofadan (120 sm) uzoqda.');return;}
+  if(R.dp>120){toast('Tasvir ekran yeta oladigan masofadan (120 cm) uzoqda.');return;}
   S.screen=true;LJ.foc={a:S.scr,b:Math.round(R.dp*1e6)/1e6,t:0};updLinza(false);}
 function drawLinza(dt){const S=ST.linza,F=LJ.foc;if(!F||paused)return;F.t=Math.min(1,F.t+dt*SLOW/1.8);const u=F.t<.5?2*F.t*F.t:1-Math.pow(-2*F.t+2,2)/2;
   S.scr=F.t>=1?F.b:F.a+(F.b-F.a)*u;if(F.t>=1)LJ.foc=null;updLinza(false);setSl('lsc',S.scr);}
@@ -439,7 +439,7 @@ const mp=(v,a,b,c,e)=>c+(e-c)*(v-a)/(b-a);
 function updAsbob(go){const S=ST.asbob,paths=[],Lb=[];S.dl=Math.min(S.dl,+(.85*S.Fl).toFixed(2));
   [AJ.l1,AJ.l2].forEach(o=>{o.m.visible=o.r.visible=o.p.visible=false;});[AJ.tube,AJ.slide,AJ.obj,AJ.i1,AJ.i2,AJ.star,AJ.dot,...AJ.mk].forEach(o=>o.visible=false);
   const mk=(i,x,t)=>{AJ.mk[i].visible=true;AJ.mk[i].position.set(x,0,0);Lb.push([`a_m${i}`,t,i<2?'#f5c45e':'#5fb4ff',V3(x,-.3)]);};
-  if(S.mode==='lupa'){// o'z masshtabida: 1 birlik = 2 sm
+  if(S.mode==='lupa'){// o'z masshtabida: 1 birlik = 2 cm
     const sc=.3,F=S.Fl,d=S.dl,h=1,dp=img(F,d),Gm=-dp/d,P0=V3(-d*sc,h*sc),I=V3(dp*sc,Gm*h*sc),B=[-26,2.8,-5,6];
     setLens(AJ.l1,0,1.4,clamp(.5*5/F,.14,.6),true);AJ.obj.visible=true;AJ.obj.position.set(P0.x,0,0);AJ.obj.setH(P0.y);
     AJ.box=[Math.min(-F*sc,Math.abs(I.x)<26?I.x:0)-1,2.6,-1.6,Math.max(1.4,Math.abs(I.x)<26?I.y:0)+.6];
@@ -509,9 +509,9 @@ const seg=(k,list,cur)=>`<div class="seg">${list.map(([v,t])=>`<button type="but
 const GO=`<div class="row" style="margin-top:10px"><button type="button" class="btn gold" id="bgo">▶ Nurlarni qayta yuborish <small>(probel — pauza)</small></button></div>`;
 const LEG=l=>`<div class="legend">${l.map(([c,t])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')}<span><i class="dsh"></i>davomi, yasash chizig‘i</span></div>`;
 const NOTE_SIGN='Ishoralar ma’ruzadagidek: 1/d + 1/d′ = 1/F; yig‘uvchi linza va botiq ko‘zgu uchun F > 0, sochuvchi linza va qavariq ko‘zgu uchun F < 0 (fokus mavhum); haqiqiy tasvir uchun d′ > 0, mavhum tasvir uchun d′ < 0; Γ = h′/h = −d′/d, manfiy Γ — tasvir teskari.';
-const NOTE_SCALE='Chizmada masofalar o‘z masshtabida (1 katak — 10 sm), balandliklar esa nurlar yaqqol ko‘rinishi uchun 3 marta cho‘zilgan; hisoblar haqiqiy qiymatlarda.';
+const NOTE_SCALE='Chizmada masofalar o‘z masshtabida (1 katak — 10 cm), balandliklar esa nurlar yaqqol ko‘rinishi uchun 3 marta cho‘zilgan; hisoblar haqiqiy qiymatlarda.';
 const RG=[['d > 2F','haqiqiy, teskari, kichraygan','fotoapparat, ko‘z'],['d = 2F','haqiqiy, teskari, buyumga teng','d′ = 2F'],['F < d < 2F','haqiqiy, teskari, kattalashgan','proyektor'],['d = F','tasvir hosil bo‘lmaydi','nurlar parallel'],['d < F','mavhum, to‘g‘ri, kattalashgan','lupa']];
-const RH={yassi:['O‘lchov','Natija'],kozgu:['Ko‘zgu','R, sm','d, sm','d′, sm','Γ'],linza:['Linza','F, sm','d, sm','d′, sm','Γ'],asbob:['Asbob','Parametrlar','Γ']};
+const RH={yassi:['O‘lchov','Natija'],kozgu:['Ko‘zgu','R, cm','d, cm','d′, cm','Γ'],linza:['Linza','F, cm','d, cm','d′, cm','Γ'],asbob:['Asbob','Parametrlar','Γ']};
 function recTable(){const r=REC[SCENE],h=RH[SCENE];return`<div class="card"><h4>O‘lchovlar jadvali</h4><table class="sci"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.length?r.map(row=>`<tr>${row.map(c=>`<td>${c}</td>`).join('')}</tr>`).join(''):`<tr><td colspan="${h.length}">Hali yozilmagan</td></tr>`}</table>
   <div class="row" style="margin-top:8px"><button type="button" class="btn" id="brec">Yozib olish</button><button type="button" class="btn" id="brecc">Tozalash</button></div></div>`;}
 function renderPanel(){const el=$('#sideInner'),s=SCENE,S=ST[s];let H='';
@@ -519,38 +519,38 @@ function renderPanel(){const el=$('#sideInner'),s=SCENE,S=ST[s];let H='';
     <p>Tushgan nur, qaytgan nur va tushish nuqtasida ko‘zgu sirtiga o‘tkazilgan normal bir tekislikda yotadi; qaytish burchagi tushish burchagiga teng: β = α. Yassi ko‘zgudagi tasvir mavhum, to‘g‘ri, buyumga teng va ko‘zguga nisbatan simmetrik joylashadi.</p>
     <div class="card"><h4>Tajriba</h4>${seg('two',[['0','Bitta ko‘zgu'],['1','Ikki ko‘zgu']],S.two?'1':'0')}
     ${S.two?`<label class="lbl" for="ymg">Ko‘zgular orasidagi burchak φ<b id="ymgV">${S.mang}°</b></label><input type="range" id="ymg" min="0" max="${MANG.length-1}" step="1" value="${MANG.indexOf(S.mang)}">`
-      :slider('yan','Tushish burchagi α',0,80,1,'yassi','ang','°')+slider('ya','Shamdan ko‘zgugacha masofa',10,50,1,'yassi','a','sm')}
+      :slider('yan','Tushish burchagi α',0,80,1,'yassi','ang','°')+slider('ya','Shamdan ko‘zgugacha masofa',10,50,1,'yassi','a','cm')}
     ${GO}${slowSeg()}</div>
     <div class="card"><h4>Natija</h4><table class="sci facts"><tbody id="tab"></tbody></table><p class="note">${S.two?'Har bir tasvir nurlarning ikki ko‘zguda ketma-ket qaytishidan hosil bo‘ladi va sham atrofidagi aylanada yotadi. Toq sondagi qaytishdan hosil bo‘lgan tasvirda o‘ng va chap almashadi (bayroqchaga qarang). N = 360°/φ − 1 formulasi 360°/φ butun son bo‘lganda bajariladi.'
       :'Burchaklar normaldan o‘lchanadi. Ko‘zga tushgan nurlarning ko‘zgu ortidagi davomlari (shtrix chiziqlar) bitta nuqtada kesishadi: ko‘z tasvirni shu yerda ko‘radi, lekin u yerga yorug‘lik yetib bormaydi — tasvir mavhum.'}</p></div>${recTable()}`;}
   else if(s==='kozgu'){const ap=S.app;H=`<div class="kicker">2-sahna · sferik ko‘zgular</div><h2>Botiq va qavariq ko‘zgular</h2>
-    <p>${ap==='fara'?'Lampa botiq ko‘zgu fokusiga qo‘yilgan: ko‘zgudan qaytgan barcha nurlar optik o‘qqa parallel dasta bo‘lib chiqadi. Avtomobil faralari, projektorlar va cho‘ntak chiroqlari shunday ishlaydi. Teskari yo‘l ham to‘g‘ri: o‘qqa parallel nurlar (masalan, Quyosh nuri) fokusda yig‘iladi — quyosh pechlari va ko‘zguli teleskoplar shunga asoslangan.'
-      :ap==='avto'?'Qavariq ko‘zgu buyumning kichraygan, to‘g‘ri, mavhum tasvirini beradi, ammo ko‘rish maydoni bir xil o‘lchamdagi yassi ko‘zgunikidan ancha keng. Shuning uchun avtomobillarning yon ko‘zgulari va chorrahalardagi ko‘zgular qavariq qilinadi. Ko‘z ko‘zgudan 50 sm uzoqlikda, ko‘zgu diametri 20 sm.'
+    <p>${ap==='fara'?'Lampa botiq ko‘zgu fokusiga qo‘yilgan: ko‘zgudan qaytgan barcha nurlar optik o‘qqa parallel dasta bo‘lib chiqadi. Avtomobil faralari, proyektorlar va cho‘ntak chiroqlari shunday ishlaydi. Teskari yo‘l ham to‘g‘ri: o‘qqa parallel nurlar (masalan, Quyosh nuri) fokusda yig‘iladi — quyosh pechlari va ko‘zguli teleskoplar shunga asoslangan.'
+      :ap==='avto'?'Qavariq ko‘zgu buyumning kichraygan, to‘g‘ri, mavhum tasvirini beradi, ammo ko‘rish maydoni bir xil o‘lchamdagi yassi ko‘zgunikidan ancha keng. Shuning uchun avtomobillarning yon ko‘zgulari va chorrahalardagi ko‘zgular qavariq qilinadi. Ko‘z ko‘zgudan 50 cm uzoqlikda, ko‘zgu diametri 20 cm.'
       :'Sferik ko‘zguning fokus masofasi egrilik radiusining yarmiga teng: F = R/2. Tasvir to‘rtta qulay nur bilan yasaladi: o‘qqa parallel nur qaytgach fokusdan o‘tadi; fokusdan o‘tgan nur o‘qqa parallel qaytadi; egrilik markazi C dan o‘tgan nur o‘z yo‘liga qaytadi; qutb O ga tushgan nur o‘qqa simmetrik qaytadi. Qavariq ko‘zguda F va C ko‘zgu ortida: ulardan nurlarning o‘zi emas, davomlari o‘tadi.'}</p>
     <div class="card"><h4>Ko‘zgu</h4>${seg('typ',[['botiq','Botiq'],['qavariq','Qavariq']],S.typ)}${seg('app',[['tasvir','Tasvir yasash'],['fara','Fara'],['avto','Avtomobil ko‘zgusi']],ap)}
-    ${slider('kR','Egrilik radiusi R',20,80,1,'kozgu','R','sm')}${ap==='tasvir'?slider('kd','Buyum masofasi d',5,100,1,'kozgu','d','sm')+slider('kh','Buyum balandligi h',1,5,.5,'kozgu','h','sm'):''}
+    ${slider('kR','Egrilik radiusi R',20,80,1,'kozgu','R','cm')}${ap==='tasvir'?slider('kd','Buyum masofasi d',5,100,1,'kozgu','d','cm')+slider('kh','Buyum balandligi h',1,5,.5,'kozgu','h','cm'):''}
     ${GO}${slowSeg()}${ap==='tasvir'?LEG([['#f5c45e','o‘qqa parallel'],['#5fb4ff','fokus orqali'],['#4ef2b0','C orqali'],['#a98bff','qutbga']]):''}</div>
     <div class="card"><h4>${ap==='tasvir'?'Ko‘zgu formulasi':ap==='fara'?'Fara':'Ko‘rish maydoni'}</h4>${ap==='tasvir'?'<div class="fx" id="kfx"></div>':''}<table class="sci facts"><tbody id="tab"></tbody></table>
-    <p class="note">${ap==='avto'?'Ko‘rish maydoni yuqoridan, gorizontal tekislikda ko‘rsatilgan; chizma o‘z masshtabida (1 katak — 10 sm), chetki nurlar sferik sirtdan qaytish qonuni bo‘yicha aniq qaytadi. Kulrang shtrix — xuddi shu o‘lchamdagi yassi ko‘zguning ko‘rish maydoni.':NOTE_SIGN+' '+NOTE_SCALE+' Ko‘zgu egriligi ham bo‘rttirib chizilgan.'}</p></div>${ap==='tasvir'?recTable():''}`;}
+    <p class="note">${ap==='avto'?'Ko‘rish maydoni yuqoridan, gorizontal tekislikda ko‘rsatilgan; chizma o‘z masshtabida (1 katak — 10 cm), chetki nurlar sferik sirtdan qaytish qonuni bo‘yicha aniq qaytadi. Kulrang shtrix — xuddi shu o‘lchamdagi yassi ko‘zguning ko‘rish maydoni.':NOTE_SIGN+' '+NOTE_SCALE+' Ko‘zgu egriligi ham bo‘rttirib chizilgan.'}</p></div>${ap==='tasvir'?recTable():''}`;}
   else if(s==='linza'){H=`<div class="kicker">3-sahna · yupqa linzalar</div><h2>Linzada tasvir yasash</h2>
     <p>Yupqa linza formulasi 1/d + 1/d′ = 1/F, kattalashtirish Γ = h′/h = −d′/d, optik kuch D = 1/F (F metrda, D dioptriyada). Uchta qulay nur: o‘qqa parallel nur sinib fokusdan o‘tadi; optik markaz O dan o‘tgan nur sinmaydi; fokusdan o‘tgan nur sinib o‘qqa parallel chiqadi. Sochuvchi linzada fokusdan singan nurlarning davomlari o‘tadi.</p>
     <div class="card"><h4>Linza va buyum</h4>${seg('lens',[['yig','Yig‘uvchi'],['soch','Sochuvchi']],S.lens)}
-    ${slider('lF','Fokus masofasi |F|',5,30,1,'linza','F','sm')}${slider('ld','Buyum masofasi d',5,80,1,'linza','d','sm')}${slider('lh','Sham balandligi h',1,5,.5,'linza','h','sm')}
+    ${slider('lF','Fokus masofasi |F|',5,30,1,'linza','F','cm')}${slider('ld','Buyum masofasi d',5,80,1,'linza','d','cm')}${slider('lh','Sham balandligi h',1,5,.5,'linza','h','cm')}
     ${GO}${slowSeg()}${LEG([['#f5c45e','o‘qqa parallel'],['#4ef2b0','optik markaz orqali'],['#5fb4ff','fokus orqali']])}</div>
-    <div class="card"><h4>Ekran</h4><label class="chk"><input type="checkbox" id="lscr"${S.screen?' checked':''}>Ekranni ko‘rsatish</label>${slider('lsc','Ekran masofasi',5,120,1,'linza','scr','sm')}
+    <div class="card"><h4>Ekran</h4><label class="chk"><input type="checkbox" id="lscr"${S.screen?' checked':''}>Ekranni ko‘rsatish</label>${slider('lsc','Ekran masofasi',5,120,1,'linza','scr','cm')}
     <div class="row" style="margin-top:8px"><button type="button" class="btn" id="bfoc">◎ Ekranni aniq tasvirga surish</button></div><div class="scrv"><span id="scrHost" title="Ekrandagi manzara"></span><p class="note" id="lst"></p></div></div>
     <div class="card"><h4>Natija</h4><div class="fx" id="lfx"></div><table class="sci facts"><tbody id="tab"></tbody></table><p class="note">${NOTE_SIGN} ${NOTE_SCALE}</p></div>
     <div class="card"><h4>${S.lens==='yig'?'Yig‘uvchi linzada tasvir turlari':'Sochuvchi linzada tasvir'}</h4><table class="sci" id="ltt"></table></div>${recTable()}`;}
   else{const m=S.mode;H=`<div class="kicker">4-sahna · optik asboblar</div><h2>Lupa, mikroskop va teleskop</h2>
-    <p>${m==='lupa'?'Lupa — fokus masofasi kichik yig‘uvchi linza. Buyum fokus ichiga qo‘yiladi: ko‘z linza orqali buyumning mavhum, to‘g‘ri, kattalashgan tasvirini ko‘radi. Kattalashtirish Γ ≈ 25 sm / F, bunda 25 sm — eng yaxshi ko‘rish masofasi.'
-      :m==='mikroskop'?'Mikroskopda obyektiv (fokus masofasi F₁ juda kichik) buyumning haqiqiy, teskari, kattalashgan oraliq tasvirini beradi; okulyar (F₂) bu tasvirni lupa kabi yana kattalashtiradi. Umumiy kattalashtirish Γ ≈ δ·25 sm/(F₁F₂), δ — tubusning optik uzunligi (obyektivning orqa fokusidan okulyarning oldingi fokusigacha).'
+    <p>${m==='lupa'?'Lupa — fokus masofasi kichik yig‘uvchi linza. Buyum fokus ichiga qo‘yiladi: ko‘z linza orqali buyumning mavhum, to‘g‘ri, kattalashgan tasvirini ko‘radi. Kattalashtirish Γ ≈ 25 cm / F, bunda 25 cm — eng yaxshi ko‘rish masofasi.'
+      :m==='mikroskop'?'Mikroskopda obyektiv (fokus masofasi F₁ juda kichik) buyumning haqiqiy, teskari, kattalashgan oraliq tasvirini beradi; okulyar (F₂) bu tasvirni lupa kabi yana kattalashtiradi. Umumiy kattalashtirish Γ ≈ δ·25 cm/(F₁F₂), δ — tubusning optik uzunligi (obyektivning orqa fokusidan okulyarning oldingi fokusigacha).'
       :'Kepler teleskopida uzoq buyumdan kelgan parallel nurlarni obyektiv o‘z fokal tekisligida yig‘adi; okulyar fokusi shu nuqta bilan ustma-ust tushadi va nurlar ko‘zga yana parallel, lekin kattaroq burchak ostida chiqadi: Γ = F₁/F₂. Tasvir teskari.'}</p>
     <div class="card"><h4>Asbob</h4>${seg('mode',[['lupa','Lupa'],['mikroskop','Mikroskop'],['teleskop','Kepler teleskopi']],m)}
-    ${m==='lupa'?slider('aF','Lupaning fokus masofasi F',2,10,.5,'asbob','Fl','sm')+slider('ad','Buyum masofasi d (d < F)',1,8.5,.1,'asbob','dl','sm')
-      :m==='mikroskop'?slider('a1','Obyektiv fokus masofasi F₁',.2,1,.05,'asbob','F1','sm')+slider('a2','Okulyar fokus masofasi F₂',1,5,.1,'asbob','F2','sm')+slider('aL','Tubus optik uzunligi δ',10,25,.5,'asbob','L','sm')
-      :slider('t1','Obyektiv fokus masofasi F₁',50,200,5,'asbob','T1','sm')+slider('t2','Okulyar fokus masofasi F₂',2,10,.5,'asbob','T2','sm')}
+    ${m==='lupa'?slider('aF','Lupaning fokus masofasi F',2,10,.5,'asbob','Fl','cm')+slider('ad','Buyum masofasi d (d < F)',1,8.5,.1,'asbob','dl','cm')
+      :m==='mikroskop'?slider('a1','Obyektiv fokus masofasi F₁',.2,1,.05,'asbob','F1','cm')+slider('a2','Okulyar fokus masofasi F₂',1,5,.1,'asbob','F2','cm')+slider('aL','Tubus optik uzunligi δ',10,25,.5,'asbob','L','cm')
+      :slider('t1','Obyektiv fokus masofasi F₁',50,200,5,'asbob','T1','cm')+slider('t2','Okulyar fokus masofasi F₂',2,10,.5,'asbob','T2','cm')}
     ${GO}${slowSeg()}</div>
-    <div class="card"><h4>Kattalashtirish</h4><div class="fx" id="afx"></div><table class="sci facts"><tbody id="tab"></tbody></table><p class="note">${m==='lupa'?'Chizma o‘z masshtabida (1 katak — 2 sm). 25 sm/F — tasvir cheksizlikda (ko‘z bo‘shashgan) bo‘lgandagi burchak kattalashtirish; chiziqli kattalashtirish −d′/d buyum fokusga yaqinlashgan sari ortadi.'
+    <div class="card"><h4>Kattalashtirish</h4><div class="fx" id="afx"></div><table class="sci facts"><tbody id="tab"></tbody></table><p class="note">${m==='lupa'?'Chizma o‘z masshtabida (1 katak — 2 cm). 25 cm/F — tasvir cheksizlikda (ko‘z bo‘shashgan) bo‘lgandagi burchak kattalashtirish; chiziqli kattalashtirish −d′/d buyum fokusga yaqinlashgan sari ortadi.'
       :'Sxema masshtabsiz: nurlar ko‘rinarli bo‘lishi uchun fokus masofalari va '+(m==='mikroskop'?'tubus uzunligi':'truba uzunligi')+' chizmada o‘zgartirilgan; jadvaldagi qiymatlar haqiqiy parametrlar bo‘yicha.'}</p></div>${recTable()}`;}
   el.innerHTML=H;
   bindSliders(el,k=>{if(s==='asbob'&&(k==='Fl'||k==='dl')){const c=+(.85*ST.asbob.Fl).toFixed(2);if(ST.asbob.dl>c){ST.asbob.dl=c;setSl('ad',c);}}
@@ -566,36 +566,36 @@ function fixK(k){const K=ST.kozgu;if(k==='app'){if(K.app==='fara')K.typ='botiq';
   else if((K.app==='fara'&&K.typ!=='botiq')||(K.app==='avto'&&K.typ!=='qavariq'))K.app='tasvir';}
 const rows=r=>r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('');
 function liveYassi(){const S=ST.yassi,tb=$('#tab');let r,h;
-  if(!S.two){r=[['Tushish burchagi α',`${S.ang}°`],['Qaytish burchagi β',`${S.ang}°`],['Nurning burilishi 180° − 2α',`${180-2*S.ang}°`],['Shamdan ko‘zgugacha',`${S.a} sm`],['Ko‘zgudan tasvirgacha',`${S.a} sm`],['Tasvir','mavhum, to‘g‘ri, buyumga teng']];
-    h=`<div class="k">Qaytish qonuni</div>α = <b>${S.ang}°</b> · β = <b>${S.ang}°</b><br>sham ko‘zgudan <b>${S.a} sm</b> oldida · mavhum tasvir <b>${S.a} sm</b> ortida`;}
+  if(!S.two){r=[['Tushish burchagi α',`${S.ang}°`],['Qaytish burchagi β',`${S.ang}°`],['Nurning burilishi 180° − 2α',`${180-2*S.ang}°`],['Shamdan ko‘zgugacha',`${S.a} cm`],['Ko‘zgudan tasvirgacha',`${S.a} cm`],['Tasvir','mavhum, to‘g‘ri, buyumga teng']];
+    h=`<div class="k">Qaytish qonuni</div>α = <b>${S.ang}°</b> · β = <b>${S.ang}°</b><br>sham ko‘zgudan <b>${S.a} cm</b> oldida · mavhum tasvir <b>${S.a} cm</b> ortida`;}
   else{const n=360/S.mang;r=[['Ko‘zgular orasidagi burchak φ',`${S.mang}°`],['360°/φ',fx(n,2)],['Tasvirlar soni N = 360°/φ − 1',String(Math.round(n)-1)]];
     h=`<div class="k">Ikki yassi ko‘zgu</div>φ = <b>${S.mang}°</b> · N = 360°/φ − 1 = <b>${Math.round(n)-1}</b>`;}
   if(tb)tb.innerHTML=rows(r);$('#hud').innerHTML=h;}
 function liveKozgu(){const S=ST.kozgu,R=KJ.res||{},F=(S.typ==='botiq'?1:-1)*S.R/2,nm=S.typ==='botiq'?'Botiq':'Qavariq';let r,h,q='';
   if(S.app==='tasvir'){const{d,dp,Gm,hp}=R,fin=isFinite(dp);
-    r=[['Fokus masofasi F = R/2',`${fx(F,1)} sm`+(F<0?' (mavhum)':'')],['Tasvir masofasi d′',fin?`${fx(dp,1)} sm`:'∞'],['Kattalashtirish Γ = −d′/d',fin?fx(Gm,2):'∞'],['Tasvir balandligi h′ = Γh',fin?`${fx(hp,2)} sm`:'∞'],['Tasvir',kind(dp,Gm)]];
+    r=[['Fokus masofasi F = R/2',`${fx(F,1)} cm`+(F<0?' (mavhum)':'')],['Tasvir masofasi d′',fin?`${fx(dp,1)} cm`:'∞'],['Kattalashtirish Γ = −d′/d',fin?fx(Gm,2):'∞'],['Tasvir balandligi h′ = Γh',fin?`${fx(hp,2)} cm`:'∞'],['Tasvir',kind(dp,Gm)]];
     q=`1/d + 1/d′ = 1/F<br>1/${fx(d,1)} + 1/${fin?pr(dp):'∞'} = 1/${pr(F)}`;
-    h=`<div class="k">${nm} ko‘zgu</div>R = <b>${fx(S.R,1)} sm</b> · F = R/2 = <b>${fx(F,1)} sm</b><br>d = <b>${fx(d,1)} sm</b> → d′ = <b>${fin?fx(dp,1)+' sm':'∞'}</b> · Γ = <b>${fin?fx(Gm,2):'∞'}</b><br>${kind(dp,Gm)}`;}
-  else if(S.app==='fara'){r=[['Fokus masofasi F = R/2',`${fx(F,1)} sm`],['Lampa joyi','fokusda'],['Qaytgan nurlar','o‘qqa parallel dasta']];
-    h=`<div class="k">Botiq ko‘zgu · fara</div>lampa fokusda, ko‘zgudan <b>${fx(F,1)} sm</b> · qaytgan nurlar o‘qqa parallel`;}
-  else{const c=fx(2*R.thc/DEG,0),p=fx(2*R.thp/DEG,0);r=[['Ko‘rish maydoni: qavariq ko‘zgu',`${c}°`],['Ko‘rish maydoni: shu o‘lchamdagi yassi ko‘zgu',`${p}°`],['Ko‘zdan ko‘zgugacha','50 sm'],['Ko‘zgu diametri','20 sm'],['Egrilik radiusi R',`${fx(S.R,1)} sm`]];
+    h=`<div class="k">${nm} ko‘zgu</div>R = <b>${fx(S.R,1)} cm</b> · F = R/2 = <b>${fx(F,1)} cm</b><br>d = <b>${fx(d,1)} cm</b> → d′ = <b>${fin?fx(dp,1)+' cm':'∞'}</b> · Γ = <b>${fin?fx(Gm,2):'∞'}</b><br>${kind(dp,Gm)}`;}
+  else if(S.app==='fara'){r=[['Fokus masofasi F = R/2',`${fx(F,1)} cm`],['Lampa joyi','fokusda'],['Qaytgan nurlar','o‘qqa parallel dasta']];
+    h=`<div class="k">Botiq ko‘zgu · fara</div>lampa fokusda, ko‘zgudan <b>${fx(F,1)} cm</b> · qaytgan nurlar o‘qqa parallel`;}
+  else{const c=fx(2*R.thc/DEG,0),p=fx(2*R.thp/DEG,0);r=[['Ko‘rish maydoni: qavariq ko‘zgu',`${c}°`],['Ko‘rish maydoni: shu o‘lchamdagi yassi ko‘zgu',`${p}°`],['Ko‘zdan ko‘zgugacha','50 cm'],['Ko‘zgu diametri','20 cm'],['Egrilik radiusi R',`${fx(S.R,1)} cm`]];
     h=`<div class="k">Qavariq ko‘zgu · ko‘rish maydoni</div>qavariq ko‘zgu: <b>${c}°</b> · yassi ko‘zgu: <b>${p}°</b>`;}
   const tb=$('#tab');if(tb)tb.innerHTML=rows(r);const e=$('#kfx');if(e)e.innerHTML=q;$('#hud').innerHTML=h;}
 function liveLinza(){const S=ST.linza,R=LJ.res;if(!R)return;const{Fs,d,dp,Gm,hp}=R,fin=isFinite(dp),D=100/Fs,sh=S.scr;
-  const r=[['Optik kuch D = 1/F',`${fx(D,1)} dptr`],['Tasvir masofasi d′',fin?`${fx(dp,1)} sm`:'∞'],['Kattalashtirish Γ = −d′/d',fin?fx(Gm,2):'∞'],['Tasvir balandligi h′ = Γh',fin?`${fx(hp,2)} sm`:'∞'],['Tasvir',kind(dp,Gm)]];
+  const r=[['Optik kuch D = 1/F',`${fx(D,1)} dptr`],['Tasvir masofasi d′',fin?`${fx(dp,1)} cm`:'∞'],['Kattalashtirish Γ = −d′/d',fin?fx(Gm,2):'∞'],['Tasvir balandligi h′ = Γh',fin?`${fx(hp,2)} cm`:'∞'],['Tasvir',kind(dp,Gm)]];
   const tb=$('#tab');if(tb)tb.innerHTML=rows(r);const e=$('#lfx');if(e)e.innerHTML=`1/d + 1/d′ = 1/F<br>1/${fx(d,1)} + 1/${fin?pr(dp):'∞'} = 1/${pr(Fs)}`;
   const st=$('#lst');if(st)st.textContent=AL(!S.screen?'Ekran yashirilgan.':!fin?'Buyum fokusda: singan nurlar parallel, tasvir hosil bo‘lmaydi.':dp<0?'Tasvir mavhum — uni ekranda tutib bo‘lmaydi, faqat linza orqali qaralganda ko‘rinadi.'
-    :Math.abs(sh-dp)<.5?`Ekranda aniq, teskari tasvir: ekran linzadan d′ = ${fx(dp,1)} sm uzoqlikda.`:`Tasvir xira: ekrandagi dog‘ diametri ≈ ${fx(2*LA/.3*Math.abs(sh-dp)/dp,1)} sm. Aniq tasvir faqat d′ = ${fx(dp,1)} sm da.`);
+    :Math.abs(sh-dp)<.5?`Ekranda aniq, teskari tasvir: ekran linzadan d′ = ${fx(dp,1)} cm uzoqlikda.`:`Tasvir xira: ekrandagi dog‘ diametri ≈ ${fx(2*LA/.3*Math.abs(sh-dp)/dp,1)} cm. Aniq tasvir faqat d′ = ${fx(dp,1)} cm da.`);
   const t=$('#ltt');if(t){if(Fs>0){const k=Math.abs(d-2*Fs)<1e-9?1:Math.abs(d-Fs)<1e-9?3:d>2*Fs?0:d>Fs?2:4;t.innerHTML=`<tr><th>Buyum</th><th>Tasvir</th><th>Qo‘llanilishi</th></tr>`+RG.map((x,i)=>`<tr${i===k?' class="hl"':''}><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join('');}
     else t.innerHTML=`<tr><th>Buyum</th><th>Tasvir</th><th>Qo‘llanilishi</th></tr><tr class="hl"><td>har qanday d</td><td>mavhum, to‘g‘ri, kichraygan</td><td>yaqindan ko‘rish uchun ko‘zoynak</td></tr>`;}
-  $('#hud').innerHTML=`<div class="k">${Fs>0?'Yig‘uvchi':'Sochuvchi'} linza</div>F = <b>${fx(Fs,1)} sm</b> · D = 1/F = <b>${fx(D,1)} dptr</b><br>d = <b>${fx(d,1)} sm</b> → d′ = <b>${fin?fx(dp,1)+' sm':'∞'}</b> · Γ = <b>${fin?fx(Gm,2):'∞'}</b> · h′ = <b>${fin?fx(hp,2)+' sm':'∞'}</b><br>${kind(dp,Gm)}`;}
+  $('#hud').innerHTML=`<div class="k">${Fs>0?'Yig‘uvchi':'Sochuvchi'} linza</div>F = <b>${fx(Fs,1)} cm</b> · D = 1/F = <b>${fx(D,1)} dptr</b><br>d = <b>${fx(d,1)} cm</b> → d′ = <b>${fin?fx(dp,1)+' cm':'∞'}</b> · Γ = <b>${fin?fx(Gm,2):'∞'}</b> · h′ = <b>${fin?fx(hp,2)+' cm':'∞'}</b><br>${kind(dp,Gm)}`;}
 function liveAsbob(){const S=ST.asbob,R=AJ.res;if(!R)return;let r,q,h;
-  if(R.mode==='lupa'){r=[['Kattalashtirish Γ ≈ 25 sm / F',fx(R.G,2)],['Optik kuch D = 1/F',`${fx(R.D,1)} dptr`],['Tasvir masofasi d′',`${fx(R.dp,1)} sm (mavhum)`],['Chiziqli kattalashtirish −d′/d',fx(R.Gm,2)],['Tasvir','mavhum, to‘g‘ri, kattalashgan']];
-    q=`Γ ≈ 25 sm / F = 25 / ${fx(R.F,1)} = ${fx(R.G,2)}`;h=`<div class="k">Lupa</div>F = <b>${fx(R.F,1)} sm</b> · Γ ≈ 25 sm/F = <b>${fx(R.G,2)}</b><br>d = <b>${fx(R.d,2)} sm</b> → d′ = <b>${fx(R.dp,1)} sm</b> (mavhum tasvir)`;}
-  else if(R.mode==='mikroskop'){r=[['Obyektiv kattalashtirishi δ/F₁',fx(R.G1,1)],['Okulyar kattalashtirishi 25 sm/F₂',fx(R.G2,1)],['Umumiy kattalashtirish Γ ≈ δ·25 sm/(F₁F₂)',fx(R.G,0)],['Oraliq tasvir','haqiqiy, teskari, kattalashgan'],['Okulyarda ko‘rinadigan tasvir','mavhum, teskari, kattalashgan']];
-    q=`Γ ≈ ${fx(S.L,1)} · 25 / (${fx(S.F1,2)} · ${fx(S.F2,1)}) = ${fx(R.G,0)}`;h=`<div class="k">Mikroskop</div>F₁ = <b>${fx(S.F1,2)} sm</b> · F₂ = <b>${fx(S.F2,1)} sm</b> · δ = <b>${fx(S.L,1)} sm</b><br>Γ ≈ <b>${fx(R.G1,1)}</b> × <b>${fx(R.G2,1)}</b> = <b>${fx(R.G,0)}</b>`;}
-  else{r=[['Kattalashtirish Γ = F₁/F₂',fx(R.G,1)],['Truba uzunligi F₁ + F₂',`${fx(R.L,1)} sm`],['Oraliq tasvir','umumiy fokal tekislikda, haqiqiy, teskari'],['Ko‘zga chiqayotgan nurlar','parallel, Γ marta katta burchak ostida']];
-    q=`Γ = F₁ / F₂ = ${fx(S.T1,1)} / ${fx(S.T2,1)} = ${fx(R.G,1)}`;h=`<div class="k">Kepler teleskopi</div>F₁ = <b>${fx(S.T1,1)} sm</b> · F₂ = <b>${fx(S.T2,1)} sm</b><br>Γ = F₁/F₂ = <b>${fx(R.G,1)}</b> · truba uzunligi <b>${fx(R.L,1)} sm</b>`;}
+  if(R.mode==='lupa'){r=[['Kattalashtirish Γ ≈ 25 cm / F',fx(R.G,2)],['Optik kuch D = 1/F',`${fx(R.D,1)} dptr`],['Tasvir masofasi d′',`${fx(R.dp,1)} cm (mavhum)`],['Chiziqli kattalashtirish −d′/d',fx(R.Gm,2)],['Tasvir','mavhum, to‘g‘ri, kattalashgan']];
+    q=`Γ ≈ 25 cm / F = 25 / ${fx(R.F,1)} = ${fx(R.G,2)}`;h=`<div class="k">Lupa</div>F = <b>${fx(R.F,1)} cm</b> · Γ ≈ 25 cm/F = <b>${fx(R.G,2)}</b><br>d = <b>${fx(R.d,2)} cm</b> → d′ = <b>${fx(R.dp,1)} cm</b> (mavhum tasvir)`;}
+  else if(R.mode==='mikroskop'){r=[['Obyektiv kattalashtirishi δ/F₁',fx(R.G1,1)],['Okulyar kattalashtirishi 25 cm/F₂',fx(R.G2,1)],['Umumiy kattalashtirish Γ ≈ δ·25 cm/(F₁F₂)',fx(R.G,0)],['Oraliq tasvir','haqiqiy, teskari, kattalashgan'],['Okulyarda ko‘rinadigan tasvir','mavhum, teskari, kattalashgan']];
+    q=`Γ ≈ ${fx(S.L,1)} · 25 / (${fx(S.F1,2)} · ${fx(S.F2,1)}) = ${fx(R.G,0)}`;h=`<div class="k">Mikroskop</div>F₁ = <b>${fx(S.F1,2)} cm</b> · F₂ = <b>${fx(S.F2,1)} cm</b> · δ = <b>${fx(S.L,1)} cm</b><br>Γ ≈ <b>${fx(R.G1,1)}</b> × <b>${fx(R.G2,1)}</b> = <b>${fx(R.G,0)}</b>`;}
+  else{r=[['Kattalashtirish Γ = F₁/F₂',fx(R.G,1)],['Truba uzunligi F₁ + F₂',`${fx(R.L,1)} cm`],['Oraliq tasvir','umumiy fokal tekislikda, haqiqiy, teskari'],['Ko‘zga chiqayotgan nurlar','parallel, Γ marta katta burchak ostida']];
+    q=`Γ = F₁ / F₂ = ${fx(S.T1,1)} / ${fx(S.T2,1)} = ${fx(R.G,1)}`;h=`<div class="k">Kepler teleskopi</div>F₁ = <b>${fx(S.T1,1)} cm</b> · F₂ = <b>${fx(S.T2,1)} cm</b><br>Γ = F₁/F₂ = <b>${fx(R.G,1)}</b> · truba uzunligi <b>${fx(R.L,1)} cm</b>`;}
   const tb=$('#tab');if(tb)tb.innerHTML=rows(r);const e=$('#afx');if(e)e.textContent=AL(q);$('#hud').innerHTML=h;}
 const LIVE={yassi:liveYassi,kozgu:liveKozgu,linza:liveLinza,asbob:liveAsbob},UPD={yassi:updYassi,kozgu:updKozgu,linza:updLinza,asbob:updAsbob};
 function upd(go){UPD[SCENE](go);}
@@ -603,7 +603,7 @@ function rec(){const s=SCENE,S=ST[s];let row;
   if(s==='yassi')row=S.two?[`φ = ${S.mang}°`,`N = ${Math.round(360/S.mang)-1}`]:[`α = ${S.ang}°`,`β = ${S.ang}°`];
   else if(s==='kozgu'){if(S.app!=='tasvir')return;const R=KJ.res,fin=isFinite(R.dp);row=[S.typ,fx(S.R,1),fx(R.d,1),fin?fx(R.dp,1):'∞',fin?fx(R.Gm,2):'∞'];}
   else if(s==='linza'){const R=LJ.res,fin=isFinite(R.dp);row=[S.lens==='yig'?'yig‘uvchi':'sochuvchi',fx(R.Fs,1),fx(R.d,1),fin?fx(R.dp,1):'∞',fin?fx(R.Gm,2):'∞'];}
-  else{const R=AJ.res;row=R.mode==='lupa'?['lupa',`F = ${fx(R.F,1)} sm`,fx(R.G,2)]:R.mode==='mikroskop'?['mikroskop',`F₁ = ${fx(S.F1,2)}, F₂ = ${fx(S.F2,1)}, δ = ${fx(S.L,1)} sm`,fx(R.G,0)]:['teleskop',`F₁ = ${fx(S.T1,1)}, F₂ = ${fx(S.T2,1)} sm`,fx(R.G,1)];}
+  else{const R=AJ.res;row=R.mode==='lupa'?['lupa',`F = ${fx(R.F,1)} cm`,fx(R.G,2)]:R.mode==='mikroskop'?['mikroskop',`F₁ = ${fx(S.F1,2)}, F₂ = ${fx(S.F2,1)}, δ = ${fx(S.L,1)} cm`,fx(R.G,0)]:['teleskop',`F₁ = ${fx(S.T1,1)}, F₂ = ${fx(S.T2,1)} cm`,fx(R.G,1)];}
   REC[s].unshift(row);if(REC[s].length>8)REC[s].pop();}
 
 // ---------------- boshqaruv ----------------
@@ -625,10 +625,10 @@ function bindUI(){
     else if(k===' '&&e.target.nodeName!=='BUTTON'){e.preventDefault();paused=!paused;toast(paused?'Pauza: probel — davom ettirish':'Davom etmoqda');}});
 }
 // ota sahifadagi «Ovozli namoyish»: {k3d:1, s, …} — kalitlar sahnaga nisbatan:
-//  yassi: ang (0–80°), a (10–50 sm), two (true|false), mang (30–120°, 360/φ butun bo'ladigan qiymatga yaxlitlanadi)
-//  kozgu: typ (botiq|qavariq), app (tasvir|fara|avto), R (20–80 sm), d (5–100 sm), h (1–5 sm)
-//  linza: lens (yig|soch), F (|F|, 5–30 sm), d (5–80 sm), h (1–5 sm), scr (ekran, 5–120 sm), screen (true|false), focus (ekranni aniq tasvirga suradi)
-//  asbob: mode (lupa|mikroskop|teleskop), Fl (2–10 sm), dl (1–8,5 sm, d < 0,85F), F1 (0,2–1 sm), F2 (1–5 sm), L (δ, 10–25 sm), T1 (50–200 sm), T2 (2–10 sm)
+//  yassi: ang (0–80°), a (10–50 cm), two (true|false), mang (30–120°, 360/φ butun bo'ladigan qiymatga yaxlitlanadi)
+//  kozgu: typ (botiq|qavariq), app (tasvir|fara|avto), R (20–80 cm), d (5–100 cm), h (1–5 cm)
+//  linza: lens (yig|soch), F (|F|, 5–30 cm), d (5–80 cm), h (1–5 cm), scr (ekran, 5–120 cm), screen (true|false), focus (ekranni aniq tasvirga suradi)
+//  asbob: mode (lupa|mikroskop|teleskop), Fl (2–10 cm), dl (1–8,5 cm, d < 0,85F), F1 (0,2–1 cm), F2 (1–5 cm), L (δ, 10–25 cm), T1 (50–200 cm), T2 (2–10 cm)
 //  umumiy: slow (0.25|0.5|1), reset, go/start (nurlarni qaytadan yuborish), pause, rec (jadvalga yozish)
 const NUM={yassi:{ang:[0,80],a:[10,50],mang:[30,120]},kozgu:{R:[20,80],d:[5,100],h:[1,5]},linza:{F:[5,30],d:[5,80],h:[1,5],scr:[5,120]},asbob:{Fl:[2,10],dl:[1,8.5],F1:[.2,1],F2:[1,5],L:[10,25],T1:[50,200],T2:[2,10]}};
 function tellParent(){if(INFRAME)try{window.parent.postMessage({k3d:'ready'},location.origin==='null'?'*':location.origin);}catch(e){}}
