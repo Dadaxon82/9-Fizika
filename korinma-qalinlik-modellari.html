@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi, laboratoriya ishi: shisha plastinkaning haqiqiy qalinligini mikrometr bilan, ko‘rinma qalinligini mikroskop mikrovinti bilan o‘lchab, sindirish ko‘rsatkichini aniqlash (ko‘rinma chuqurlik usuli) bo‘yicha interaktiv 3D model.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(d,q){var c=d.classList;c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement,location.search);</script>
-<script src="js/alifbo.js?v=23"></script>
+<script src="js/eski-alifbo.js?v=23"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=23">
 <style>
 :root{
@@ -98,6 +98,7 @@ td.ok{color:#7dffc4!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:48%}#side h2{font-size:19px}#sideInner{padding:12px}#toast{max-width:calc(100% - 70px)}#hud{bottom:auto;top:96px;max-width:calc(100% - 24px)}#scenes{max-width:calc(100% - 70px)}
   #eyev{left:auto;right:8px;top:auto;bottom:calc(48% + 14px);transform:none;width:min(124px,30vw)}#eyev .cap{display:none}.lb{font-size:10.5px}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -119,7 +120,7 @@ td.ok{color:#7dffc4!important}
 'use strict';
 // =====================================================================
 //  MIKROSKOP YORDAMIDA SHISHANING SINDIRISH KO'RSATKICHINI ANIQLASH — 3D model (28-laboratoriya ishi).
-//  Dunyo birligi = 1 sm; plastinka qalinligi va vint ko'rsatishlari — mm.
+//  Dunyo birligi = 1 cm; plastinka qalinligi va vint ko'rsatishlari — mm.
 //  Sahna 1 «mikrometr»: plastinkaning haqiqiy qalinligi d — mikrometr (0,01 mm) bilan 5 joyda.
 //  Sahna 2 «fokus»: mikroskop (obyektiv 8×, okulyar 10×) avval pastki, so'ng ustki belgiga fokuslanadi;
 //                   mikrovint barabani 50 bo'lim × 0,002 mm; h = R₂ − R₁ (ko'rinma qalinlik), 5 marta, vint lyufti.
@@ -397,7 +398,7 @@ function buildBoard(){BOARD.position.set(-44,0,-30);BOARD.visible=false;
   const c=document.createElement('canvas');c.width=1024;c.height=512;BRD.x=c.getContext('2d');BRD.t=new THREE.CanvasTexture(c);BRD.t.anisotropy=4;
   mesh(new THREE.PlaneGeometry(82,41),new THREE.MeshBasicMaterial({map:BRD.t}),0,34,.72,BOARD);
   [-36,36].forEach(x=>cast(mesh(new THREE.BoxGeometry(1.6,12,1.6),MT.chrome,x,6,0,BOARD)));}
-// ---- 3-sahna: plastinka kesimi va nurlar (1 mm → 4 sm) ----
+// ---- 3-sahna: plastinka kesimi va nurlar (1 mm → 4 cm) ----
 const NRK=4;
 function Dim(col){const g=new THREE.Group(),m=new THREE.MeshBasicMaterial({color:col});g.l=mesh(CYL8,m,0,0,0,g);g.l.scale.set(.06,1,.06);
   const cg=new THREE.ConeGeometry(.32,.9,12);g.c1=mesh(cg,m,0,0,0,g);g.c2=mesh(cg,m,0,0,0,g);g.c2.rotation.x=Math.PI;
@@ -537,7 +538,7 @@ function drawN(dt){
   label('n_a',vis?'α':'','#ffd98a',E.clone().add(V3(4.3*Math.sin(aM/2)+.2,4.3*Math.cos(aM/2),0)));label('n_b',vis?'β':'','#8fd0ff',E.clone().add(V3(-4.6*Math.sin(bM/2)-.4,-4.6*Math.cos(bM/2),0)));
   label('n_hv','havo, n = 1','#cfd9ef',V3(-13,D+7.5,0));label('n_gl',`${NM[NR.mat].n}, n = ${f(n,3)}`,'#cfe0ff',V3(-13,D+3,0));
   hud(`<div class="k">Nurlar yo‘li · ${NM[NR.mat].n}</div>sin α = n sin β · n = <b>${f(n,3)}</b> · d = <b>${f(NR.dn,2)} mm</b> · h₀ = d/n = <b>${f(h0,3)} mm</b>`+
-    `<br>chekka nur α = <b>${NR.ap}°</b>: h(α) = <b>${f(ha,3)} mm</b> · farq <b>${f(df*1000,1)} mkm</b> (${f(df/h0*100,2)} %)`);
+    `<br>chekka nur α = <b>${NR.ap}°</b>: h(α) = <b>${f(ha,3)} mm</b> · farq <b>${f(df*1000,1)} µm</b> (${f(df/h0*100,2)} %)`);
 }
 function drawT(){if(SCENE!=='natija')return;const r=nRes();drawBoard();
   hud(`<div class="k">Natija · ${VIRT}</div>`+(r?`n = d̄/h̄ = <b>${f(r.sd.mr,r.sd.p)} / ${f(r.sh.mr,r.sh.p)}</b> = <b>${f(r.nr,r.p)} ± ${f(r.Dr,r.p)}</b> (P = 0,95) · ε<sub>n</sub> = <b>${f(r.en*100,2)} %</b><br>26-ish (ignalar usuli): <b>${f(N26,2)} ± ${f(D26,2)}</b>`:'o‘lchovlar hali to‘liq emas: probel — barcha o‘lchovlarni bajarish'));}
@@ -571,7 +572,7 @@ function plotXY(id,x0,x1,y0,y1,xl,yl,series,dots){const cv=$('#'+id);if(!cv)retu
 function liveN(){const tb=$('#tn');if(!tb)return;const n=NM[NR.mat].ri,h0=NR.dn/n,ha=hAp(NR.dn,n,NR.ap),df=h0-ha;
   tb.innerHTML=`<tr><td>Sindirish ko‘rsatkichi n</td><td>${f(n,3)}</td></tr><tr><td>Haqiqiy qalinlik d</td><td>${f(NR.dn,2)} mm</td></tr>
   <tr><td>Paraksial ko‘rinma chuqurlik h₀ = d/n</td><td>${f(h0,3)} mm</td></tr><tr><td>α = ${NR.ap}° nur uchun h(α) = d·cos α/√(n² − sin² α)</td><td>${f(ha,3)} mm</td></tr>
-  <tr><td>Farq h₀ − h(α)</td><td>${f(df*1000,1)} mkm (${f(df/h0*100,2)} %)</td></tr>`;
+  <tr><td>Farq h₀ − h(α)</td><td>${f(df*1000,1)} µm (${f(df/h0*100,2)} %)</td></tr>`;
   const pts=[];for(let a=0;a<=40;a++)pts.push([a,hAp(NR.dn,n,a)]);const lo=hAp(NR.dn,n,40);
   plotXY('pln',0,40,lo-(h0-lo)*.08,h0+(h0-lo)*.14,'α, °','h, mm',[[pts,'#ffb347'],[[[0,h0],[40,h0]],'#7dffc4',1.5]],[[NR.ap,ha,'#ffffff']]);}
 
@@ -595,7 +596,7 @@ function procRows(st,y,da){return`<tr><td>O‘rtacha qiymat ${y}${B}</td><td>${f
 const resLine=(st,y)=>`<div class="res">${y} = (${f(st.mr,st.p)} ± ${f(st.Dr,st.p)}) mm, P = 0,95</div>`;
 function revealHTML(){const t=truth();let s='';
   if(S.reveal){if(SCENE==='mikrometr')s=`<table class="sci facts"><tr><td>Qalinlik joylarda (1–5), mm</td><td>${t.dj.map(v=>f(v,4)).join('; ')}</td></tr><tr><td>Belgilar joyida (3-joy)</td><td>${f(t.dc,4)} mm</td></tr></table>`;
-    else s=`<table class="sci facts"><tr><td>Sindirish ko‘rsatkichi (model parametri)</td><td>n = ${f(t.P.ri,3)}</td></tr><tr><td>Belgilar joyida qalinlik</td><td>${f(t.dc,4)} mm</td></tr><tr><td>Ko‘rinma qalinlik d/n</td><td>${f(t.h,4)} mm</td></tr><tr><td>Vint lyufti b</td><td>${F.b} mkm</td></tr>`+
+    else s=`<table class="sci facts"><tr><td>Sindirish ko‘rsatkichi (model parametri)</td><td>n = ${f(t.P.ri,3)}</td></tr><tr><td>Belgilar joyida qalinlik</td><td>${f(t.dc,4)} mm</td></tr><tr><td>Ko‘rinma qalinlik d/n</td><td>${f(t.h,4)} mm</td></tr><tr><td>Vint lyufti b</td><td>${F.b} µm</td></tr>`+
       (SCENE==='natija'&&nRes()?(()=>{const r=nRes(),dn=r.nr-t.P.ri;return`<tr><td>O‘lchangan − haqiqiy</td><td class="${Math.abs(dn)<=r.Dr?'ok':''}">${fs(dn,r.p)} (${Math.abs(dn)<=r.Dr?'xatolik chegarasida':'chegaradan tashqarida'})</td></tr>`;})():'')+'</table>';}
   return`<div class="card"><h4>Tekshirish</h4><label class="chk"><input type="checkbox" id="ckrev"${S.reveal?' checked':''}><i style="background:#ffffff"></i>Modeldagi haqiqiy qiymat</label>${s}</div>`;}
 function renderPanel(){
@@ -603,7 +604,7 @@ function renderPanel(){
   if(SCENE==='mikrometr'){const l=dList(),st=dStats(),r=M.cur>=0&&!M.an?micRead(M.cur):null,p=r!=null?micParts(r):null;
     const rows=l.map(q=>`<tr><td>${q.j+1}</td><td>${f(q.d,2)}</td><td>${st?fs(q.d-st.m,4):'—'}</td></tr>`).join('');
     el.innerHTML=`<div class="kicker">1-sahna · haqiqiy qalinlik d</div><h2>Mikrometr bilan o‘lchash</h2>
-    <p>Plastinka qalinligi joydan-joyga bir necha mkm farq qilishi mumkin, shuning uchun d besh joyda o‘lchanadi. Mikrovint qadami 0,5 mm, barabanda 50 bo‘lim — bo‘lim qiymati 0,01 mm. Ko‘rsatish = stebeldagi oxirgi ochilgan chiziq + baraban bo‘limi × 0,01 mm; mikrovint faqat treshchotka bilan buraladi.</p>
+    <p>Plastinka qalinligi joydan-joyga bir necha µm farq qilishi mumkin, shuning uchun d besh joyda o‘lchanadi. Mikrovint qadami 0,5 mm, barabanda 50 bo‘lim — bo‘lim qiymati 0,01 mm. Ko‘rsatish = stebeldagi oxirgi ochilgan chiziq + baraban bo‘limi × 0,01 mm; mikrovint faqat treshchotka bilan buraladi.</p>
     <div class="card"><h4>Plastinka va o‘lchash</h4>${seg('pl',PLK.map(k=>[k,PL[k].n]),S.pl)}
     <div class="row" style="margin-top:8px"><button type="button" class="btn gold" id="bgo">▶ Keyingi joy <small>(probel)</small></button><button type="button" class="btn" id="ball">Hammasi (5 joy)</button><button type="button" class="btn" id="brs">↺ <small>(R)</small></button></div>
     <label class="lbl">Ko‘rinish</label>${seg('cam',[['umumiy','Umumiy'],['shkala','Shkala yaqindan']],M.cam)}${seedRow()}</div>
@@ -616,7 +617,7 @@ function renderPanel(){
     <p>Mikroskop avval plastinka orqali pastki belgiga, so‘ng ustki belgiga fokuslanadi; tubusning siljishi — ko‘rinma qalinlik h = R₂ − R₁. Barabanda 50 bo‘lim × 0,002 mm = 0,1 mm (bir aylanish), to‘liq aylanishlar sanagichda ko‘rinadi; ko‘rsatish yarim bo‘limgacha — 0,001 mm gacha baholanadi.</p>
     <div class="card"><h4>Fokuslash</h4><div class="row"><button type="button" class="btn gold" id="bgo">▶ Keyingi fokuslash <small>(probel)</small></button><button type="button" class="btn" id="ball">Hammasi (${F.N} marta)</button><button type="button" class="btn" id="brs">↺ <small>(R)</small></button></div>
     <label class="lbl">Vintni burash yo‘nalishi</label>${seg('dir',[['bir','Doim pastdan yuqoriga'],['aralash','Aralash yo‘nalishda']],F.dir)}
-    ${slider('sb','Vint lyufti b (model parametri)',0,20,1,'F','b','mkm')}${slider('sN','Takrorlashlar soni',3,10,1,'F','N','')}
+    ${slider('sb','Vint lyufti b (model parametri)',0,20,1,'F','b','µm')}${slider('sN','Takrorlashlar soni',3,10,1,'F','N','')}
     <label class="lbl">Ko‘rinish</label>${seg('cam',[['umumiy','Umumiy'],['baraban','Baraban'],['stol','Stolcha']],F.cam)}${seedRow()}</div>
     <div class="card"><h4>Qo‘lda fokuslash</h4><div class="seg sm">${[['-0.1','−0,1'],['-0.01','−0,01'],['-0.002','−0,002'],['0.002','+0,002'],['0.01','+0,01'],['0.1','+0,1']].map(([v,t])=>`<button type="button" class="btn" data-turn="${v}" aria-label="Mikrovintni ${t} mm burash">${t}</button>`).join('')}</div>
     <div class="row"><button type="button" class="btn" id="brec">Ko‘rsatishni yozish (${k&1?'ustki':'pastki'} belgi)</button></div>
@@ -717,7 +718,7 @@ function bindUI(){
 //  s — sahna; seed — tajriba seriyasi (butun son; barcha o'lchovlar qaytadan boshlanadi); pl — plastinka (k3 | k2 | f3);
 //  cam — ko'rinish (mikrometr: umumiy | shkala; fokus: umumiy | baraban | stol);
 //  mk — mikrometr bilan o'lchangan joylar soni 0–5 (oxirgisi animatsiya bilan); place — shu joyni o'lchash (1–5); mall — 5 joyning hammasi;
-//  dir — vintni burash yo'nalishi (bir | aralash); b — vint lyufti, mkm (0–20); N — takrorlashlar soni (3–10);
+//  dir — vintni burash yo'nalishi (bir | aralash); b — vint lyufti, µm (0–20); N — takrorlashlar soni (3–10);
 //  fk — bajarilgan fokuslashlar soni 0–2N (1 — 1-takrorlashning pastki belgisi, 2 — ustki belgisi, …; oxirgisi animatsiya bilan);
 //  all — barcha o'lchovlar (mikrometr 5 joy + mikroskop N marta); turn — mikrovintni qo'lda burash, mm (−0,1…0,1); rec — qo'lda ko'rsatishni yozish;
 //  reveal — modeldagi haqiqiy qiymat; mat, dn, ap — «nur» sahnasi: material (kron | suv | flint), qalinlik d (1–6 mm), chekka nur burchagi α (1–40°);

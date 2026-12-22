@@ -1,35 +1,53 @@
-# 9-sinf Fizika — interaktiv ovozli elektron darslik
+# Fizika 9: interaktiv darslik va mashq daftari
 
-Umumiy o‘rta ta’lim maktablarining 9-sinf o‘quvchilari uchun xalqaro talablar (Cambridge IGCSE Physics 0625, PISA) asosidagi elektron darslik. Dizayn va tuzilma «[Umumiy fizika](https://github.com/Dadaxon82/Umumiy-fizika)» darsligi asosida.
+9-sinf fizikasi bo‘yicha statik sayt: 6 bob, 33 mavzu, 33 mashq sahifasi, 33 ta 3D sahna, sakkiz sahnali zichlik moduli va 7 ta 3D laboratoriya ishi. O‘zbek, rus va ingliz tillarida ishlaydi. Server, ro‘yxatdan o‘tish va internet talab qilinmaydi: `index.html` faylini brauzerda ochish yetarli.
 
-## Tarkibi
+Bu nashr rasmiy sertifikat yoki xalqaro dasturga to‘liq muvofiqlik xulosasiga ega emas. Qaysi hujjatlarga tayanilgani `annotatsiya.html#standartlar` da, bajarilgan tekshiruvlar `SINOVLAR.md` da yozilgan.
 
-O‘zbekiston umumiy o‘rta ta’limining yangi 9-sinf fizika dasturi bo‘yicha 70 soatlik kurs (6 bob), har bir dars Cambridge IGCSE Physics (0625) bo‘limlariga bog‘langan.
+## Sahifalar
 
-| Bo‘lim | Fayllar |
+| Fayl | Vazifasi |
 |---|---|
-| Bosh sahifa: boblar, darslar, laboratoriya ishlari, testlar, muallif | `index.html` |
-| Annotatsiya, tuzilma, xalqaro talablarga muvofiqlik, manbalar, tematik reja | `annotatsiya.html` |
-| 70 ta dars: yangi mavzu (nazariya, misollar, interaktiv 2D/3D model, tipik xatolar, test, savollar, atamalar kartochkalari, o‘qituvchi uchun 45 daqiqalik reja), masalalar yechish, laboratoriya va amaliy ishlar, BSB/ChSB nazoratlari | `mavzu1.html` … `mavzu70.html` |
-| Laboratoriya ishlariga kirish: o‘lchash, xatoliklar, xavfsizlik, hisobot | `laboratoriya.html` |
-| Chorak kirish (diagnostik) testlari, har biri 30 savol | `chorak1.html` … `chorak4.html` |
-| Interaktiv 3D modellar (Umumiy fizika darsligidan) | `*-modellari.html` |
+| `index.html` | bosh sahifa: boblar, qidiruv, natija, avvalgi nashr |
+| `mavzu-B-M.html` | mavzu, 13 bo‘lim (`#model3d` 3-o‘rinda) |
+| `mashq-B-M.html` | mashq daftari topshiriqlari, 9 bo‘lim (`#model3d` 6-o‘rinda) |
+| `bob-1.html` … `bob-6.html` | bob xulosasi, testi va loyihasi |
+| `model-zichlik.html` | sakkiz sahnali zichlik moduli: `?mode=learn` yoki `?mode=practice`, `&scene=hajm`, `kub`, `tosh`, `suyuqlik`, `suzish`, `aysberg`, `minora`, `kema` |
+| `lab-01.html` … `lab-07.html` | 3D laboratoriya ishlari |
+| `masalalar.html` | kitob, daftar va zichlik topshiriqlari bitta bankda, filtr bilan |
+| `vaziyatlar.html` | 12 ta hayotiy vaziyat |
+| `natijalarim.html` | o‘quvchi natijasi: chop etish, CSV, JSON |
+| `glossariy.html`, `indeks.html`, `formulalar.html`, `qoshimcha.html` | lug‘at, ko‘rsatkich, formulalar, jadvallar |
+| `oqituvchi.html`, `annotatsiya.html`, `minnatdorlik.html` | o‘qituvchiga, darslik haqida, mualliflar |
+| `mavzu1.html` … `mavzu70.html`, `chorak1.html` … `chorak4.html`, `*-modellari.html` | avvalgi 70 darslik nashr, manzillari o‘zgarmagan (`MIGRATSIYA.csv`) |
 
-Boblar: I. Molekulyar-kinetik nazariya asoslari (1–15) · II. Termodinamika asoslari (16–29) · III. Issiqlik dvigatellari (30–35) · IV. Suyuqlik va qattiq jismlarning xossalari. Agregat holatlar (36–50) · V. Optika (51–66) · VI. Fizika va zamonaviy dunyo (67–70).
+## Tahrirlash
 
-## Sahifalarni yaratish
+Saytning manbasi HTML fayllarning o‘zi: sahifa matnini to‘g‘ridan-to‘g‘ri shu yerda tahrirlang. Yig‘ish bosqichi yo‘q.
 
-HTML sahifalar generatordan olinadi — ularni qo‘lda tahrirlamang:
+- Matn elementida `data-i="kod"` bo‘lsa, ruscha va inglizcha tarjimasi `js/til/*.ru.js` va `js/til/*.en.js` da shu kod bilan turadi. Matn o‘zgarsa, uchalasini ham yangilang.
+- Bitta masala mavzu sahifasida ham, `masalalar.html` da ham bor: ikkalasini birga o‘zgartiring.
+- To‘g‘ri javob `data-ans='[[son, "birlik"]]'`, ruxsat etilgan nisbiy farq `data-tol` da.
+- JS yoki CSS o‘zgarsa, sahifalardagi `?v=` raqamini oshiring, aks holda brauzer eski nusxani ko‘rsatadi.
 
+Har o‘zgarishdan keyin ichki havola, langar va resurslarni tekshiring:
+
+```bash
+python3 tools/check_pages.py .
 ```
-python3 gen/build.py .          # sahifalarni yaratish
-python3 tools/check_pages.py .  # havolalarni tekshirish
-```
 
-- `gen/bob1.py` … `gen/bob5.py` — darslar mazmuni (nazariya, misollar, testlar, laboratoriya ishlari)
-- `gen/testlar.py` — nazorat va chorak testlari banki; `gen/kartochka.py` — atamalar kartochkalari
-- `gen/modellar.py` — 2D/3D interaktiv modellar sozlamalari
-- `gen/build.py` — sahifa shablonlari
-- `gen/alifbo.py` — matnni yangi o‘zbek lotin alifbosiga o‘tkazish (Ö, Ğ, Ş, Ç)
+## Dastur tuzilishi
 
-Litsenziya: matn — CC BY-NC-SA 4.0 (`LICENSE`), kod — MIT (`LICENSE-CODE`).
+| Joy | Nima |
+|---|---|
+| `js/lab3d.js`, `js/sahna.js` | 3D dvigatel va sahnalar |
+| `js/model-zichlik.js` | zichlik moduli |
+| `js/darslik9.js`, `js/mashq.js` | javob tekshirgich, birliklar, testlar, natija |
+| `js/f7.js`, `js/alifbo.js` | til, ovoz, yangi o‘zbek yozuvi (ö, ğ, ş, ç) |
+| `js/eski-*.js`, `js/sims.js`, `css/eski-darslik.css` | avvalgi 70 darslik nashr |
+
+Avvalgi nashrning Python generatori (`gen/`) olib tashlandi: u yangi sahifalarni eski nashr bilan almashtirib yuborardi. Kerak bo‘lsa, git tarixida turibdi.
+
+## Litsenziya
+
+Matn va rasmlar CC BY-NC-SA 4.0 (`LICENSE`), kod MIT (`LICENSE-CODE`). Batafsil: `MANBALAR.md`.

@@ -421,7 +421,7 @@
       { k: 'L', l: 'Uzunlik l, m (mayatniklar uchun)', min: .1, max: 2.5, step: .01, v: 1 },
       { k: 'm', l: 'Yuk massasi m, kg (prujinali)', min: .05, max: 2, step: .05, v: .5 },
       { k: 'kk', l: 'Prujina bikrligi k, N/m', min: 2, max: 200, step: 1, v: 20 },
-      { k: 'A0', l: 'Amplituda (burchak °, prujinada sm)', min: 1, max: 60, step: 1, v: 10 },
+      { k: 'A0', l: 'Amplituda (burchak °, prujinada cm)', min: 1, max: 60, step: 1, v: 10 },
       { k: 'b', l: 'So‘nish koeffitsiyenti β, 1/s', min: 0, max: .5, step: .01, v: 0 }
     ],
     draw(cv, P, dt) {
@@ -544,7 +544,7 @@
     title: 'Gidrostatik tortish usuli', stat: 'F_A = ρ_s gV',
     params: [
       { k: 'body', l: 'Jism materiali', type: 'sel', opts: ['Alyuminiy (ρ = 2700)', 'Shisha (ρ = 2500)', 'Temir (ρ = 7870)', 'Mis (ρ = 8960)', 'Qo‘rg‘oshin (ρ = 11340)'], v: 'Alyuminiy (ρ = 2700)' },
-      { k: 'V', l: 'Jism hajmi V, sm³', min: 5, max: 100, step: 1, v: 40 },
+      { k: 'V', l: 'Jism hajmi V, cm³', min: 5, max: 100, step: 1, v: 40 },
       { k: 'liq', l: 'Suyuqlik', type: 'sel', opts: ['Suv (ρ = 1000)', 'Kerosin (ρ = 800)', 'Sho‘r suv (ρ = 1030)', 'Glitserin (ρ = 1260)'], v: 'Suv (ρ = 1000)' },
       { k: 'dip', l: 'Botirilgan qism, %', min: 0, max: 100, step: 1, v: 100 }
     ],
@@ -568,7 +568,7 @@
     params: [
       { k: 'q1', l: '1-zaryad q₁, nC', min: -10, max: 10, step: .5, v: 5 },
       { k: 'q2', l: '2-zaryad q₂, nC', min: -10, max: 10, step: .5, v: -5 },
-      { k: 'd', l: 'Zaryadlar orasidagi masofa d, sm', min: 2, max: 20, step: .5, v: 10 },
+      { k: 'd', l: 'Zaryadlar orasidagi masofa d, cm', min: 2, max: 20, step: .5, v: 10 },
       { k: 'eps', l: 'Muhitning dielektrik singdiruvchanligi ε', min: 1, max: 81, step: 1, v: 1 }
     ],
     draw(cv, P) {
@@ -584,7 +584,7 @@
       [[P.q1, -d / 2], [P.q2, d / 2]].forEach(([q, xq]) => { dot(c, cx + xq * sc, cy, 11, q > 0 ? '#f43f5e' : q < 0 ? '#3b82f6' : '#64748b'); label(c, q > 0 ? '+' : q < 0 ? '−' : '0', cx + xq * sc, cy + 5, '#fff', 'center', 15); });
       const xs = lin(-1.3 * d, 1.3 * d, 400), phi = x => { let v = 0; [[q1, -d / 2], [q2, d / 2]].forEach(([q, xq]) => { const r = Math.max(Math.abs(x - xq), d * .03); v += kC * q / (P.eps * r); }); return v; };
       const pv = xs.map(x => [x * 100, phi(x) / 1e3]), lim = Math.max(...pv.map(p => Math.abs(p[1]))) * .35 || 1;
-      plot(c, [W, 0, w - W, h], { xr: [-1.3 * P.d, 1.3 * P.d], yr: [-lim, lim], xl: 'x, sm (zaryadlar o‘qi)', yl: 'φ, kV', series: [{ pts: pv, c: C.amber, w: 2 }] });
+      plot(c, [W, 0, w - W, h], { xr: [-1.3 * P.d, 1.3 * P.d], yr: [-lim, lim], xl: 'x, cm (zaryadlar o‘qi)', yl: 'φ, kV', series: [{ pts: pv, c: C.amber, w: 2 }] });
       const F = kC * Math.abs(q1 * q2) / (P.eps * d * d), [emx] = E(0, 0);
       return { 'Kulon kuchi F, mN': fx(F * 1e3, 3), 'Ta’sir turi': q1 * q2 > 0 ? A('itarish') : q1 * q2 < 0 ? A('tortishish') : '—', 'O‘rtadagi maydon E, kV/m': fx(Math.abs(emx) / 1e3, 2), 'O‘rtadagi potensial φ, V': fx(phi(0), 1), 'O‘zaro ta’sir energiyasi W, mJ': fx(kC * q1 * q2 / (P.eps * d) * 1e3, 4) };
     }
@@ -657,20 +657,20 @@
     params: [
       { k: 'Rx', l: 'Noma’lum qarshilik R_x (haqiqiy), Ω', min: 10, max: 500, step: 1, v: 120 },
       { k: 'R0', l: 'Namunaviy qarshilik R₀, Ω', min: 10, max: 500, step: 10, v: 100 },
-      { k: 'l1', l: 'Sirpang‘ich holati l₁, sm (L = 100 sm)', min: 5, max: 95, step: .1, v: 50 }
+      { k: 'l1', l: 'Sirpang‘ich holati l₁, cm (L = 100 cm)', min: 5, max: 95, step: .1, v: 50 }
     ],
     draw(cv, P) {
       const { c, w, h } = ctx2d(cv), Ee = 2, Rw = 5, Rg = 100, L = 100, l1 = P.l1, l2 = L - l1, r1 = Rw * l1 / L, r2 = Rw * l2 / L;
       const VD = Ee * P.R0 / (P.Rx + P.R0), VB = Ee * r2 / (r1 + r2), Rth = P.Rx * P.R0 / (P.Rx + P.R0) + r1 * r2 / (r1 + r2), Ig = (VD - VB) / (Rth + Rg);
       const xA = w * .1, xC = w * .9, yW = h * .78, yD = h * .22, xD = w * .5, xB = xA + (xC - xA) * l1 / L;
-      line(c, xA, yW, xC, yW, '#f59e0b', 4); label(c, 'reoxord (L = 100 sm)', (xA + xC) / 2, yW + 22, '#94a3b8', 'center', 11);
+      line(c, xA, yW, xC, yW, '#f59e0b', 4); label(c, 'reoxord (L = 100 cm)', (xA + xC) / 2, yW + 22, '#94a3b8', 'center', 11);
       resistor(c, xA, yW, xD, yD, C.cyan, 'R_x'); resistor(c, xD, yD, xC, yW, C.cyan, 'R₀');
       line(c, xD, yD, xD, h * .45, C.text, 2); line(c, xD, h * .45 + 36, xB, yW, C.text, 2); dot(c, xB, yW, 6, C.green);
       c.strokeStyle = C.text; c.lineWidth = 2; c.beginPath(); c.arc(xD, h * .45 + 18, 18, 0, 7); c.stroke(); const nd = Math.max(-1, Math.min(1, Ig * 1e3 / .5)); line(c, xD, h * .45 + 28, xD + 14 * Math.sin(nd), h * .45 + 28 - 16 * Math.cos(nd), C.rose, 2.5); label(c, 'G', xD - 26, h * .45 + 22, C.text);
       line(c, xA, yW, xA, h * .95, C.text, 2); line(c, xC, yW, xC, h * .95, C.text, 2); line(c, xA, h * .95, w * .45, h * .95, C.text, 2); line(c, w * .55, h * .95, xC, h * .95, C.text, 2); line(c, w * .45, h * .95 - 10, w * .45, h * .95 + 10, C.amber, 2.5); line(c, w * .55, h * .95 - 6, w * .55, h * .95 + 6, C.amber, 4);
-      label(c, `l₁ = ${dc(l1, 1)} sm`, (xA + xB) / 2, yW - 8, C.green, 'center', 11);
+      label(c, `l₁ = ${dc(l1, 1)} cm`, (xA + xB) / 2, yW - 8, C.green, 'center', 11);
       const bal = Math.abs(Ig) < 1e-6;
-      return { 'Galvanometr toki I_g, mkA': fx(Ig * 1e6, 2), 'l₁/l₂': fx(l1 / l2, 3), 'R_x = R₀·l₁/l₂ (o‘lchangan), Ω': fx(P.R0 * l1 / l2, 1), 'Muvozanat': bal ? A('bor ✓') : A('yo‘q — sirpang‘ichni suring'), 'Muvozanat nuqtasi l₁*, sm': fx(L * P.Rx / (P.Rx + P.R0), 1) };
+      return { 'Galvanometr toki I_g, mkA': fx(Ig * 1e6, 2), 'l₁/l₂': fx(l1 / l2, 3), 'R_x = R₀·l₁/l₂ (o‘lchangan), Ω': fx(P.R0 * l1 / l2, 1), 'Muvozanat': bal ? A('bor ✓') : A('yo‘q — sirpang‘ichni suring'), 'Muvozanat nuqtasi l₁*, cm': fx(L * P.Rx / (P.Rx + P.R0), 1) };
     }
   };
 
@@ -696,7 +696,7 @@
     params: [
       { k: 'mode', l: 'Tajriba', type: 'sel', opts: ['To‘g‘ri o‘tkazgich', 'Doiraviy o‘ram markazi', 'Tangens-galvanometr'], v: 'Tangens-galvanometr' },
       { k: 'I', l: 'Tok kuchi I, A', min: 0, max: 2, step: .01, v: .3 },
-      { k: 'r', l: 'Masofa / o‘ram radiusi r, sm', min: 1, max: 20, step: .5, v: 10 },
+      { k: 'r', l: 'Masofa / o‘ram radiusi r, cm', min: 1, max: 20, step: .5, v: 10 },
       { k: 'N', l: 'O‘ramlar soni N', min: 1, max: 100, step: 1, v: 20 },
       { k: 'Bh', l: 'Yer maydonining gorizontal tashkil etuvchisi B_g, mkT', min: 15, max: 40, step: .5, v: 26 }
     ],
@@ -708,7 +708,7 @@
         dot(c, cx, cy, 8, '#f59e0b'); label(c, '⊙ I', cx + 10, cy - 10, C.amber);
         [30, 60, 95, 135].forEach((R, k) => { c.strokeStyle = `rgba(34,211,238,${.9 - k * .18})`; c.lineWidth = 1.6; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke(); arrow(c, cx + R, cy + 2, cx + R, cy - 6, `rgba(34,211,238,${.9 - k * .18})`, 1.5, 6); });
         const rs = lin(1, 20, 120);
-        plot(c, [w * .5, 0, w * .5, h], { xr: [1, 20], yr: [0, mu0 * Math.max(P.I, .01) / (2 * Math.PI * .01) * 1e6 * 1.1], xl: 'r, sm', yl: 'B, mkT', series: [{ pts: rs.map(x => [x, mu0 * P.I / (2 * Math.PI * x * 1e-2) * 1e6]), c: C.cyan, w: 2.5 }], marks: [{ x: P.r, y: B * 1e6, c: C.amber }] });
+        plot(c, [w * .5, 0, w * .5, h], { xr: [1, 20], yr: [0, mu0 * Math.max(P.I, .01) / (2 * Math.PI * .01) * 1e6 * 1.1], xl: 'r, cm', yl: 'B, mkT', series: [{ pts: rs.map(x => [x, mu0 * P.I / (2 * Math.PI * x * 1e-2) * 1e6]), c: C.cyan, w: 2.5 }], marks: [{ x: P.r, y: B * 1e6, c: C.amber }] });
       } else {
         c.strokeStyle = '#f59e0b'; c.lineWidth = 5; c.beginPath(); c.ellipse(cx, cy, 22, Math.min(h * .42, 40 + P.r * 6), 0, 0, 7); c.stroke();
         if (tg) {
@@ -834,7 +834,7 @@
       const y0 = h * .8, X = s => 54 + (s + 1) / 2 * (w - 66);
       rect(c, 54, y0, w - 66, h * .14, '#020617');
       for (let k = -kmax; k <= kmax; k++) { const s = k * lam / d; line(c, X(s), y0, X(s), y0 + h * .14, wl2rgb(P.lam), 3); if (Math.abs(k) <= 6) label(c, String(k), X(s), y0 - 4, '#94a3b8', 'center', 10); }
-      return { 'Panjara davri d, mkm': fx(d * 1e6, 3), '1-tartib burchagi θ₁, °': kmax >= 1 ? fx(th(1) / deg, 2) : '—', '2-tartib burchagi θ₂, °': kmax >= 2 ? fx(th(2) / deg, 2) : '—', 'Eng katta tartib k_max = [d/λ]': String(kmax), 'Ekranda 1-tartib x₁ = L·tg θ₁, sm': kmax >= 1 ? fx(P.L * Math.tan(th(1)) * 100, 2) : '—', 'Ajrata olish R = kN (k = 1, N = 10⁴)': '10000' };
+      return { 'Panjara davri d, µm': fx(d * 1e6, 3), '1-tartib burchagi θ₁, °': kmax >= 1 ? fx(th(1) / deg, 2) : '—', '2-tartib burchagi θ₂, °': kmax >= 2 ? fx(th(2) / deg, 2) : '—', 'Eng katta tartib k_max = [d/λ]': String(kmax), 'Ekranda 1-tartib x₁ = L·tg θ₁, cm': kmax >= 1 ? fx(P.L * Math.tan(th(1)) * 100, 2) : '—', 'Ajrata olish R = kN (k = 1, N = 10⁴)': '10000' };
     }
   };
 
@@ -860,9 +860,9 @@
   S.lens = {
     title: 'Yupqa linzada tasvir yasash (3D)', stat: '1/d + 1/d′ = 1/f · 3D', anim: true,
     params: [
-      { k: 'f', l: 'Fokus masofasi f, sm (manfiy — sochuvchi)', min: -30, max: 30, step: 1, v: 15 },
-      { k: 'd', l: 'Buyumdan linzagacha d, sm', min: 4, max: 80, step: 1, v: 40 },
-      { k: 'hb', l: 'Buyum balandligi h, sm', min: 1, max: 5, step: .5, v: 3 },
+      { k: 'f', l: 'Fokus masofasi f, cm (manfiy — sochuvchi)', min: -30, max: 30, step: 1, v: 15 },
+      { k: 'd', l: 'Buyumdan linzagacha d, cm', min: 4, max: 80, step: 1, v: 40 },
+      { k: 'hb', l: 'Buyum balandligi h, cm', min: 1, max: 5, step: .5, v: 3 },
       { k: 'nur', l: 'Nurlar', type: 'sel', opts: ['Hammasi', '3 ta xarakterli nur', 'Nurlar konusi (3D)'], v: 'Hammasi' }
     ],
     draw(cv, P, dt) {
@@ -885,7 +885,7 @@
       }
       if (s0.auto) { s0.tm += dt; s0.yaw = -.55 + .45 * Math.sin(s0.tm * .35); }
 
-      /* Sahna: optik o'q — x (sm); y, z — ko'ndalang o'lchamlar E marta kattalashtirilgan */
+      /* Sahna: optik o'q — x (cm); y, z — ko'ndalang o'lchamlar E marta kattalashtirilgan */
       const span = 90, Rl = Math.max(hb * 1.8, 5), E = .3 * span / Rl, k = 1 / span;
       const cyw = Math.cos(s0.yaw), syw = Math.sin(s0.yaw), cp = Math.cos(s0.pitch), sp = Math.sin(s0.pitch);
       const D = 2.1 / s0.zoom, F = Math.min(w * 1.1, h * 2);
@@ -970,7 +970,7 @@
       }
       label(c, 'Aylantirish: sichqoncha / barmoq · g‘ildirak — masshtab · 2× bosish — tiklash · ko‘ndalang o‘lchamlar kattalashtirilgan', 12, h - 10, '#64748b', 'left', 11);
       const kind = !isFinite(dp) ? A('tasvir hosil bo‘lmaydi (cheksizlikda)') : A(`${dp > 0 ? 'haqiqiy' : 'mavhum'}, ${hp * hb < 0 ? 'teskari' : 'to‘g‘ri'}, ${Math.abs(Gm) > 1 ? 'kattalashgan' : Math.abs(Gm) < 1 ? 'kichiklashgan' : 'teng'}`);
-      return { 'Tasvirgacha masofa d′, sm': isFinite(dp) ? fx(dp, 1) : '∞', 'Chiziqli kattalashtirish Γ = −d′/d': isFinite(Gm) ? fx(Gm, 2) : '∞', 'Tasvir balandligi h′, sm': isFinite(hp) ? fx(hp, 2) : '∞', 'Tasvir': kind, 'Optik kuch D = 1/f, dptr': fx(100 / f, 2) };
+      return { 'Tasvirgacha masofa d′, cm': isFinite(dp) ? fx(dp, 1) : '∞', 'Chiziqli kattalashtirish Γ = −d′/d': isFinite(Gm) ? fx(Gm, 2) : '∞', 'Tasvir balandligi h′, cm': isFinite(hp) ? fx(hp, 2) : '∞', 'Tasvir': kind, 'Optik kuch D = 1/f, dptr': fx(100 / f, 2) };
     }
   };
 
@@ -1073,7 +1073,7 @@
       const sx = w * .5, sw = w * .47, Lx = l => sx + (Math.log10(l) - Math.log10(90)) / (Math.log10(2700) - Math.log10(90)) * sw, yS = h * .3, hS = h * .3;
       rect(c, sx, yS, sw, hS, '#020617'); for (let l = 380; l <= 750; l += 3) { c.fillStyle = wl2rgb(l, .25); c.fillRect(Lx(l), yS, Lx(l + 3) - Lx(l) + 1, hS); }
       [1, 2, 3, 4].forEach(q => { for (let u = q + 1; u <= q + 8; u++) { const l = 1 / (RH * (1 / (q * q) - 1 / (u * u))) * 1e9; if (l > 2700) continue; line(c, Lx(l), yS, Lx(l), yS + hS, l >= 380 && l <= 750 ? wl2rgb(l) : '#64748b', q === nl && u === nu ? 3.5 : 1.2); } });
-      [[100, '100 nm'], [380, '380'], [750, '750'], [2000, '2 mkm']].forEach(([l, t]) => label(c, t, Lx(l), yS + hS + 14, '#94a3b8', 'center', 10));
+      [[100, '100 nm'], [380, '380'], [750, '750'], [2000, '2 µm']].forEach(([l, t]) => label(c, t, Lx(l), yS + hS + 14, '#94a3b8', 'center', 10));
       label(c, 'UB: Layman', Lx(100), yS - 8, '#94a3b8', 'left', 10); label(c, 'Balmer', Lx(450), yS - 8, '#94a3b8', 'left', 10); label(c, 'IQ: Pashen', Lx(1000), yS - 8, '#94a3b8', 'left', 10);
       return { 'Seriya': ser, 'Foton energiyasi hν, eV': fx(Ep, 3), 'To‘lqin uzunligi λ, nm': fx(lam, 1), 'Chastota ν, 10¹⁴ Hz': fx(c0 / (lam * 1e-9) / 1e14, 3), 'Orbita radiusi r_n = 0,0529n² nm (n_yu)': fx(.0529 * nu * nu, 4), 'n_yu sathdan ionlanish energiyasi, eV': fx(-E(nu), 3) };
     }

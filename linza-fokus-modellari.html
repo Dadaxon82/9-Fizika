@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi ilovasi: 29-laboratoriya ishi — yig‘uvchi linzaning fokus masofasini linza formulasi, grafik va Bessel (ko‘chirish) usullarida, sochuvchi linzaning fokus masofasini yig‘uvchi linza bilan kombinatsiya usulida aniqlash bo‘yicha interaktiv 3D model.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(d,q){var c=d.classList;c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement,location.search);</script>
-<script src="js/alifbo.js?v=23"></script>
+<script src="js/eski-alifbo.js?v=23"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=23">
 <style>
 :root{
@@ -90,6 +90,7 @@ body.intro #introTitle{opacity:1}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:48%}#side h2{font-size:19px}#sideInner{padding:12px}#toast{max-width:calc(100% - 70px)}#hud{bottom:auto;top:96px;max-width:calc(100% - 24px)}#scenes{max-width:calc(100% - 70px)}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -109,10 +110,10 @@ body.intro #introTitle{opacity:1}
 <script>
 'use strict';
 // =====================================================================
-//  LINZALARNING FOKUS MASOFASI — 3D model (29-laboratoriya ishi). Dunyo birligi = 1 m; optik skam'ya shkalasi 0–200 sm.
+//  LINZALARNING FOKUS MASOFASI — 3D model (29-laboratoriya ishi). Dunyo birligi = 1 m; optik skam'ya shkalasi 0–200 cm.
 //  Sahna 1 «formula»: strelkali diafragma (buyum) — yig'uvchi linza L₁ — ekran; F = dd′/(d + d′); grafik usul 1/d′ = 1/F − 1/d.
 //  Sahna 2 «bessel»: buyum–ekran masofasi L o'zgarmas, linzaning ikki tiniq holati orasidagi l: F = (L² − l²)/(4L); L < 4F — tasvir yo'q.
-//  Sahna 3 «sochuvchi»: L₂ yolg'iz (mavhum tasvir) va L₁ + L₂ jips: 1/F₂ = 1/F_sist − 1/F₁; D = 100/F (dptr, F sm da).
+//  Sahna 3 «sochuvchi»: L₂ yolg'iz (mavhum tasvir) va L₁ + L₂ jips: 1/F₂ = 1/F_sist − 1/F₁; D = 100/F (dptr, F cm da).
 //  Tasvir — yupqa linza (paraksial) yaqinlashuvi; ekrandagi dog' — xiralik doirasi b = D₀·|s − d′|/|d′|.
 //  ?embed=1 — laboratoriya sahifasi ichida; #formula, #bessel, #sochuvchi — introsiz shu sahnadan.
 //  Ota sahifa postMessage orqali boshqaradi («Ovozli namoyish»): command() pastda.
@@ -123,24 +124,24 @@ const AL=s=>window.YAF_ALIF?YAF_ALIF.A(String(s)):String(s);
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const f=(v,d=2)=>{let s=(+v).toFixed(d);if(/^-0(\.0*)?$/.test(s))s=s.slice(1);return s.replace('.',',').replace('-','−');};
 const fi=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,' ').replace('-','−'); // butun son, minglar ajratilgan
-const r1=v=>Math.round(v*10)/10; // shkala bo'limi 1 mm = 0,1 sm
+const r1=v=>Math.round(v*10)/10; // shkala bo'limi 1 mm = 0,1 cm
 const V3=(x,y,z=0)=>new THREE.Vector3(x,y,z);
 const RM=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 const SCN=['formula','bessel','sochuvchi'];
-// Modeldagi «haqiqiy» qiymatlar — laboratoriya matnidagi namunaviy natijalar: F₁ = 15,0 sm, F₂ = −25,0 sm
-const F1T=15, F2T=-25, FST=1/(1/F1T+1/F2T); // jips sistema (yupqa linzalar): 37,5 sm
-const XO=10, XMAX=195;    // buyum tekisligi — shkalaning 10,0 sm belgisi; ekranning eng chekka holati, sm
-const DAP=3.5;            // linzaning yorug'lik diametri D₀ (gardish ichidagi ochiq qism, Ø40 mm o'quv linzasi), sm
-// c = 0,25 mm — ko'z xira deb sezmaydigan doira (25 sm dan qaralganda): fotooptikadagi «circle of confusion» mezoni,
+// Modeldagi «haqiqiy» qiymatlar — laboratoriya matnidagi namunaviy natijalar: F₁ = 15,0 cm, F₂ = −25,0 cm
+const F1T=15, F2T=-25, FST=1/(1/F1T+1/F2T); // jips sistema (yupqa linzalar): 37,5 cm
+const XO=10, XMAX=195;    // buyum tekisligi — shkalaning 10,0 cm belgisi; ekranning eng chekka holati, cm
+const DAP=3.5;            // linzaning yorug'lik diametri D₀ (gardish ichidagi ochiq qism, Ø40 mm o'quv linzasi), cm
+// c = 0,25 mm — ko'z xira deb sezmaydigan doira (25 cm dan qaralganda): fotooptikadagi «circle of confusion» mezoni,
 // ko'rish masofasining ≈ 1/1000 qismi (S. F. Ray, «Applied Photographic Optics», Focal Press)
-const CB=.025;            // sm
-const DD=.2;              // d va d′ ni o'lchash xatoligi, sm: ikki hisob (±0,05 sm) va linza optik markazining reyter belgisiga nisbatan noaniqligi
-const DLA=.1, DLL=.1;     // Bessel: l = x₂ − x₁ va L — ikki hisob farqi (shkala bo'limi 1 mm, hisob ±0,05 sm)
+const CB=.025;            // cm
+const DD=.2;              // d va d′ ni o'lchash xatoligi, cm: ikki hisob (±0,05 cm) va linza optik markazining reyter belgisiga nisbatan noaniqligi
+const DLA=.1, DLL=.1;     // Bessel: l = x₂ − x₁ va L — ikki hisob farqi (shkala bo'limi 1 mm, hisob ±0,05 cm)
 const TS=[0,0,12.71,4.30,3.18,2.78,2.57,2.45,2.36,2.31,2.26]; // Styudent koeffitsiyenti, P = 0,95 (indeks — o'lchashlar soni n)
 const YT=.76, YR=.83, YA=1, ZF=.03; // stol usti, rels usti, optik o'q balandligi, shkala yuzi (m)
-const X=c=>(c-100)/100;   // shkala belgisi (sm) → dunyo x (m)
+const X=c=>(c-100)/100;   // shkala belgisi (cm) → dunyo x (m)
 const RA=DAP/200;         // yorug'lik teshigi radiusi, m
-// strelka konturi (y, z), sm: balandligi 3,0 sm; pastdagi «oyoqcha» tasvir 180° ga burilganini ko'rsatadi
+// strelka konturi (y, z), cm: balandligi 3,0 cm; pastdagi «oyoqcha» tasvir 180° ga burilganini ko'rsatadi
 const ARW=[[-1.5,-.12],[.85,-.12],[.85,-.45],[1.5,0],[.85,.45],[.85,.12],[-1.26,.12],[-1.26,.9],[-1.5,.9]];
 
 // ---------------- deterministik tasodifiy sonlar va virtual o'lchash ----------------
@@ -153,7 +154,7 @@ function gauss(key){const r=mb32(fnv(key)),u1=1-r(),u2=r();return Math.sqrt(-2*M
 function readF(seed,tag,dmm,r,F){const d=dmm/10,v=1/(1/F-1/d);if(!(v>0)||!isFinite(v))return NaN;
   const xl=XO*10+dmm,s=v+CB*v/DAP/2*gauss(`${seed}|${tag}|${dmm}|${r}`);return Math.round(xl+s*10)-xl;}
 // Bessel: L o'zgarmas, linza suriladi; ekrandagi nomuvofiqlik m = (L − d) − d′(d), dm/dd = Γ² − 1, shuning uchun
-// linza holatidagi tiniqlik oralig'i ±Δf/|Γ² − 1| (ko'pi bilan 3 sm), σ — uning yarmi. Natija: linza belgisi, mm.
+// linza holatidagi tiniqlik oralig'i ±Δf/|Γ² − 1| (ko'pi bilan 3 cm), σ — uning yarmi. Natija: linza belgisi, mm.
 function readB(seed,Lmm,p,r){const L=Lmm/10,q=Math.sqrt(L*L-4*L*F1T);if(!(q>=0))return NaN;
   const d=p===1?(L-q)/2:(L+q)/2,v=L-d,G=v/d,tol=Math.min(3,CB*v/DAP/Math.abs(G*G-1));
   return Math.round(XO*10+d*10+tol/2*10*gauss(`${seed}|b${Lmm}|${p}|${r}`));}
@@ -206,7 +207,7 @@ function lensGeo(A,tc,te){const pts=[],N=20,t=r=>tc+(te-tc)*(r/A)**2;
   for(let i=0;i<=N;i++){const r=A*i/N;pts.push(new THREE.Vector2(r,-t(r)/2));}for(let i=N;i>=0;i--){const r=A*i/N;pts.push(new THREE.Vector2(r,t(r)/2));}
   const g=new THREE.LatheGeometry(pts,48);g.rotateZ(-Math.PI/2);g.computeVertexNormals();return g;}
 function arrowPath(x,cx,cy,k,pp,sz){x.beginPath();ARW.forEach(([y,z],i)=>{const a=cx+sz*z*k*pp,b=cy-y*k*pp;i?x.lineTo(a,b):x.moveTo(a,b);});x.closePath();}
-// optik skam'ya shkalasi: 50 sm li bo'lak, millimetr bo'limlari, har santimetrda son
+// optik skam'ya shkalasi: 50 cm li bo'lak, millimetr bo'limlari, har santimetrda son
 function scaleTex(i){const t=cvTex(3072,123,(x,w,h)=>{const ps=w/50;x.fillStyle='#ebe5d3';x.fillRect(0,0,w,h);x.fillStyle='#1b1e26';
   for(let m=0;m<=500;m++){const px=m*ps/10,c=m%10===0,fv=m%5===0,lw=c?3.4:2;x.fillRect(px-lw/2,0,lw,c?50:fv?36:22);}
   x.textAlign='center';for(let c=0;c<=50;c++){const v=50*i+c,big=v%10===0;x.font=big?'bold 36px Inter,Arial':'600 28px Inter,Arial';x.fillStyle=big?'#a01c17':'#1b1e26';x.fillText(String(v),c*ps,big?93:89);}
@@ -247,7 +248,7 @@ function buildLab(){
   [-.99,.99].forEach(x=>{const ft=cast(new THREE.Mesh(new THREE.BoxGeometry(.07,.03,.26),M.black));ft.position.set(x,YT+.015,0);g.add(ft);});
   for(let i=0;i<4;i++){const m=new THREE.Mesh(new THREE.PlaneGeometry(.5,.02),new THREE.MeshStandardMaterial({map:scaleTex(i),roughness:.75}));m.position.set(X(50*i+25),YR-.0115,ZF+.0004);g.add(m);}
   const ax=new THREE.Line(new THREE.BufferGeometry().setFromPoints([V3(X(0),YA,0),V3(X(200),YA,0)]),new THREE.LineBasicMaterial({color:0x8fa6cf,transparent:true,opacity:.22}));g.add(ax);
-  // yorug'lik manbai: lampa korpusi va strelkali diafragma (buyum tekisligi — x = 10,0 sm)
+  // yorug'lik manbai: lampa korpusi va strelkali diafragma (buyum tekisligi — x = 10,0 cm)
   const lp=new THREE.Group();lp.position.x=X(XO);g.add(lp);const hm=std(0x2f3546,{metalness:.55,roughness:.4});
   const hs=cast(new THREE.Mesh(new THREE.CylinderGeometry(.045,.045,.13,32),hm));hs.rotation.z=Math.PI/2;hs.position.set(-.075,YA,0);lp.add(hs);
   const cp=cast(new THREE.Mesh(new THREE.CylinderGeometry(.05,.05,.012,32),M.black));cp.rotation.z=Math.PI/2;cp.position.set(-.145,YA,0);lp.add(cp);
@@ -259,7 +260,7 @@ function buildLab(){
   const pl=new THREE.PointLight(0xffd9a0,.55,1,2);pl.position.set(X(XO)+.03,YA,.02);g.add(pl);
   // linza tutqichlari: A — yig'uvchi L₁, B — sochuvchi L₂
   AP.hA=holder(true);AP.hB=holder(false);g.add(AP.hA,AP.hB);
-  // ekran: 16 × 16 sm oq ekran, tasvir canvas teksturasida (linza tomonga qaragan)
+  // ekran: 16 × 16 cm oq ekran, tasvir canvas teksturasida (linza tomonga qaragan)
   const sc=new THREE.Group();g.add(sc);sc.add(rider());AP.sc=sc;
   const spo=cast(new THREE.Mesh(GEO.post,M.steel));spo.scale.y=YA-.088-(YR+.03);spo.position.set(.008,(YA-.088+YR+.03)/2,0);sc.add(spo);
   const bk=cast(new THREE.Mesh(new THREE.BoxGeometry(.006,.176,.176),M.black));bk.position.set(.0035,YA,0);sc.add(bk);
@@ -283,7 +284,7 @@ function drawScr(x,W,H,pp,o,ex){const k=o.k,b=o.b,ak=Math.abs(k);
   x.save();x.globalAlpha=1;x.filter='none';x.fillStyle='#343a46';x.fillRect(0,0,W,H);
   x.strokeStyle='rgba(255,255,255,.08)';x.lineWidth=Math.max(1,W/256);x.beginPath();const n=Math.ceil(W/2/pp);
   for(let c=-n;c<=n;c++){const px=W/2+c*pp,py=H/2+c*pp;x.moveTo(px,0);x.lineTo(px,H);x.moveTo(0,py);x.lineTo(W,py);}x.stroke();
-  // strelka yuzi 1,04 sm², perimetri 8,74 sm: dog' yuzi ≈ A·k² + (P/2)·|k|·b + πb²/4; yorqinlik shu nisbatda (pastki chegara — ko'rinsin)
+  // strelka yuzi 1,04 cm², perimetri 8,74 cm: dog' yuzi ≈ A·k² + (P/2)·|k|·b + πb²/4; yorqinlik shu nisbatda (pastki chegara — ko'rinsin)
   // chekka yumshoqligi — dog' bilan strelka o'lchamining kichigi tartibida (+ ko'zga sezilishi uchun bo'rttirish ex)
   const A=1.04*k*k,al=clamp(A/(A+4.37*ak*b+.785*b*b),.2,1)*clamp(1.7/(.7+k*k),.6,1),bl=.25*pp*Math.min(b,3*ak+.5)+(b>CB?ex*Math.min(b/CB,6):0);
   const oc=offC(W,H),y=C2(oc);y.clearRect(0,0,W,H);y.fillStyle=y.strokeStyle='#ffeec8';y.lineJoin='round';arrowPath(y,W/2,H/2,k,pp,1);y.fill();if(b*pp>.5){y.lineWidth=b*pp;y.stroke();}
@@ -346,23 +347,23 @@ function labels(){const S=ST[SCENE],o=geo(S,true),xo=X(XO),xl=X(o.xl),xs=X(o.xs)
   label('c_o','Buyum (strelka)','#ffe3a6',V3(xo-.07,YA+.09,0),'c');
   label('c_l',SCENE!=='sochuvchi'?'L₁ — yig‘uvchi':yk?'L₂ — sochuvchi':'L₁ + L₂ (jips)','#cfe0ff',V3(xl,YA+.045,0),'c');
   label('c_e','Ekran','#cfe0ff',V3(xs,YA+.106,0),'c');
-  label('c_d',`d = ${f(o.d,1)} sm`,c,V3((xo+xl)/2,yd+.014,0),'c');
-  label('c_p',yk?`linza–ekran ${f(o.s,1)} sm`:`d′ = ${f(o.s,1)} sm`,c,V3((xl+xs)/2,yd+.014,0),'c');
-  label('c_L',SCENE==='bessel'?`L = ${f(S2.Lv,1)} sm`:'',c,V3((xo+xs)/2,yL-.016,0),'c');
+  label('c_d',`d = ${f(o.d,1)} cm`,c,V3((xo+xl)/2,yd+.014,0),'c');
+  label('c_p',yk?`linza–ekran ${f(o.s,1)} cm`:`d′ = ${f(o.s,1)} cm`,c,V3((xl+xs)/2,yd+.014,0),'c');
+  label('c_L',SCENE==='bessel'?`L = ${f(S2.Lv,1)} cm`:'',c,V3((xo+xs)/2,yL-.016,0),'c');
   const fk=P.real&&isFinite(o.F);label('c_F',fk?'F':'','#c9b6ff',V3(X(o.xl-o.F),YA-.016,0),'c');label('c_F2',fk?'F′':'','#c9b6ff',V3(X(o.xl+o.F),YA-.016,0),'c');
   label('c_I',P.rays&&AP.I?'mavhum tasvir':'','#ffffff',AP.I?AP.I.clone().add(V3(-.004,.004,0)):null,true);}
 function hudUpd(){const S=ST[SCENE],o=geo(S,false),sh=o.sharp,re=o.v>0&&isFinite(o.v);
   const T=SCENE==='formula'?'1-sahna · linza formulasi':SCENE==='bessel'?'2-sahna · Bessel usuli':'3-sahna · sochuvchi linza';
-  let h=`<div class="k">${T} · virtual o‘lchash (model)</div>shkala: buyum <b>${f(XO,1)} sm</b> · ${SCENE==='sochuvchi'&&S3.mode==='jips'?'linzalar':'linza'} <b>${f(o.xl,1)} sm</b> · ekran <b>${f(o.xs,1)} sm</b>`;
-  if(SCENE==='bessel')h+=` · L = <b>${f(S2.L,1)} sm</b>`;
-  h+=`<br>d = <b>${f(o.d,1)} sm</b> · ${SCENE==='sochuvchi'&&S3.mode==='yakka'?'linza–ekran':'d′ ='} <b>${f(o.s,1)} sm</b> · `+(sh?`<b style="color:#4ef2b0">tasvir tiniq</b> · Γ = −d′/d = <b>${f(-o.s/o.d,2)}</b>`:`<b style="color:#ff9f43">${re?'tasvir xira':'tiniq tasvir yo‘q'}</b>`);
+  let h=`<div class="k">${T} · virtual o‘lchash (model)</div>shkala: buyum <b>${f(XO,1)} cm</b> · ${SCENE==='sochuvchi'&&S3.mode==='jips'?'linzalar':'linza'} <b>${f(o.xl,1)} cm</b> · ekran <b>${f(o.xs,1)} cm</b>`;
+  if(SCENE==='bessel')h+=` · L = <b>${f(S2.L,1)} cm</b>`;
+  h+=`<br>d = <b>${f(o.d,1)} cm</b> · ${SCENE==='sochuvchi'&&S3.mode==='yakka'?'linza–ekran':'d′ ='} <b>${f(o.s,1)} cm</b> · `+(sh?`<b style="color:#4ef2b0">tasvir tiniq</b> · Γ = −d′/d = <b>${f(-o.s/o.d,2)}</b>`:`<b style="color:#ff9f43">${re?'tasvir xira':'tiniq tasvir yo‘q'}</b>`);
   if(SCENE==='bessel'){const Lmm=Math.round(S2.L*10);
-    if(S2.L*S2.L-4*S2.L*F1T<0){const pb=procB();h+=`<br>L = ${f(S2.L,1)} sm &lt; 4F${pb?` = ${f(4*pb.F,1)} sm`:''}: linzaning hech bir holatida tiniq tasvir yo‘q`;}
-    else if(S2.xk===Lmm&&S2.x1!=null&&S2.x2!=null)h+=`<br>x₁ = <b>${f(S2.x1/10,1)} sm</b> · x₂ = <b>${f(S2.x2/10,1)} sm</b> · l = x₂ − x₁ = <b>${f((S2.x2-S2.x1)/10,1)} sm</b>`;
-    else if(S2.xk===Lmm&&S2.x1!=null)h+=`<br>1-holat: x₁ = <b>${f(S2.x1/10,1)} sm</b>`;
-    else if(S2.xk===Lmm&&S2.x2!=null)h+=`<br>2-holat: x₂ = <b>${f(S2.x2/10,1)} sm</b>`;}
-  if(SCENE==='sochuvchi'&&S3.mode==='jips'&&sh)h+=`<br>F<sub>sist</sub> = dd′/(d + d′) = <b>${f(o.d*o.s/(o.d+o.s),2)} sm</b>`;
-  if(P.real)h+=`<br><span style="color:#c9b6ff">haqiqiy: F = ${f(o.F,1)} sm${re?` · tasvir linzadan ${f(o.v,2)} sm da`:o.v<0?` · mavhum tasvir linzadan ${f(-o.v,1)} sm oldinda`:''}</span>`;
+    if(S2.L*S2.L-4*S2.L*F1T<0){const pb=procB();h+=`<br>L = ${f(S2.L,1)} cm &lt; 4F${pb?` = ${f(4*pb.F,1)} cm`:''}: linzaning hech bir holatida tiniq tasvir yo‘q`;}
+    else if(S2.xk===Lmm&&S2.x1!=null&&S2.x2!=null)h+=`<br>x₁ = <b>${f(S2.x1/10,1)} cm</b> · x₂ = <b>${f(S2.x2/10,1)} cm</b> · l = x₂ − x₁ = <b>${f((S2.x2-S2.x1)/10,1)} cm</b>`;
+    else if(S2.xk===Lmm&&S2.x1!=null)h+=`<br>1-holat: x₁ = <b>${f(S2.x1/10,1)} cm</b>`;
+    else if(S2.xk===Lmm&&S2.x2!=null)h+=`<br>2-holat: x₂ = <b>${f(S2.x2/10,1)} cm</b>`;}
+  if(SCENE==='sochuvchi'&&S3.mode==='jips'&&sh)h+=`<br>F<sub>sist</sub> = dd′/(d + d′) = <b>${f(o.d*o.s/(o.d+o.s),2)} cm</b>`;
+  if(P.real)h+=`<br><span style="color:#c9b6ff">haqiqiy: F = ${f(o.F,1)} cm${re?` · tasvir linzadan ${f(o.v,2)} cm da`:o.v<0?` · mavhum tasvir linzadan ${f(-o.v,1)} cm oldinda`:''}</span>`;
   hud(h);}
 function draw(dt,raw){const S=ST[SCENE],k=RM?1:1-Math.exp(-raw*6),ez=(a,b)=>Math.abs(b-a)<.002?b:a+(b-a)*k;
   if(S===S2){const q=S2.seq;if(q){q.t+=RM?1:raw/.6;while(q.t>=1&&q.i<q.p.length-1){q.t-=1;q.i++;}
@@ -376,7 +377,7 @@ function stats(xs){const n=xs.length,m=xs.reduce((a,b)=>a+b,0)/n,S=n>1?Math.sqrt
 // xatolik 1–2 qiymatli raqamgacha (birinchi raqami 1 yoki 2 bo'lsa — ikkita), natija — xatolik bilan bir xonagacha
 function rnd1(D){if(!(D>0))return{D:0,dec:2};const e=Math.floor(Math.log10(D)+1e-9),q=e-(D/10**e<2.95?1:0);return{D:Math.round(D/10**q)*10**q,dec:Math.max(0,-q)};}
 const pm=(m,R)=>`${f(m,R.dec)} ± ${f(R.D,R.dec)}`;
-// F = dd′/(d + d′); asbob xatoligi — xususiy hosilalar: Δd = 0,2 sm, Δd′ = √(Δd² + Δf²), Δf = c·d′/D₀ (fokus chuqurligi)
+// F = dd′/(d + d′); asbob xatoligi — xususiy hosilalar: Δd = 0,2 cm, Δd′ = √(Δd² + Δf²), Δf = c·d′/D₀ (fokus chuqurligi)
 function rowsF(R){return R.map(o=>{const d=o.d/10,p=o.dp/10,s=(d+p)**2,df=CB*p/DAP;return{d,p,F:d*p/(d+p),dF:Math.hypot(p*p/s*DD,d*d/s*Math.hypot(DD,df))};});}
 function procF(R){if(!R.length)return null;const rows=rowsF(R),st=stats(rows.map(r=>r.F)),Da=rows.reduce((a,r)=>a+r.dF,0)/rows.length,D=Math.hypot(st.dt,Da),R1=rnd1(D);
   return Object.assign(st,{rows,Da,D,R1,Fr:+st.m.toFixed(R1.dec)});}
@@ -392,7 +393,7 @@ function procB(){const R=S2.rec;if(!R.length)return null;
   if(same){const L=rows[0].L,st=stats(rows.map(r=>r.l)),Dl=Math.hypot(st.dt,DLA),F=(L*L-st.m*st.m)/(4*L),dF=Math.hypot(st.m/(2*L)*Dl,(L*L+st.m*st.m)/(4*L*L)*DLL);
     return Object.assign(st,{same,rows,L,Dl,F,dF,R1:rnd1(dF)});}
   const st=stats(rows.map(r=>r.F)),Da=rows.reduce((a,r)=>a+r.dF,0)/rows.length,dF=Math.hypot(st.dt,Da);return Object.assign(st,{same,rows,Da,F:st.m,dF,R1:rnd1(dF)});}
-// sochuvchi linza: F₁ — 1-sahna natijasi (bo'lmasa — laboratoriya matnidagi namuna 15,0 ± 0,1 sm)
+// sochuvchi linza: F₁ — 1-sahna natijasi (bo'lmasa — laboratoriya matnidagi namuna 15,0 ± 0,1 cm)
 function F1src(){const p=proc1();return p&&p.n>=2?{F:p.Fr,D:p.D,own:true}:{F:15,D:.1,own:false};}
 function proc3(){const F1=F1src(),p=procF(S3.rec);if(!p)return{F1};
   const Fs=p.m,F2=1/(1/Fs-1/F1.F),dF2=F2*F2*Math.hypot(p.D/(Fs*Fs),F1.D/(F1.F*F1.F)),R2=rnd1(dF2),F2r=+F2.toFixed(R2.dec);
@@ -409,12 +410,12 @@ function plotXY(id,x0,x1,y0,y1,xl,yl,series,dots,dx=2,dy=2){const cv=$('#'+id);i
   series.forEach(([pts,c,lw])=>{x.strokeStyle=c;x.lineWidth=lw||2;x.beginPath();pts.forEach(([a,b],i)=>i?x.lineTo(X_(a),Y_(b)):x.moveTo(X_(a),Y_(b)));x.stroke();});x.restore();
   (dots||[]).forEach(([a,b,c])=>{x.fillStyle=c;x.beginPath();x.arc(X_(a),Y_(b),4,0,7);x.fill();});}
 function plot1(){const g=fitG(),R=rowsF(S1.rec),S=[];if(g)S.push([[[0,g.b],[-g.b/g.k,0]],'#f5c45e',2]);
-  plotXY('pl1',0,.07,0,.07,'1/d, sm⁻¹','1/d′, sm⁻¹',S,R.map(r=>[1/r.d,1/r.p,'#ffffff']),2,2);}
+  plotXY('pl1',0,.07,0,.07,'1/d, cm⁻¹','1/d′, cm⁻¹',S,R.map(r=>[1/r.d,1/r.p,'#ffffff']),2,2);}
 function plot2(force){const cv=$('#pl2');if(!cv)return;const pb=procB(),F=pb?pb.F:P.real?F1T:0,L=S2.L,key=[S2.dv.toFixed(2),L,S2.x1,S2.x2,S2.xk,F].join();if(!force&&cv._k===key)return;cv._k=key;
   const S=[],D=[];if(F>0){const c=[];for(let i=0;i<=160;i++){const d=F*1.02+(120-F*1.02)*i/160,y=d*d/(d-F);if(y<=150)c.push([d,y]);}S.push([c,'#5fb4ff',2]);D.push([2*F,4*F,'#a98bff']);}
   S.push([[[0,L],[120,L]],'#f5c45e',1.6]);S.push([[[S2.dv,0],[S2.dv,150]],'rgba(255,255,255,.45)',1]);
   if(S2.xk===Math.round(L*10)){if(S2.x1!=null)D.push([S2.x1/10-XO,L,'#4ef2b0']);if(S2.x2!=null)D.push([S2.x2/10-XO,L,'#4ef2b0']);}
-  plotXY('pl2',0,120,0,150,'d, sm','d + d′, sm',S,D,0,0);}
+  plotXY('pl2',0,120,0,150,'d, cm','d + d′, cm',S,D,0,0);}
 
 // ---------------- panel ----------------
 const VNOTE='Modeldagi o‘lchov natijalari virtual: ekranning (Bessel usulida — linzaning) «tiniq» deb tanlangan holati fokus chuqurligi ichida tasodifiy (σ = Δf/2), shkala hisobi 1 mm gacha yaxlitlanadi; urug‘ bir xil bo‘lsa, natijalar takrorlanadi. Hisobotga faqat o‘zingiz o‘lchagan qiymatlarni yozing.';
@@ -429,12 +430,12 @@ function onSlide(k){const S=ST[SCENE];S.done=false;
   else if(S.xs<XO+S.d+2){S.xs=r1(Math.min(XMAX,XO+S.d+2));setSl(SCENE==='formula'?'fx':'sx',S.xs);}}
 function status(){const S=ST[SCENE],o=geo(S,false),yk=SCENE==='sochuvchi'&&S3.mode==='yakka';
   if(!(o.v>0)||!isFinite(o.v))return`<b style="color:#ff9f43">Tiniq tasvir yo‘q.</b> `+(yk?'Sochuvchi linzadan o‘tgan nurlar tarqaladi — tasvir mavhum, ekranda faqat kengaygan xira yorug‘ dog‘ ko‘rinadi.':o.v<0?'Buyum fokus ichida: nurlar linzadan keyin tarqaladi, tasvir mavhum.':'Buyum fokusda: nurlar parallel, tasvir cheksizlikda.');
-  if(o.sharp){const G=Math.abs(o.s/o.d);return`<b style="color:#4ef2b0">Tiniq tasvir</b>: haqiqiy, teskari, ${Math.abs(G-1)<.005?'kattaligi buyumga teng':G>1?f(G,2)+' marta kattalashgan':f(1/G,2)+' marta kichraygan'}.<br>Xiralik doirasi ${f(o.b*10,2)} mm — ko‘z sezmaydi (c = 0,25 mm).<br>Fokus chuqurligi ±${f(CB*o.s/DAP,2)} sm.`;}
+  if(o.sharp){const G=Math.abs(o.s/o.d);return`<b style="color:#4ef2b0">Tiniq tasvir</b>: haqiqiy, teskari, ${Math.abs(G-1)<.005?'kattaligi buyumga teng':G>1?f(G,2)+' marta kattalashgan':f(1/G,2)+' marta kichraygan'}.<br>Xiralik doirasi ${f(o.b*10,2)} mm — ko‘z sezmaydi (c = 0,25 mm).<br>Fokus chuqurligi ±${f(CB*o.s/DAP,2)} cm.`;}
   return`<b style="color:#ff9f43">Tasvir xira</b>: xiralik doirasi ${f(o.b*10,2)} mm &gt; c = 0,25 mm. ${SCENE==='bessel'?'Linzani':'Ekranni'} suring yoki probelni bosing.`;}
 function inset(force){const cv=$('#scv');if(!cv)return;const S=ST[SCENE],o=geo(S,true),key=[SCENE,S3.mode,o.d.toFixed(3),o.xs.toFixed(3)].join();if(!force&&cv._k===key)return;
   const r=cv.getBoundingClientRect();if(!r.width)return;cv._k=key;const dpr=Math.min(devicePixelRatio,2),W=Math.round(r.width*dpr),H=Math.round(r.height*dpr);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H;}
   const sz=Math.abs(o.k)*3.2+o.b,fov=sz>6?16:sz>2.8?8:4,x=cv.getContext('2d');drawScr(x,W,H,W/fov,o,1.2*dpr);
-  x.font=`${Math.round(10*dpr)}px Inter,Arial`;x.fillStyle='rgba(207,224,255,.85)';x.fillText(AL(`${fov} × ${fov} sm · to‘r 1 sm`),5*dpr,H-6*dpr);}
+  x.font=`${Math.round(10*dpr)}px Inter,Arial`;x.fillStyle='rgba(207,224,255,.85)';x.fillText(AL(`${fov} × ${fov} cm · to‘r 1 cm`),5*dpr,H-6*dpr);}
 function live(force){inset(force);const e=$('#sst');if(e){const h=status();if(force||e._h!==h){e._h=h;e.innerHTML=h;}}
   if(SCENE==='bessel')plot2(force);else if(force&&SCENE==='formula')plot1();}
 function applyShow(){if(!SHOW)return;const si=$('#sideInner'),c=$('#c_'+SHOW);if(SHOW==='top'||!c)si.scrollTop=0;else si.scrollTop+=c.getBoundingClientRect().top-si.getBoundingClientRect().top-8;SHOW=null;}
@@ -442,53 +443,53 @@ function panel1(){const p=proc1(),R=p?p.rows:[],g=fitG();
   const rows=R.map((r,i)=>`<tr${i===S1.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.d,1)}</td><td>${f(r.p,1)}</td><td>${f(r.F,2)}</td><td>${p.n>1?f(r.F-p.m,2):'—'}</td></tr>`).join('');
   let calc='<p class="note">Hisoblash uchun kamida ikki o‘lchash yozing yoki «Seriya» tugmasini bosing.</p>';
   if(p&&p.n>=2){const dD=rnd1(100*p.D/(p.Fr*p.Fr));calc=`<table class="sci facts">
-    <tr><td>O‘rtacha qiymat F̄ = ΣF<sub>i</sub>/n (n = ${p.n})</td><td>${f(p.m,2)} sm</td></tr>
-    <tr><td>S<sub>F̄</sub> = √(Σ(F<sub>i</sub> − F̄)²/(n(n − 1)))</td><td>${f(p.S,4)} sm</td></tr>
+    <tr><td>O‘rtacha qiymat F̄ = ΣF<sub>i</sub>/n (n = ${p.n})</td><td>${f(p.m,2)} cm</td></tr>
+    <tr><td>S<sub>F̄</sub> = √(Σ(F<sub>i</sub> − F̄)²/(n(n − 1)))</td><td>${f(p.S,4)} cm</td></tr>
     <tr><td>Styudent koeffitsiyenti t</td><td>${f(p.t,2)}</td></tr>
-    <tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>F̄</sub></td><td>${f(p.dt,2)} sm</td></tr>
-    <tr><td>Asbob xatoligi Δ<sub>a</sub> (d, d′ va tiniqlik)</td><td>${f(p.Da,2)} sm</td></tr>
-    <tr><td>Absolyut xatolik Δ = √(Δ<sub>t</sub>² + Δ<sub>a</sub>²)</td><td>${f(p.D,2)} sm</td></tr>
+    <tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>F̄</sub></td><td>${f(p.dt,2)} cm</td></tr>
+    <tr><td>Asbob xatoligi Δ<sub>a</sub> (d, d′ va tiniqlik)</td><td>${f(p.Da,2)} cm</td></tr>
+    <tr><td>Absolyut xatolik Δ = √(Δ<sub>t</sub>² + Δ<sub>a</sub>²)</td><td>${f(p.D,2)} cm</td></tr>
     <tr><td>Nisbiy xatolik ε = Δ/F̄</td><td>${f(p.D/p.m*100,1)} %</td></tr>
     <tr><td>Optik kuch D<sub>1</sub> = 100/F<sub>1</sub></td><td>${pm(100/p.Fr,dD)} dptr</td></tr></table>
-    <div class="fx">F<sub>1</sub> = (${pm(p.Fr,p.R1)}) sm, P = 0,95</div>
-    <p class="note">Δ<sub>a</sub> har bir o‘lchash uchun F = dd′/(d + d′) dan xususiy hosilalar orqali topilib, o‘rtachasi olinadi: Δd = 0,2 sm (ikki hisob va linza markazining holati), Δd′ = √(Δd² + Δf²), Δf = c·d′/D<sub>0</sub> — fokus chuqurligi (c = 0,25 mm, linzaning yorug‘lik diametri D<sub>0</sub> = 3,5 sm). Δ bitta qiymatli raqamgacha yaxlitlanadi.</p>`;}
-  const gt=g?`<table class="sci facts"><tr><td>Qiyalik k (nazariy −1)</td><td>${g.n>2?pm(g.k,rnd1(g.dk)):f(g.k,2)}</td></tr><tr><td>Ozod had b = 1/F</td><td>${g.n>2?pm(g.b,rnd1(g.db)):f(g.b,4)} sm⁻¹</td></tr><tr><td>Fokus masofasi F = 1/b</td><td>${g.n>2?pm(g.F,rnd1(g.dF)):f(g.F,1)} sm</td></tr></table>`:'';
-  const gtab=R.length?`<table class="sci"><tr><th>№</th><th>1/d, sm⁻¹</th><th>1/d′, sm⁻¹</th></tr>${R.map((r,i)=>`<tr><td>${i+1}</td><td>${f(1/r.d,4)}</td><td>${f(1/r.p,4)}</td></tr>`).join('')}</table>`:'';
+    <div class="fx">F<sub>1</sub> = (${pm(p.Fr,p.R1)}) cm, P = 0,95</div>
+    <p class="note">Δ<sub>a</sub> har bir o‘lchash uchun F = dd′/(d + d′) dan xususiy hosilalar orqali topilib, o‘rtachasi olinadi: Δd = 0,2 cm (ikki hisob va linza markazining holati), Δd′ = √(Δd² + Δf²), Δf = c·d′/D<sub>0</sub> — fokus chuqurligi (c = 0,25 mm, linzaning yorug‘lik diametri D<sub>0</sub> = 3,5 cm). Δ bitta qiymatli raqamgacha yaxlitlanadi.</p>`;}
+  const gt=g?`<table class="sci facts"><tr><td>Qiyalik k (nazariy −1)</td><td>${g.n>2?pm(g.k,rnd1(g.dk)):f(g.k,2)}</td></tr><tr><td>Ozod had b = 1/F</td><td>${g.n>2?pm(g.b,rnd1(g.db)):f(g.b,4)} cm⁻¹</td></tr><tr><td>Fokus masofasi F = 1/b</td><td>${g.n>2?pm(g.F,rnd1(g.dF)):f(g.F,1)} cm</td></tr></table>`:'';
+  const gtab=R.length?`<table class="sci"><tr><th>№</th><th>1/d, cm⁻¹</th><th>1/d′, cm⁻¹</th></tr>${R.map((r,i)=>`<tr><td>${i+1}</td><td>${f(1/r.d,4)}</td><td>${f(1/r.p,4)}</td></tr>`).join('')}</table>`:'';
   return`<div class="kicker">1-sahna · linza formulasi va grafik usul</div><h2>Yig‘uvchi linzaning fokus masofasi</h2>
   <p>Yoritilgan strelka (buyum), yig‘uvchi linza L₁ va ekran optik skam’yada bir o‘qda turibdi. Linza buyumdan d masofaga qo‘yiladi, ekran surilib tiniq tasvir topiladi va linzadan ekrangacha masofa d′ o‘lchanadi. Yupqa linza formulasi 1/d + 1/d′ = 1/F dan F = dd′/(d + d′). Grafik usulda 1/d′ ning 1/d ga bog‘liqligi — qiyaligi −1, ozod hadi 1/F bo‘lgan to‘g‘ri chiziq.</p>
-  <div class="card" id="c_top"><h4>Tajriba</h4>${slider('fd','Buyum–linza masofasi d',10,100,.1,'S1','d','sm')}${slider('fx','Ekran holati (shkala belgisi)',15,XMAX,.1,'S1','xs','sm')}
+  <div class="card" id="c_top"><h4>Tajriba</h4>${slider('fd','Buyum–linza masofasi d',10,100,.1,'S1','d','cm')}${slider('fx','Ekran holati (shkala belgisi)',15,XMAX,.1,'S1','xs','cm')}
   <div class="row" style="margin-top:10px"><button type="button" class="btn gold" id="bgo">◎ Tiniq tasvir <small>(probel)</small></button><button type="button" class="btn" id="brec">Yozib olish</button></div>
-  <div class="row" style="margin-top:6px"><button type="button" class="btn" id="bser">Seriya: d = 20; 25; 30; 40; 50 sm</button><button type="button" class="btn" id="bclr">Tozalash</button></div>${common()}</div>${insetCard()}
-  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali</h4><table class="sci"><tr><th>№</th><th>d, sm</th><th>d′, sm</th><th>F<sub>i</sub>, sm</th><th>F<sub>i</sub> − F̄</th></tr>${rows||'<tr><td colspan="5">Hali yozilmagan</td></tr>'}</table>
+  <div class="row" style="margin-top:6px"><button type="button" class="btn" id="bser">Seriya: d = 20; 25; 30; 40; 50 cm</button><button type="button" class="btn" id="bclr">Tozalash</button></div>${common()}</div>${insetCard()}
+  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali</h4><table class="sci"><tr><th>№</th><th>d, cm</th><th>d′, cm</th><th>F<sub>i</sub>, cm</th><th>F<sub>i</sub> − F̄</th></tr>${rows||'<tr><td colspan="5">Hali yozilmagan</td></tr>'}</table>
   <p class="note">d — linza va buyum belgilari farqi, d′ — ekran va linza belgilari farqi; F<sub>i</sub> = d·d′/(d + d′).</p></div>
   <div class="card" id="c_hisob"><h4>Hisoblash (P = 0,95)</h4>${calc}</div>
   <div class="card" id="c_grafik"><h4>Grafik usul: 1/d′ = 1/F − 1/d</h4><canvas class="plot" id="pl1" style="height:150px" role="img" aria-label="1/d′ ning 1/d ga bog‘liqlik grafigi"></canvas>${gt}${gtab}
   <p class="note">Nuqtalar eng kichik kvadratlar usuli bilan to‘g‘ri chiziqqa keltiriladi; qiyalik va ozod had xatoligi Styudent koeffitsiyenti bilan (n − 2 erkinlik darajasi).</p></div>
   <p class="note">${VNOTE}</p>`;}
 function panel2(){const p=procB();let head,rows='';
-  if(!p||p.same){head='<th>№</th><th>x₁, sm</th><th>x₂, sm</th><th>l, sm</th><th>l − l̄</th>';if(p)rows=p.rows.map((r,i)=>`<tr${i===S2.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.x1,1)}</td><td>${f(r.x2,1)}</td><td>${f(r.l,1)}</td><td>${p.n>1?f(r.l-p.m,2):'—'}</td></tr>`).join('');}
-  else{head='<th>№</th><th>L, sm</th><th>x₁, sm</th><th>x₂, sm</th><th>F<sub>i</sub>, sm</th>';rows=p.rows.map((r,i)=>`<tr${i===S2.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.L,1)}</td><td>${f(r.x1,1)}</td><td>${f(r.x2,1)}</td><td>${f(r.F,2)}</td></tr>`).join('');}
+  if(!p||p.same){head='<th>№</th><th>x₁, cm</th><th>x₂, cm</th><th>l, cm</th><th>l − l̄</th>';if(p)rows=p.rows.map((r,i)=>`<tr${i===S2.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.x1,1)}</td><td>${f(r.x2,1)}</td><td>${f(r.l,1)}</td><td>${p.n>1?f(r.l-p.m,2):'—'}</td></tr>`).join('');}
+  else{head='<th>№</th><th>L, cm</th><th>x₁, cm</th><th>x₂, cm</th><th>F<sub>i</sub>, cm</th>';rows=p.rows.map((r,i)=>`<tr${i===S2.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.L,1)}</td><td>${f(r.x1,1)}</td><td>${f(r.x2,1)}</td><td>${f(r.F,2)}</td></tr>`).join('');}
   let calc='<p class="note">Jadvalga kamida bitta o‘lchash yozing: probel linzaning ikkala tiniq holatini topib yozadi.</p>';
   if(p&&p.same)calc=`<table class="sci facts">
-    <tr><td>O‘rtacha qiymat l̄ = Σl<sub>i</sub>/n (n = ${p.n})</td><td>${f(p.m,2)} sm</td></tr>
-    ${p.n>1?`<tr><td>S<sub>l̄</sub> = √(Σ(l<sub>i</sub> − l̄)²/(n(n − 1)))</td><td>${f(p.S,3)} sm</td></tr><tr><td>Styudent koeffitsiyenti t</td><td>${f(p.t,2)}</td></tr><tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>l̄</sub></td><td>${f(p.dt,2)} sm</td></tr>`:''}
-    <tr><td>Asbob xatoligi Δ<sub>a</sub> (ikki hisob)</td><td>${f(DLA,2)} sm</td></tr>
-    <tr><td>Δl = √(Δ<sub>t</sub>² + Δ<sub>a</sub>²)</td><td>${f(p.Dl,2)} sm</td></tr>
-    <tr><td>F = (L² − l̄²)/(4L) = (${f(p.L,1)}² − ${f(p.m,1)}²)/(4·${f(p.L,1)})</td><td>${f(p.F,2)} sm</td></tr>
-    <tr><td>ΔF = √((l̄Δl/(2L))² + ((L² + l̄²)ΔL/(4L²))²), ΔL = 0,1 sm</td><td>${f(p.dF,2)} sm</td></tr>
+    <tr><td>O‘rtacha qiymat l̄ = Σl<sub>i</sub>/n (n = ${p.n})</td><td>${f(p.m,2)} cm</td></tr>
+    ${p.n>1?`<tr><td>S<sub>l̄</sub> = √(Σ(l<sub>i</sub> − l̄)²/(n(n − 1)))</td><td>${f(p.S,3)} cm</td></tr><tr><td>Styudent koeffitsiyenti t</td><td>${f(p.t,2)}</td></tr><tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>l̄</sub></td><td>${f(p.dt,2)} cm</td></tr>`:''}
+    <tr><td>Asbob xatoligi Δ<sub>a</sub> (ikki hisob)</td><td>${f(DLA,2)} cm</td></tr>
+    <tr><td>Δl = √(Δ<sub>t</sub>² + Δ<sub>a</sub>²)</td><td>${f(p.Dl,2)} cm</td></tr>
+    <tr><td>F = (L² − l̄²)/(4L) = (${f(p.L,1)}² − ${f(p.m,1)}²)/(4·${f(p.L,1)})</td><td>${f(p.F,2)} cm</td></tr>
+    <tr><td>ΔF = √((l̄Δl/(2L))² + ((L² + l̄²)ΔL/(4L²))²), ΔL = 0,1 cm</td><td>${f(p.dF,2)} cm</td></tr>
     <tr><td>Nisbiy xatolik ε = ΔF/F</td><td>${f(p.dF/p.F*100,1)} %</td></tr>
-    <tr><td>Shart L &gt; 4F: 4F = ${f(4*p.F,1)} sm, L = ${f(p.L,1)} sm</td><td>${4*p.F<p.L?'bajarilgan':'bajarilmagan'}</td></tr></table>
-    <div class="fx">F = (${pm(p.F,p.R1)}) sm, P = 0,95</div>`;
-  else if(p)calc=`<table class="sci facts"><tr><td>Jadvalda L har xil: F<sub>i</sub> = (L² − l²)/(4L) o‘rtachasi (n = ${p.n})</td><td>${f(p.m,2)} sm</td></tr>
-    ${p.n>1?`<tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>F̄</sub>, t = ${f(p.t,2)}</td><td>${f(p.dt,2)} sm</td></tr>`:''}<tr><td>Asbob xatoligi Δ<sub>a</sub></td><td>${f(p.Da,2)} sm</td></tr></table>
-    <div class="fx">F = (${pm(p.F,p.R1)}) sm, P = 0,95</div>`;
+    <tr><td>Shart L &gt; 4F: 4F = ${f(4*p.F,1)} cm, L = ${f(p.L,1)} cm</td><td>${4*p.F<p.L?'bajarilgan':'bajarilmagan'}</td></tr></table>
+    <div class="fx">F = (${pm(p.F,p.R1)}) cm, P = 0,95</div>`;
+  else if(p)calc=`<table class="sci facts"><tr><td>Jadvalda L har xil: F<sub>i</sub> = (L² − l²)/(4L) o‘rtachasi (n = ${p.n})</td><td>${f(p.m,2)} cm</td></tr>
+    ${p.n>1?`<tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S<sub>F̄</sub>, t = ${f(p.t,2)}</td><td>${f(p.dt,2)} cm</td></tr>`:''}<tr><td>Asbob xatoligi Δ<sub>a</sub></td><td>${f(p.Da,2)} cm</td></tr></table>
+    <div class="fx">F = (${pm(p.F,p.R1)}) cm, P = 0,95</div>`;
   return`<div class="kicker">2-sahna · Bessel (ko‘chirish) usuli</div><h2>Linzani ko‘chirish usuli</h2>
   <p>Buyum va ekran orasidagi masofa L o‘zgarmas va L &gt; 4F. Linza surilganda ikki holatda tiniq tasvir hosil bo‘ladi: buyumga yaqin holatda kattalashgan, ekranga yaqin holatda kichraygan (d va d′ o‘rin almashadi). Holatlar orasidagi masofa l bo‘lsa, F = (L² − l²)/(4L). Faqat linzaning siljishi o‘lchanadi, shuning uchun optik markazning aniq joyini bilish shart emas — qalin linzalar uchun qulay.</p>
-  <div class="card" id="c_top"><h4>Tajriba</h4>${slider('bL','Buyum–ekran masofasi L',30,120,.1,'S2','L','sm')}${slider('bd','Linza holati: buyumdan masofa d',1,S2.L-1,.1,'S2','d','sm')}
+  <div class="card" id="c_top"><h4>Tajriba</h4>${slider('bL','Buyum–ekran masofasi L',30,120,.1,'S2','L','cm')}${slider('bd','Linza holati: buyumdan masofa d',1,S2.L-1,.1,'S2','d','cm')}
   <div class="row" style="margin-top:10px"><button type="button" class="btn" id="bp1">1-holat (kattalashgan)</button><button type="button" class="btn" id="bp2">2-holat (kichraygan)</button></div>
   <div class="row" style="margin-top:6px"><button type="button" class="btn gold" id="bgo">▶ O‘lchash: ikki holat <small>(probel)</small></button><button type="button" class="btn" id="brec">Yozib olish</button></div>
   <div class="row" style="margin-top:6px"><button type="button" class="btn" id="bser">Seriya: 3 marta</button><button type="button" class="btn" id="bclr">Tozalash</button></div>${common()}</div>${insetCard()}
-  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali${p&&p.same?` (L = ${f(p.L,1)} sm)`:''}</h4><table class="sci"><tr>${head}</tr>${rows||'<tr><td colspan="5">Hali yozilmagan</td></tr>'}</table>
+  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali${p&&p.same?` (L = ${f(p.L,1)} cm)`:''}</h4><table class="sci"><tr>${head}</tr>${rows||'<tr><td colspan="5">Hali yozilmagan</td></tr>'}</table>
   <p class="note">x₁, x₂ — linza reyterining shkaladagi tiniq holatlari; l = x₂ − x₁.</p></div>
   <div class="card" id="c_hisob"><h4>Hisoblash (P = 0,95)</h4>${calc}</div>
   <div class="card" id="c_grafik"><h4>d + d′ yig‘indisi va L</h4><canvas class="plot" id="pl2" style="height:150px" role="img" aria-label="d + d′ ning d ga bog‘liqlik grafigi"></canvas>
@@ -497,30 +498,30 @@ function panel2(){const p=procB();let head,rows='';
   <p class="note">${VNOTE}</p>`;}
 function panel3(){const q=proc3(),p=q.p,F1=q.F1,yk=S3.mode==='yakka';
   const rows=p?p.rows.map((r,i)=>`<tr${i===S3.hl?' class="hl"':''}><td>${i+1}</td><td>${f(r.d,1)}</td><td>${f(r.p,1)}</td><td>${f(r.F,2)}</td></tr>`).join(''):'';
-  let calc=`<table class="sci facts"><tr><td>F<sub>1</sub> — yig‘uvchi linza (${F1.own?'1-sahna natijasi':'laboratoriya matnidagi namuna'})</td><td>${pm(F1.F,rnd1(F1.D))} sm</td></tr></table>`;
+  let calc=`<table class="sci facts"><tr><td>F<sub>1</sub> — yig‘uvchi linza (${F1.own?'1-sahna natijasi':'laboratoriya matnidagi namuna'})</td><td>${pm(F1.F,rnd1(F1.D))} cm</td></tr></table>`;
   if(p)calc+=`<table class="sci facts">
-    <tr><td>F̄<sub>sist</sub> = Σ(dd′/(d + d′))/n (n = ${p.n})</td><td>${f(p.m,2)} sm</td></tr>
-    ${p.n>1?`<tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S, t = ${f(p.t,2)}</td><td>${f(p.dt,2)} sm</td></tr>`:''}
-    <tr><td>Asbob xatoligi Δ<sub>a</sub> (d, d′ va tiniqlik)</td><td>${f(p.Da,2)} sm</td></tr>
-    <tr><td>Sistema fokus masofasi F<sub>sist</sub></td><td>(${pm(p.m,p.R1)}) sm</td></tr>
-    <tr><td>1/F<sub>2</sub> = 1/F<sub>sist</sub> − 1/F<sub>1</sub> ⇒ F<sub>2</sub> = F<sub>1</sub>F<sub>sist</sub>/(F<sub>1</sub> − F<sub>sist</sub>)</td><td>${f(q.F2,2)} sm</td></tr>
-    <tr><td>ΔF<sub>2</sub> = F<sub>2</sub>²·√((ΔF<sub>sist</sub>/F<sub>sist</sub>²)² + (ΔF<sub>1</sub>/F<sub>1</sub>²)²)</td><td>${f(q.dF2,2)} sm</td></tr></table>
-    <div class="fx">F<sub>2</sub> = (${pm(q.F2,q.R2)}) sm, P = 0,95</div>
+    <tr><td>F̄<sub>sist</sub> = Σ(dd′/(d + d′))/n (n = ${p.n})</td><td>${f(p.m,2)} cm</td></tr>
+    ${p.n>1?`<tr><td>Tasodifiy xatolik Δ<sub>t</sub> = t·S, t = ${f(p.t,2)}</td><td>${f(p.dt,2)} cm</td></tr>`:''}
+    <tr><td>Asbob xatoligi Δ<sub>a</sub> (d, d′ va tiniqlik)</td><td>${f(p.Da,2)} cm</td></tr>
+    <tr><td>Sistema fokus masofasi F<sub>sist</sub></td><td>(${pm(p.m,p.R1)}) cm</td></tr>
+    <tr><td>1/F<sub>2</sub> = 1/F<sub>sist</sub> − 1/F<sub>1</sub> ⇒ F<sub>2</sub> = F<sub>1</sub>F<sub>sist</sub>/(F<sub>1</sub> − F<sub>sist</sub>)</td><td>${f(q.F2,2)} cm</td></tr>
+    <tr><td>ΔF<sub>2</sub> = F<sub>2</sub>²·√((ΔF<sub>sist</sub>/F<sub>sist</sub>²)² + (ΔF<sub>1</sub>/F<sub>1</sub>²)²)</td><td>${f(q.dF2,2)} cm</td></tr></table>
+    <div class="fx">F<sub>2</sub> = (${pm(q.F2,q.R2)}) cm, P = 0,95</div>
     <table class="sci facts"><tr><td>D<sub>1</sub> = 100/F<sub>1</sub></td><td>${f(q.D1,2)} dptr</td></tr><tr><td>D<sub>sist</sub> = 100/F<sub>sist</sub></td><td>${f(q.Ds,2)} dptr</td></tr>
     <tr><td>D<sub>2</sub> = 100/F<sub>2</sub></td><td>${pm(q.D2,q.dD2)} dptr</td></tr><tr><td>Tekshirish: D<sub>1</sub> + D<sub>2</sub></td><td>${f(q.D1+q.D2,2)} dptr ≈ D<sub>sist</sub></td></tr></table>`;
   else calc+='<p class="note">L₁ + L₂ jips holatida kamida bitta o‘lchash yozing (probel — tiniq tasvir, so‘ng «Yozib olish»).</p>';
   const p1=proc1(),g=fitG(),pb=procB(),row=(n,F,D)=>`<tr><td>${n}</td><td>${F}</td><td>${D}</td></tr>`,gR=g&&g.n>2?rnd1(g.dF):null;
-  const cmp=`<table class="sci"><tr><th>Usul</th><th>F, sm</th><th>D, dptr</th></tr>`+
+  const cmp=`<table class="sci"><tr><th>Usul</th><th>F, cm</th><th>D, dptr</th></tr>`+
     row('Linza formulasi (1-sahna)',p1&&p1.n>=2?pm(p1.Fr,p1.R1):'—',p1&&p1.n>=2?f(100/p1.Fr,2):'—')+
     row('Grafik usul (1-sahna)',gR?pm(g.F,gR):'—',gR?f(100/+g.F.toFixed(gR.dec),2):'—')+
     row('Bessel usuli (2-sahna)',pb?pm(pb.F,pb.R1):'—',pb?f(100/+pb.F.toFixed(pb.R1.dec),2):'—')+
     row('L₁ + L₂ jips (3-sahna)',p?pm(p.m,p.R1):'—',p?f(q.Ds,2):'—')+row('L₂ — sochuvchi linza',p?pm(q.F2,q.R2):'—',p?f(q.D2,2):'—')+'</table>';
   return`<div class="kicker">3-sahna · sochuvchi linza</div><h2>Sochuvchi linzaning fokus masofasi</h2>
   <p>Sochuvchi linza L₂ haqiqiy tasvir bermaydi: undan o‘tgan nurlar tarqaladi, ularning davomlari linza oldida kesishadi (mavhum tasvir). Shu sababli u kuchliroq yig‘uvchi linza L₁ bilan jips qo‘yiladi: sistema optik kuchi D = D₁ + D₂, ya’ni 1/F<sub>sist</sub> = 1/F₁ + 1/F₂. F<sub>sist</sub> linza formulasi bilan o‘lchanadi, so‘ng 1/F₂ = 1/F<sub>sist</sub> − 1/F₁ (F₂ &lt; 0).</p>
-  <div class="card" id="c_top"><h4>Tajriba</h4>${seg('mode',[['yakka','L₂ yolg‘iz'],['jips','L₁ + L₂ jips']],S3.mode,'Linzalar')}${slider('sd','Buyum–linza masofasi d',10,100,.1,'S3','d','sm')}${slider('sx','Ekran holati (shkala belgisi)',15,XMAX,.1,'S3','xs','sm')}
+  <div class="card" id="c_top"><h4>Tajriba</h4>${seg('mode',[['yakka','L₂ yolg‘iz'],['jips','L₁ + L₂ jips']],S3.mode,'Linzalar')}${slider('sd','Buyum–linza masofasi d',10,100,.1,'S3','d','cm')}${slider('sx','Ekran holati (shkala belgisi)',15,XMAX,.1,'S3','xs','cm')}
   <div class="row" style="margin-top:10px"><button type="button" class="btn gold" id="bgo">◎ Tiniq tasvir <small>(probel)</small></button><button type="button" class="btn" id="brec">Yozib olish</button></div>
   <div class="row" style="margin-top:6px"><button type="button" class="btn" id="bser">Seriya: 3 marta (jips)</button><button type="button" class="btn" id="bclr">Tozalash</button></div>${common()}</div>${insetCard()}
-  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali (L₁ + L₂)</h4><table class="sci"><tr><th>№</th><th>d, sm</th><th>d′, sm</th><th>F<sub>sist</sub>, sm</th></tr>${rows||'<tr><td colspan="4">Hali yozilmagan</td></tr>'}</table>${yk?'<p class="note">Hozir L₂ yolg‘iz: haqiqiy tasvir yo‘q, o‘lchash uchun «L₁ + L₂ jips» ni tanlang.</p>':''}</div>
+  <div class="card" id="c_jadval"><h4>O‘lchovlar jadvali (L₁ + L₂)</h4><table class="sci"><tr><th>№</th><th>d, cm</th><th>d′, cm</th><th>F<sub>sist</sub>, cm</th></tr>${rows||'<tr><td colspan="4">Hali yozilmagan</td></tr>'}</table>${yk?'<p class="note">Hozir L₂ yolg‘iz: haqiqiy tasvir yo‘q, o‘lchash uchun «L₁ + L₂ jips» ni tanlang.</p>':''}</div>
   <div class="card" id="c_hisob"><h4>Hisoblash (P = 0,95)</h4>${calc}<p class="note">Optik kuch D = 1/F (F metrda), ya’ni D = 100/F, F santimetrda bo‘lsa; birligi dioptriya (dptr). Linzalar yupqa va bir-biriga tegib turibdi deb hisoblanadi (oraliq hisobga olinmaydi).</p></div>
   <div class="card" id="c_solish"><h4>Usullarni solishtirish</h4>${cmp}<p class="note">Uchala usul bir linza uchun mos natija beradi. Asosiy xatolik manbai — tasvir tiniqligini ko‘z bilan baholash (fokus chuqurligi), so‘ng shkaladan hisob va linza markazining holati.</p></div>
   <p class="note">${VNOTE}</p>`;}
@@ -595,10 +596,10 @@ function bindUI(){
 }
 // ota sahifadagi «Ovozli namoyish»: {k3d:1, s, seed, clear, mode, L, d, sp, rays, real, reset, series, pos, focus, measure, rec, go, newseed, cam, show}
 //  s — sahna: formula | bessel | sochuvchi;  seed — tasodifiy sonlar urug'i (butun son; shu sahna jadvali tozalanadi);  clear — jadvalni tozalash;
-//  mode — 3-sahna: yakka (L₂ yolg'iz) | jips (L₁ + L₂);  L — 2-sahna: buyum–ekran masofasi, sm (30…120);
-//  d — buyum–linza masofasi, sm (1- va 3-sahnada 10…100, 2-sahnada 1…L − 1);  sp — 1- va 3-sahna: linza–ekran masofasi, sm (2…185);
+//  mode — 3-sahna: yakka (L₂ yolg'iz) | jips (L₁ + L₂);  L — 2-sahna: buyum–ekran masofasi, cm (30…120);
+//  d — buyum–linza masofasi, cm (1- va 3-sahnada 10…100, 2-sahnada 1…L − 1);  sp — 1- va 3-sahna: linza–ekran masofasi, cm (2…185);
 //  rays — nur dastalari;  real — modeldagi haqiqiy qiymatlar;  reset — asboblarni boshlang'ich holatga (jadval saqlanadi);
-//  series — seriya (1: d = 20; 25; 30; 40; 50 sm; 2 va 3: uch takror);  pos — 2-sahna: linzaning 1- yoki 2-tiniq holati;
+//  series — seriya (1: d = 20; 25; 30; 40; 50 cm; 2 va 3: uch takror);  pos — 2-sahna: linzaning 1- yoki 2-tiniq holati;
 //  focus — tiniq tasvirni topish;  measure — topib jadvalga yozish (2-sahnada ikki holat);  rec — joriy ko'rsatishni yozish;
 //  go — probel amali;  newseed — yangi tasodifiy namuna;  cam — umumiy | ekran | shkala;  show — panel bo'limi: top | tasvir | jadval | hisob | grafik | solish
 const NUM={L:[30,120],d:[1,100],sp:[2,185]};

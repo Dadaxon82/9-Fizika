@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi ilovasi: yorug‘lik dispersiyasi, prizmada spektr hosil bo‘lishi, eng kichik og‘ish burchagi, kamalak va spektral tahlil bo‘yicha interaktiv 3D model.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(d,q){var c=d.classList;c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement,location.search);</script>
-<script src="js/alifbo.js?v=23"></script>
+<script src="js/eski-alifbo.js?v=23"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=23">
 <style>
 :root{
@@ -91,6 +91,7 @@ body.intro #introTitle{opacity:1}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:48%}#side h2{font-size:19px}#sideInner{padding:12px}#toast{max-width:calc(100% - 70px)}#hud{bottom:auto;top:56px;max-width:calc(100% - 24px)}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -110,7 +111,7 @@ body.intro #introTitle{opacity:1}
 <script>
 'use strict';
 // =====================================================================
-//  YORUG'LIK DISPERSIYASI VA PRIZMA — 3D model (21-ma'ruza). Dunyo birligi ~ 10 sm; burchaklar va to'lqin uzunliklari aniq hisoblanadi.
+//  YORUG'LIK DISPERSIYASI VA PRIZMA — 3D model (21-ma'ruza). Dunyo birligi ~ 10 cm; burchaklar va to'lqin uzunliklari aniq hisoblanadi.
 //  Sahna 1 «prizma»: oq yorug'lik prizmada spektrga ajraladi; Nyuton tajribalari — teskari prizma, bitta rangni ajratish.
 //  Sahna 2 «ogish»: goniometr — og'ish burchagi δ(i) = i + e − A, eng kichik og'ish va n = sin((A + δ)/2)/sin(A/2).
 //  Sahna 3 «kamalak»: yomg'ir tomchisida sinish va qaytish — birlamchi (~42°) va ikkilamchi (~51°) kamalak, Aleksandr polosasi.

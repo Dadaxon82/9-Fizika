@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi ilovasi: 13–14-laboratoriya ishi — aralashtirish (kalorimetrik) usulida alyuminiy, mis va po‘latning solishtirma issiqlik sig‘imini aniqlash, xatoliklarni hisoblash va natijani Dyulong–Pti qonuni bilan solishtirish bo‘yicha interaktiv 3D model.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(d,q){var c=d.classList;c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement,location.search);</script>
-<script src="js/alifbo.js?v=23"></script>
+<script src="js/eski-alifbo.js?v=23"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=23">
 <style>
 :root{
@@ -90,6 +90,7 @@ body.intro #introTitle{opacity:1}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:48%}#side h2{font-size:19px}#sideInner{padding:12px}#toast{max-width:calc(100% - 70px)}#hud{bottom:auto;top:96px;max-width:calc(100% - 24px)}#scenes{max-width:calc(100% - 70px)}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -551,7 +552,7 @@ const tr2=(a,b)=>`<tr><td>${a}</td><td>${b}</td></tr>`;
 function truthBox(rows){return`<div class="card" id="c_haq"><label class="chk"><input type="checkbox" id="cktr"${P.truth?' checked':''}>Modeldagi haqiqiy qiymat</label>${P.truth?`<table class="sci facts"><tbody>${rows}</tbody></table>`:''}</div>`;}
 const NEWB=`<div class="row"><button type="button" class="btn" id="bnew">Yangi tajriba (boshqa namuna)</button></div>`;
 function liveI(){const tb=$('#ti');if(!tb)return;const E=EX,S=E.S,M=MET[E.mk];
-  tb.innerHTML=tr2('Namuna',`${M.n}: silindr, d = h = ${f(M.d*100,1)} sm`)+tr2('Tarozi ko‘rsatishi m (aniqligi 0,1 g)',`${f(S.m,1)} g`)+tr2('Bug‘ termometri t₂ (0,1 °C)',`${f(S.t2,1)} °C`)+
+  tb.innerHTML=tr2('Namuna',`${M.n}: silindr, d = h = ${f(M.d*100,1)} cm`)+tr2('Tarozi ko‘rsatishi m (aniqligi 0,1 g)',`${f(S.m,1)} g`)+tr2('Bug‘ termometri t₂ (0,1 °C)',`${f(S.t2,1)} °C`)+
     tr2('Isitish vaqti',`${fi(Math.floor(E.he/60))} min${E.ph==='isitish'?' (300× tezlashtirilgan)':''}`);plotH();}
 function liveA(){const tb=$('#tg');if(!tb)return;const E=EX,S=E.S,on=E.ph==='aralash'||E.ph==='tugadi',fin=E.ph==='tugadi',mx=maxSoFar(E);
   let s=tr2('Vaqt t (sekundomer)',on?`${fi(Math.floor(E.t))} s`:'—')+tr2('Termometr ko‘rsatishi',`${f(curRD(E),1)} °C`)+

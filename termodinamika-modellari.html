@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi ilovasi: erkinlik darajalari va ichki energiya, termodinamikaning birinchi qonuni va izojarayonlar, adiabatik siqish (havo chaqmog‘i) hamda kalorimetrda issiqlik balansi bo‘yicha interaktiv 3D model.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(d,q){var c=d.classList;c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement,location.search);</script>
-<script src="js/alifbo.js?v=23"></script>
+<script src="js/eski-alifbo.js?v=23"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=23">
 <style>
 :root{
@@ -90,6 +90,7 @@ body.intro #introTitle{opacity:1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 @media (max-height:520px){#hud{font-size:11px;padding:5px 10px}#hud .k{font-size:9px}#scenes .btn{padding:6px 8px;font-size:11.5px}}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:48%}#side h2{font-size:19px}#sideInner{padding:12px}#toast{max-width:calc(100% - 70px)}#hud{bottom:auto;top:96px;max-width:calc(100% - 24px)}#scenes{max-width:calc(100% - 70px)}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -440,7 +441,7 @@ function drawAD(dt){
   label('a_F',moving?(comp?'tashqi kuch gaz ustida ish bajaradi':'gaz ish bajaradi'):'','#4ef2b0',V3(xh+1.55,Y+.55,0));
   label('a_w',AD.fog>.05?'tuman':'','#ffffff',V3(mid,Y-.05,AJ.Ro));
   const ph={ready:'siqishga tayyor',fast:'tez (adiabatik) siqish',slowc:'sekin (izotermik) siqish',hold:'siqilgan holat — havo devor orqali soviydi',exp:'tez (adiabatik) kengayish',after:'kengaygan holat'}[AD.ph];
-  hud(`<div class="k">Havo chaqmog‘i · ${ph}</div>V₁/V₂ = <b>${f(AD.k,1)}</b> · V = <b>${f(AD.x*20,2)} sm³</b> · γ = <b>${AD.gas==='havo'?'1,4':'5/3'}</b><br>T = <b>${f(AD.T,0)} K</b> (${f(AD.T-273.15,0)} °C) · p = <b>${f(aP()/1e6,2)} MPa</b>${AD.ph==='exp'||AD.ph==='after'?` · eng past T = <b>${f(AD.Tlo,0)} K</b>`:AD.Tpk>AT1+1?` · eng yuqori T = <b>${f(AD.Tpk,0)} K</b>`:''}`);
+  hud(`<div class="k">Havo chaqmog‘i · ${ph}</div>V₁/V₂ = <b>${f(AD.k,1)}</b> · V = <b>${f(AD.x*20,2)} cm³</b> · γ = <b>${AD.gas==='havo'?'1,4':'5/3'}</b><br>T = <b>${f(AD.T,0)} K</b> (${f(AD.T-273.15,0)} °C) · p = <b>${f(aP()/1e6,2)} MPa</b>${AD.ph==='exp'||AD.ph==='after'?` · eng past T = <b>${f(AD.Tlo,0)} K</b>`:AD.Tpk>AT1+1?` · eng yuqori T = <b>${f(AD.Tpk,0)} K</b>`:''}`);
   if(tick%4===0)liveAD();
 }
 function drawKL(dt){
@@ -486,7 +487,7 @@ function plotPV(){const cv=$('#plotPV');if(!cv)return;const o=plotBase(cv);if(!o
 // p–V diagramma (3-sahna): adiabata va izoterma
 function plotAD(){const cv=$('#plotA');if(!cv)return;const o=plotBase(cv);if(!o)return;const g=agam(),k=Math.max(AD.k,1.01),V1=20,V2=V1/k,ad=[],is=[];
   for(let j=0;j<=80;j++){const V=V2+(V1-V2)*j/80;ad.push([V,AP1*Math.pow(V1/V,g)/1e6]);is.push([V,AP1*V1/V/1e6]);}
-  const pm=Math.max(AP1*Math.pow(k,g)/1e6,...AD.path.map(p=>p[1]),.2)*1.12,{X,Y}=axes(o,0,V1*1.06,0,pm,'V, sm³','p, MPa');
+  const pm=Math.max(AP1*Math.pow(k,g)/1e6,...AD.path.map(p=>p[1]),.2)*1.12,{X,Y}=axes(o,0,V1*1.06,0,pm,'V, cm³','p, MPa');
   curve(o.x,ad,X,Y,'#ff9f43');o.x.setLineDash([5,4]);curve(o.x,is,X,Y,'#5fb4ff');o.x.setLineDash([]);curve(o.x,AD.path,X,Y,'#ffffff',2.4);dot(o.x,X,Y,AD.x*V1,aP()/1e6,'#f5c45e');}
 
 // ---------------- panel ----------------
@@ -541,7 +542,7 @@ function renderPanel(){
     <div class="card"><h4>p–V diagramma</h4><canvas class="plot" id="plotA" style="height:150px"></canvas><div class="legend"><span><i style="background:#ff9f43"></i>adiabata</span><span><i style="background:#5fb4ff"></i>izoterma 293 K</span><span><i style="background:#fff"></i>jarayon</span></div>
     <p class="note">Adiabata izotermadan tikroq: tez siqishda bosim hajm kamayishidan tashqari temperatura ortishi hisobiga ham oshadi.</p></div>
     <div class="card"><h4>Temperatura T(t), K</h4><canvas class="plot" id="plotT"></canvas><div class="legend"><span><i style="background:#ff9f43"></i>havo temperaturasi</span><span><i style="background:#ff5d5d"></i>paxta alangalanishi ≈ 520 K</span></div>
-    <p class="note">Naycha kattalashtirib ko‘rsatilgan: haqiqiy havo chaqmog‘ida V₁ ≈ 20 sm³. Siqilgan issiq havo devorlar orqali asta-sekin soviydi. Dizel dvigatelida havo taxminan 20 marta siqiladi: 293 K dan ≈ 971 K gacha qiziydi va purkalgan yoqilg‘i uchqunsiz alangalanadi.</p></div>
+    <p class="note">Naycha kattalashtirib ko‘rsatilgan: haqiqiy havo chaqmog‘ida V₁ ≈ 20 cm³. Siqilgan issiq havo devorlar orqali asta-sekin soviydi. Dizel dvigatelida havo taxminan 20 marta siqiladi: 293 K dan ≈ 971 K gacha qiziydi va purkalgan yoqilg‘i uchqunsiz alangalanadi.</p></div>
     ${recCard(['V₁/V₂','γ','siqish','T<sub>max</sub>, K','paxta'],rows,5)}`;
     bindSliders(el,()=>{adReset();liveAD();});$$('[data-gas]',el).forEach(b=>b.onclick=()=>{AD.gas=b.dataset.gas;adReset();renderPanel();});
     $('#awet').onchange=e=>{AD.wet=e.target.checked;};$('#aslow').onclick=()=>{paused=false;adStart('slowc');};$('#aexp').onclick=()=>{paused=false;adExpand();};liveAD();
@@ -575,7 +576,7 @@ function livePS(){const tb=$('#ptab');if(!tb)return;const st=psState(PS.s),fin=p
    `<tr><td>C<sub>V</sub> = (i/2)R; C<sub>p</sub> = C<sub>V</sub> + R</td><td>${f(CV,2)}; ${f(CV+R,2)} J/(mol·K)</td></tr><tr><td>γ = C<sub>p</sub>/C<sub>V</sub></td><td>${f((i+2)/i,3)}</td></tr>`;
   plotPV();}
 function liveAD(){const tb=$('#atab');if(!tb)return;const g=agam(),k=AD.k,T2=AT1*Math.pow(k,g-1),Wa=ANU*aCV()*(T2-AT1),Wi=ANU*R*AT1*Math.log(k);
-  tb.innerHTML=`<tr><td>Boshlang‘ich holat</td><td>V₁ = 20 sm³; T₁ = 293 K; p₁ = 101 kPa</td></tr><tr><td>Tez (adiabatik) siqishdan keyin T₂ = T₁(V₁/V₂)<sup>γ−1</sup></td><td><b>${f(T2,0)} K</b> (${f(T2-273.15,0)} °C)</td></tr>`+
+  tb.innerHTML=`<tr><td>Boshlang‘ich holat</td><td>V₁ = 20 cm³; T₁ = 293 K; p₁ = 101 kPa</td></tr><tr><td>Tez (adiabatik) siqishdan keyin T₂ = T₁(V₁/V₂)<sup>γ−1</sup></td><td><b>${f(T2,0)} K</b> (${f(T2-273.15,0)} °C)</td></tr>`+
    `<tr><td>Bosim p₂ = p₁(V₁/V₂)<sup>γ</sup></td><td>${f(AP1*Math.pow(k,g)/1e6,2)} MPa</td></tr><tr><td>Sekin (izotermik) siqishda p₂ = p₁V₁/V₂</td><td>${f(AP1*k/1e6,2)} MPa; T = 293 K</td></tr>`+
    `<tr><td>Siqish ishi: adiabatik νC<sub>V</sub>(T₂ − T₁)</td><td>${f(Wa,2)} J</td></tr><tr><td>Siqish ishi: izotermik νRT₁ ln(V₁/V₂)</td><td>${f(Wi,2)} J</td></tr>`+
    `<tr><td>Siqilgan havo 293 K gacha sovigach tez kengaysa, T = T₁(V₂/V₁)<sup>γ−1</sup></td><td>${f(AT1*Math.pow(1/k,g-1),0)} K</td></tr><tr><td>Paxta (alangalanish ≈ 520 K)</td><td>${T2>=TIGN?'tez siqishda alangalanadi':'alangalanmaydi'}</td></tr>`;
