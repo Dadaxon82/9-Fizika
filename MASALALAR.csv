@@ -1,0 +1,634 @@
+﻿ID,manba,bet,mashq,topshiriq,kichik_band,tur,daraja,tekshiruv_usuli,birlik,aniqlik,mavzu_ID,havola
+F9-B01-M01-T01,fizika-9-kitob.pdf,5,,1-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T01
+F9-B01-M01-T02,fizika-9-kitob.pdf,5,,2-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T02
+F9-B01-M01-T03,fizika-9-kitob.pdf,5,,3-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T03
+F9-B01-M01-T04,fizika-9-kitob.pdf,5,,4-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T04
+F9-B01-M01-T05-a,"Fizika 9 (2019), amaldagi darslik",6,,"1-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T05
+F9-B01-M01-T05-b,"Fizika 9 (2019), amaldagi darslik",6,,"1-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T05
+F9-B01-M01-T05-d,"Fizika 9 (2019), amaldagi darslik",6,,"1-§, savollar",d,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T05
+F9-B01-M01-T06-a,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 14–15",a,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T06
+F9-B01-M01-T06-b,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 14–15",b,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M01,masalalar.html#F9-B01-M01-T06
+F9-B01-M02-T01,fizika-9-kitob.pdf,7,,5-savol,,hisoblash,Amaliy,avtomatik,m,±2 %,F9-B01-M02,masalalar.html#F9-B01-M02-T01
+F9-B01-M02-T02,fizika-9-kitob.pdf,7,,6-savol,,hisoblash,Amaliy,avtomatik,; ; ; ,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T02
+F9-B01-M02-T03,fizika-9-kitob.pdf,7,,7-savol,,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T03
+F9-B01-M02-T04,fizika-9-kitob.pdf,7,,8-savol,,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T04
+F9-B01-M02-T05,fizika-9-kitob.pdf,7,,9-savol,,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T05
+F9-B01-M02-T06,fizika-9-kitob.pdf,7,,10-savol,,hisoblash,Amaliy,avtomatik,yil,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T06
+F9-B01-M02-T07,"Fizika 9 (2019), amaldagi darslik",11,,"M1, 1",,hisoblash,Diqqat,avtomatik,ta,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T07
+F9-B01-M02-T08,"Fizika 9 (2019), amaldagi darslik",11,,"M1, 2",,hisoblash,Amaliy,avtomatik,m,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T08
+F9-B01-M02-T09,"Fizika 9 (2019), amaldagi darslik",11,,"M1, 4*",,hisoblash,Murakkab,avtomatik,cm³,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T09
+F9-B01-M02-T10,"Fizika 9 (2019), amaldagi darslik",11,,"M1, 5*",,hisoblash,Murakkab,avtomatik,ta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T10
+F9-B01-M02-T11,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 1",,hisoblash,Diqqat,avtomatik,mol,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T11
+F9-B01-M02-T12,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 4",,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T12
+F9-B01-M02-T13-1,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 5",1,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T13
+F9-B01-M02-T13-2,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 5",2,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T13
+F9-B01-M02-T13-3,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 5",3,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T13
+F9-B01-M02-T13-4,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 5",4,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T13
+F9-B01-M02-T14,"Fizika 9 (2019), amaldagi darslik",15,,"M2, 6",,hisoblash,Amaliy,avtomatik,g/mol,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T14
+F9-B01-M02-T15,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 1",,hisoblash,Diqqat,avtomatik,ta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T15
+F9-B01-M02-T16,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 2",,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T16
+F9-B01-M02-T17,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 3",,hisoblash,Amaliy,avtomatik,g/mol,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T17
+F9-B01-M02-T18,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 4",,hisoblash,Amaliy,avtomatik,1/m³,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T18
+F9-B01-M02-T19,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 5",,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T19
+F9-B01-M02-T20,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 6",,hisoblash,Amaliy,avtomatik,m²,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T20
+F9-B01-M02-T21,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 7",,hisoblash,Amaliy,avtomatik,g,±2 %,F9-B01-M02,masalalar.html#F9-B01-M02-T21
+F9-B01-M02-T22,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 8",,hisoblash,Amaliy,avtomatik,cm³,±2 %,F9-B01-M02,masalalar.html#F9-B01-M02-T22
+F9-B01-M02-T23,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 9",,hisoblash,Amaliy,avtomatik,1/m³,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T23
+F9-B01-M02-T24-a,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 10*",a,hisoblash,Murakkab,avtomatik,km,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T24
+F9-B01-M02-T24-b,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 10*",b,hisoblash,Murakkab,avtomatik,marta,±1 %,F9-B01-M02,masalalar.html#F9-B01-M02-T24
+F9-B01-M02-T25,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 11*",,hisoblash,Murakkab,avtomatik,cm³,±1.2 %,F9-B01-M02,masalalar.html#F9-B01-M02-T25
+F9-B01-M02-T26,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 12*",,hisoblash,Murakkab,avtomatik,ta,±2 %,F9-B01-M02,masalalar.html#F9-B01-M02-T26
+F9-B01-M02-T27,"Fizika 9 (2019), amaldagi darslik",17,,"M3, 13",,hisoblash,Amaliy,avtomatik,m,±3 %,F9-B01-M02,masalalar.html#F9-B01-M02-T27
+F9-B01-M03-T01,fizika-9-kitob.pdf,8,,11-savol,,hisoblash,Amaliy,avtomatik,K; K; K,±2 %,F9-B01-M03,masalalar.html#F9-B01-M03-T01
+F9-B01-M03-T02,fizika-9-kitob.pdf,8,,12-savol,,hisoblash,Amaliy,avtomatik,°C; °C; °C,±3 %,F9-B01-M03,masalalar.html#F9-B01-M03-T02
+F9-B01-M03-T03,fizika-9-kitob.pdf,8,,13-savol,,hisoblash,Amaliy,avtomatik,%,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T03
+F9-B01-M03-T04,fizika-9-kitob.pdf,8,,14-savol,,hisoblash,Amaliy,avtomatik,kPa,±3 %,F9-B01-M03,masalalar.html#F9-B01-M03-T04
+F9-B01-M03-T05,fizika-9-kitob.pdf,8,,15-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M03,masalalar.html#F9-B01-M03-T05
+F9-B01-M03-T06,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 1",,hisoblash,Amaliy,avtomatik,Pa,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T06
+F9-B01-M03-T07,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 2",,hisoblash,Diqqat,avtomatik,kPa,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T07
+F9-B01-M03-T08,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 3",,hisoblash,Amaliy,avtomatik,m/s,±3 %,F9-B01-M03,masalalar.html#F9-B01-M03-T08
+F9-B01-M03-T09,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 4",,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B01-M03,masalalar.html#F9-B01-M03-T09
+F9-B01-M03-T10,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 5",,hisoblash,Amaliy,avtomatik,kg/m³,±1.3 %,F9-B01-M03,masalalar.html#F9-B01-M03-T10
+F9-B01-M03-T11,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 6",,hisoblash,Amaliy,avtomatik,m/s,±2 %,F9-B01-M03,masalalar.html#F9-B01-M03-T11
+F9-B01-M03-T12,"Fizika 9 (2019), amaldagi darslik",20,,"M4, 7",,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T12
+F9-B01-M03-T13-a,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",a,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-b,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",b,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-d,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",d,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-e,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",e,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-f,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",f,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-g,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",g,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T13-h,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 1",h,hisoblash,Diqqat,avtomatik,K,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T13
+F9-B01-M03-T14-a,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",a,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-b,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",b,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-d,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",d,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-e,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",e,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-f,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",f,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-g,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",g,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T14-h,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 2",h,hisoblash,Diqqat,avtomatik,°C,aniq,F9-B01-M03,masalalar.html#F9-B01-M03-T14
+F9-B01-M03-T15,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 3",,hisoblash,Diqqat,avtomatik,marta,±2 %,F9-B01-M03,masalalar.html#F9-B01-M03-T15
+F9-B01-M03-T16,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 4",,hisoblash,Amaliy,avtomatik,MPa,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T16
+F9-B01-M03-T17,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 5",,hisoblash,Amaliy,avtomatik,1/m³,±2 %,F9-B01-M03,masalalar.html#F9-B01-M03-T17
+F9-B01-M03-T18,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 6",,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T18
+F9-B01-M03-T19,"Fizika 9 (2019), amaldagi darslik",24,,"M5, 7",,hisoblash,Murakkab,avtomatik,ta,±1 %,F9-B01-M03,masalalar.html#F9-B01-M03-T19
+F9-B01-M04-T01,fizika-9-kitob.pdf,10,,16-savol,,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B01-M04,masalalar.html#F9-B01-M04-T01
+F9-B01-M04-T02,fizika-9-kitob.pdf,10,,17-savol,,hisoblash,Amaliy,avtomatik,m/s,±1 %,F9-B01-M04,masalalar.html#F9-B01-M04-T02
+F9-B01-M04-T03,fizika-9-kitob.pdf,10,,18-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M04,masalalar.html#F9-B01-M04-T03
+F9-B01-M04-T04,fizika-9-kitob.pdf,10,,19-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M04,masalalar.html#F9-B01-M04-T04
+F9-B01-M04-T05,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 1",,hisoblash,Amaliy,avtomatik,m/s,±1 %,F9-B01-M04,masalalar.html#F9-B01-M04-T05
+F9-B01-M04-T06,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 2",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B01-M04,masalalar.html#F9-B01-M04-T06
+F9-B01-M04-T07,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 3",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B01-M04,masalalar.html#F9-B01-M04-T07
+F9-B01-M04-T08,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 4",,hisoblash,Diqqat,avtomatik,J,±2 %,F9-B01-M04,masalalar.html#F9-B01-M04-T08
+F9-B01-M04-T09,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 5",,hisoblash,Diqqat,avtomatik,1/m³,±2 %,F9-B01-M04,masalalar.html#F9-B01-M04-T09
+F9-B01-M04-T10,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 6",,hisoblash,Amaliy,avtomatik,m³,±1 %,F9-B01-M04,masalalar.html#F9-B01-M04-T10
+F9-B01-M04-T11,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 7*",,hisoblash,Murakkab,avtomatik,K,±2 %,F9-B01-M04,masalalar.html#F9-B01-M04-T11
+F9-B01-M04-T12,"Fizika 9 (2019), amaldagi darslik",29,,"M6, 8*",,hisoblash,Murakkab,avtomatik,K,±2 %,F9-B01-M04,masalalar.html#F9-B01-M04-T12
+F9-B01-M05-T01,fizika-9-kitob.pdf,11,,20-savol,,hisoblash,Amaliy,avtomatik,mol,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T01
+F9-B01-M05-T02,fizika-9-kitob.pdf,11,,21-savol,,hisoblash,Amaliy,avtomatik,g/mol,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T02
+F9-B01-M05-T03,fizika-9-kitob.pdf,11,,22-savol,,hisoblash,Amaliy,avtomatik,mol; kg,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T03
+F9-B01-M05-T04,fizika-9-kitob.pdf,11,,23-savol,,hisoblash,Amaliy,avtomatik,marta,±3 %,F9-B01-M05,masalalar.html#F9-B01-M05-T04
+F9-B01-M05-T05,fizika-9-kitob.pdf,11,,24-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M05,masalalar.html#F9-B01-M05-T05
+F9-B01-M05-T06,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 1",,hisoblash,Amaliy,avtomatik,m³,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T06
+F9-B01-M05-T07,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 4",,hisoblash,Amaliy,avtomatik,kg/m³,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T07
+F9-B01-M05-T08,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 5",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T08
+F9-B01-M05-T09,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 6",,hisoblash,Diqqat,avtomatik,mol,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T09
+F9-B01-M05-T10,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 7",,hisoblash,Amaliy,avtomatik,mol,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T10
+F9-B01-M05-T11,"Fizika 9 (2019), amaldagi darslik",32,,"M7, 8",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B01-M05,masalalar.html#F9-B01-M05-T11
+F9-B01-M06-T01,fizika-9-kitob.pdf,12,,25-savol,,hisoblash,Amaliy,avtomatik,kPa,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T01
+F9-B01-M06-T02,fizika-9-kitob.pdf,12,,26-savol,,hisoblash,Amaliy,avtomatik,m,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T02
+F9-B01-M06-T03,fizika-9-kitob.pdf,12,,27-savol,,hisoblash,Amaliy,avtomatik,l,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T03
+F9-B01-M06-T04,fizika-9-kitob.pdf,12,,28-savol,,hisoblash,Amaliy,avtomatik,MPa,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T04
+F9-B01-M06-T05,fizika-9-kitob.pdf,12,,29-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B01-M06,masalalar.html#F9-B01-M06-T05
+F9-B01-M06-T06,"Fizika 9 (2019), amaldagi darslik",34,,"M8, 1",,hisoblash,Diqqat,avtomatik,l,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T06
+F9-B01-M06-T07,"Fizika 9 (2019), amaldagi darslik",35,,"M8, 2",,hisoblash,Diqqat,avtomatik,MPa,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T07
+F9-B01-M06-T08,"Fizika 9 (2019), amaldagi darslik",35,,"M8, 3",,hisoblash,Diqqat,avtomatik,l,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T08
+F9-B01-M06-T09,"Fizika 9 (2019), amaldagi darslik",35,,"M8, 4",,hisoblash,Amaliy,avtomatik,kPa,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T09
+F9-B01-M06-T10,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 5",,hisoblash,Murakkab,avtomatik,m,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T10
+F9-B01-M06-T11,"Fizika 9 (2019), amaldagi darslik",36,,"M9, 1",,hisoblash,Diqqat,avtomatik,l,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T11
+F9-B01-M06-T12,"Fizika 9 (2019), amaldagi darslik",36,,"M9, 2",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T12
+F9-B01-M06-T13,"Fizika 9 (2019), amaldagi darslik",36,,"M9, 3",,hisoblash,Amaliy,avtomatik,l,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T13
+F9-B01-M06-T14,"Fizika 9 (2019), amaldagi darslik",36,,"M9, 4*",,hisoblash,Murakkab,avtomatik,K,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T14
+F9-B01-M06-T15,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 3",,hisoblash,Amaliy,avtomatik,°C,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T15
+F9-B01-M06-T16,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 4",,hisoblash,Amaliy,avtomatik,%,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T16
+F9-B01-M06-T17,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 7*",,hisoblash,Murakkab,avtomatik,K,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T17
+F9-B01-M06-T18,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 8*",,hisoblash,Murakkab,avtomatik,K,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T18
+F9-B01-M06-T19,"Fizika 9 (2019), amaldagi darslik",38,,"M10, 1",,hisoblash,Diqqat,avtomatik,K,±2 %,F9-B01-M06,masalalar.html#F9-B01-M06-T19
+F9-B01-M06-T20,"Fizika 9 (2019), amaldagi darslik",38,,"M10, 2",,hisoblash,Amaliy,avtomatik,marta,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T20
+F9-B01-M06-T21,"Fizika 9 (2019), amaldagi darslik",38,,"M10, 3",,hisoblash,Amaliy,avtomatik,kPa,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T21
+F9-B01-M06-T22,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 1",,hisoblash,Amaliy,avtomatik,kPa,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T22
+F9-B01-M06-T23,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 2",,hisoblash,Murakkab,avtomatik,marta,±1 %,F9-B01-M06,masalalar.html#F9-B01-M06-T23
+F9-B01-M06-T24,"Fizika 9 (2019), amaldagi darslik",42,,"M11, 6*",,hisoblash,Murakkab,avtomatik,K,±3 %,F9-B01-M06,masalalar.html#F9-B01-M06-T24
+F9-B01-M06-T25,"Fizika 9 (2019), amaldagi darslik",38,,"12-§, savol 4",,grafik,Savol,o‘zini baholash,,,F9-B01-M06,masalalar.html#F9-B01-M06-T25
+F9-B02-M01-T01,fizika-9-kitob.pdf,18,,1-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M01,masalalar.html#F9-B02-M01-T01
+F9-B02-M01-T02,fizika-9-kitob.pdf,18,,2-savol,,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M01,masalalar.html#F9-B02-M01-T02
+F9-B02-M01-T03,fizika-9-kitob.pdf,18,,3-savol,,hisoblash,Amaliy,avtomatik,kPa,±1.3 %,F9-B02-M01,masalalar.html#F9-B02-M01-T03
+F9-B02-M01-T04,fizika-9-kitob.pdf,18,,4-savol,,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B02-M01,masalalar.html#F9-B02-M01-T04
+F9-B02-M01-T05,fizika-9-kitob.pdf,18,,5-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M01,masalalar.html#F9-B02-M01-T05
+F9-B02-M01-T06-a,"Fizika 9 (2019), amaldagi darslik",52,,"15-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M01,masalalar.html#F9-B02-M01-T06
+F9-B02-M01-T06-b,"Fizika 9 (2019), amaldagi darslik",52,,"15-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M01,masalalar.html#F9-B02-M01-T06
+F9-B02-M01-T07,"Fizika 9 (2019), amaldagi darslik",52,,"M12, 1",,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B02-M01,masalalar.html#F9-B02-M01-T07
+F9-B02-M01-T08,"Fizika 9 (2019), amaldagi darslik",52,,"M12, 4",,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M01,masalalar.html#F9-B02-M01-T08
+F9-B02-M01-T09,"Fizika 9 (2019), amaldagi darslik",52,,"M12, 5",,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M01,masalalar.html#F9-B02-M01-T09
+F9-B02-M01-T10,"Fizika 9 (2019), amaldagi darslik",52,,"M12, 6",,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M01,masalalar.html#F9-B02-M01-T10
+F9-B02-M01-T11,"Fizika 9 (2019), amaldagi darslik",52,,"M12, 7",,hisoblash,Diqqat,avtomatik,marta,±2 %,F9-B02-M01,masalalar.html#F9-B02-M01-T11
+F9-B02-M01-T12,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 1",,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B02-M01,masalalar.html#F9-B02-M01-T12
+F9-B02-M01-T13,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 2",,hisoblash,Amaliy,avtomatik,marta,±2.4 %,F9-B02-M01,masalalar.html#F9-B02-M01-T13
+F9-B02-M01-T14,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 3",,grafik,Amaliy,avtomatik,J,±2 %,F9-B02-M01,masalalar.html#F9-B02-M01-T14
+F9-B02-M02-T01,fizika-9-kitob.pdf,19,,6-savol,,hisoblash,Amaliy,avtomatik,m³,±2 %,F9-B02-M02,masalalar.html#F9-B02-M02-T01
+F9-B02-M02-T02,fizika-9-kitob.pdf,19,,7-savol,,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M02,masalalar.html#F9-B02-M02-T02
+F9-B02-M02-T03,fizika-9-kitob.pdf,19,,8-savol,,hisoblash,Amaliy,avtomatik,J; J; J,±3 %,F9-B02-M02,masalalar.html#F9-B02-M02-T03
+F9-B02-M02-T04,fizika-9-kitob.pdf,19,,9-savol,,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B02-M02,masalalar.html#F9-B02-M02-T04
+F9-B02-M02-T05,"Fizika 9 (2019), amaldagi darslik",55,,"16-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M02,masalalar.html#F9-B02-M02-T05
+F9-B02-M02-T06,"Fizika 9 (2019), amaldagi darslik",55,,"M13, 2",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B02-M02,masalalar.html#F9-B02-M02-T06
+F9-B02-M02-T07,"Fizika 9 (2019), amaldagi darslik",55,,"M13, 3",,hisoblash,Diqqat,avtomatik,J,±2 %,F9-B02-M02,masalalar.html#F9-B02-M02-T07
+F9-B02-M02-T08,"Fizika 9 (2019), amaldagi darslik",55,,"M13, 4*",,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B02-M02,masalalar.html#F9-B02-M02-T08
+F9-B02-M02-T09,"Fizika 9 (2019), amaldagi darslik",60,,"18-§, 2-masala",,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M02,masalalar.html#F9-B02-M02-T09
+F9-B02-M02-T10,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 4",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B02-M02,masalalar.html#F9-B02-M02-T10
+F9-B02-M02-T11-a,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 6",a,hisoblash,Amaliy,avtomatik,K,±2 %,F9-B02-M02,masalalar.html#F9-B02-M02-T11
+F9-B02-M02-T11-b,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 6",b,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M02,masalalar.html#F9-B02-M02-T11
+F9-B02-M03-T01,fizika-9-kitob.pdf,20,,10-savol,,hisoblash,Amaliy,avtomatik,kJ,±1.4 %,F9-B02-M03,masalalar.html#F9-B02-M03-T01
+F9-B02-M03-T02,fizika-9-kitob.pdf,20,,11-savol,,hisoblash,Amaliy,avtomatik,J/(kg·K),±1.1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T02
+F9-B02-M03-T03,fizika-9-kitob.pdf,20,,12-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M03,masalalar.html#F9-B02-M03-T03
+F9-B02-M03-T04,fizika-9-kitob.pdf,20,,13-savol,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T04
+F9-B02-M03-T05,fizika-9-kitob.pdf,20,,14-savol,,hisoblash,Amaliy,avtomatik,MJ,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T05
+F9-B02-M03-T06-a,"Fizika 9 (2019), amaldagi darslik",59,,"17-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M03,masalalar.html#F9-B02-M03-T06
+F9-B02-M03-T06-b,"Fizika 9 (2019), amaldagi darslik",59,,"17-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M03,masalalar.html#F9-B02-M03-T06
+F9-B02-M03-T07,"Fizika 9 (2019), amaldagi darslik",59,,"M14, 1",,hisoblash,Diqqat,avtomatik,kJ,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T07
+F9-B02-M03-T08,"Fizika 9 (2019), amaldagi darslik",59,,"M14, 3",,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T08
+F9-B02-M03-T09-a,"Fizika 9 (2019), amaldagi darslik",59,,"M14, 4",a,hisoblash,Amaliy,avtomatik,kJ,±1.3 %,F9-B02-M03,masalalar.html#F9-B02-M03-T09
+F9-B02-M03-T09-b,"Fizika 9 (2019), amaldagi darslik",59,,"M14, 4",b,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T09
+F9-B02-M03-T10,"Fizika 9 (2019), amaldagi darslik",59,,"17-§, namuna",,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B02-M03,masalalar.html#F9-B02-M03-T10
+F9-B02-M03-T11,"Fizika 9 (2019), amaldagi darslik",66,,"21-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M03,masalalar.html#F9-B02-M03-T11
+F9-B02-M03-T12,"Fizika 9 (2019), amaldagi darslik",66,,"M16, 1",,hisoblash,Diqqat,avtomatik,kg,±2 %,F9-B02-M03,masalalar.html#F9-B02-M03-T12
+F9-B02-M03-T13,"Fizika 9 (2019), amaldagi darslik",66,,"M16, 4",,hisoblash,Amaliy,avtomatik,MJ,±2 %,F9-B02-M03,masalalar.html#F9-B02-M03-T13
+F9-B02-M04-T01,fizika-9-kitob.pdf,22,,15-savol,,hisoblash,Amaliy,avtomatik,°C,±2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T01
+F9-B02-M04-T02,fizika-9-kitob.pdf,22,,16-savol,,hisoblash,Amaliy,avtomatik,kg,±2.1 %,F9-B02-M04,masalalar.html#F9-B02-M04-T02
+F9-B02-M04-T03,fizika-9-kitob.pdf,22,,17-savol,,hisoblash,Amaliy,avtomatik,J/(kg·K),±2.2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T03
+F9-B02-M04-T04,fizika-9-kitob.pdf,22,,18-savol,,hisoblash,Amaliy,avtomatik,K,±3 %,F9-B02-M04,masalalar.html#F9-B02-M04-T04
+F9-B02-M04-T05,fizika-9-kitob.pdf,22,,19-savol,,hisoblash,Amaliy,avtomatik,g,±2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T05
+F9-B02-M04-T06-a,"Fizika 9 (2019), amaldagi darslik",63,,"19-§, 25-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M04,masalalar.html#F9-B02-M04-T06
+F9-B02-M04-T06-b,"Fizika 9 (2019), amaldagi darslik",63,,"19-§, 25-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M04,masalalar.html#F9-B02-M04-T06
+F9-B02-M04-T07-a,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 10",a,hisoblash,Amaliy,avtomatik,l,±2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T07
+F9-B02-M04-T07-b,"Fizika 9 (2019), amaldagi darslik",62,,"M15, 10",b,hisoblash,Amaliy,avtomatik,l,±2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T07
+F9-B02-M04-T08-a,"Fizika 9 (2019), amaldagi darslik",61,,"18-§, 3-masala",a,hisoblash,Namuna,avtomatik,l,±2 %,F9-B02-M04,masalalar.html#F9-B02-M04-T08
+F9-B02-M04-T08-b,"Fizika 9 (2019), amaldagi darslik",61,,"18-§, 3-masala",b,hisoblash,Namuna,avtomatik,l,±3 %,F9-B02-M04,masalalar.html#F9-B02-M04-T08
+F9-B02-M05-T01,fizika-9-kitob.pdf,24,,20-savol,,hisoblash,Amaliy,avtomatik,kJ; kJ; kJ,±3 %,F9-B02-M05,masalalar.html#F9-B02-M05-T01
+F9-B02-M05-T02,fizika-9-kitob.pdf,24,,21-savol,,hisoblash,Amaliy,avtomatik,K,±1 %,F9-B02-M05,masalalar.html#F9-B02-M05-T02
+F9-B02-M05-T03,fizika-9-kitob.pdf,24,,22-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M05,masalalar.html#F9-B02-M05-T03
+F9-B02-M05-T04,fizika-9-kitob.pdf,24,,23-savol,,hisoblash,Amaliy,avtomatik,J; J,±3 %,F9-B02-M05,masalalar.html#F9-B02-M05-T04
+F9-B02-M05-T05-a,"Fizika 9 (2019), amaldagi darslik",70,,"22-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M05,masalalar.html#F9-B02-M05-T05
+F9-B02-M05-T05-b,"Fizika 9 (2019), amaldagi darslik",70,,"22-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M05,masalalar.html#F9-B02-M05-T05
+F9-B02-M05-T06,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 1",,hisoblash,Diqqat,avtomatik,kJ,±2 %,F9-B02-M05,masalalar.html#F9-B02-M05-T06
+F9-B02-M05-T07,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 2",,hisoblash,Diqqat,avtomatik,kJ,±3 %,F9-B02-M05,masalalar.html#F9-B02-M05-T07
+F9-B02-M05-T08,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 3",,hisoblash,Diqqat,avtomatik,kJ,±3 %,F9-B02-M05,masalalar.html#F9-B02-M05-T08
+F9-B02-M05-T09,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 4",,hisoblash,Amaliy,avtomatik,kJ,±1.3 %,F9-B02-M05,masalalar.html#F9-B02-M05-T09
+F9-B02-M05-T10,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 5",,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M05,masalalar.html#F9-B02-M05-T10
+F9-B02-M05-T11,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 6",,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M05,masalalar.html#F9-B02-M05-T11
+F9-B02-M05-T12,"Fizika 9 (2019), amaldagi darslik",71,,"M17, 7",,hisoblash,Amaliy,avtomatik,mol,±1 %,F9-B02-M05,masalalar.html#F9-B02-M05-T12
+F9-B02-M06-T01,fizika-9-kitob.pdf,25,,24-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T01
+F9-B02-M06-T02,fizika-9-kitob.pdf,25,,25-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T02
+F9-B02-M06-T03,fizika-9-kitob.pdf,25,,26-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T03
+F9-B02-M06-T04-a,"Fizika 9 (2019), amaldagi darslik",73,,"24-§, savollar",a,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T04
+F9-B02-M06-T04-b,"Fizika 9 (2019), amaldagi darslik",73,,"24-§, savollar",b,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T04
+F9-B02-M06-T04-d,"Fizika 9 (2019), amaldagi darslik",73,,"24-§, savollar",d,tushuntirish,Savol,o‘zini baholash,,,F9-B02-M06,masalalar.html#F9-B02-M06-T04
+F9-B03-M01-T01,fizika-9-kitob.pdf,30,,1-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M01,masalalar.html#F9-B03-M01-T01
+F9-B03-M01-T02,fizika-9-kitob.pdf,30,,2-savol,,hisoblash,Amaliy,avtomatik,kJ,±3 %,F9-B03-M01,masalalar.html#F9-B03-M01-T02
+F9-B03-M01-T03,fizika-9-kitob.pdf,30,,3-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M01,masalalar.html#F9-B03-M01-T03
+F9-B03-M02-T01,fizika-9-kitob.pdf,31,,4-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M02,masalalar.html#F9-B03-M02-T01
+F9-B03-M02-T02,fizika-9-kitob.pdf,31,,5-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M02,masalalar.html#F9-B03-M02-T02
+F9-B03-M02-T03,fizika-9-kitob.pdf,31,,6-savol,,hisoblash,Amaliy,avtomatik,ta,±3 %,F9-B03-M02,masalalar.html#F9-B03-M02-T03
+F9-B03-M02-T04,fizika-9-kitob.pdf,31,,7-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M02,masalalar.html#F9-B03-M02-T04
+F9-B03-M03-T01,fizika-9-kitob.pdf,32,,8-savol,,hisoblash,Amaliy,avtomatik,J; J,±1 %,F9-B03-M03,masalalar.html#F9-B03-M03-T01
+F9-B03-M03-T02,fizika-9-kitob.pdf,32,,9-savol,,hisoblash,Amaliy,avtomatik,kJ,±2.4 %,F9-B03-M03,masalalar.html#F9-B03-M03-T02
+F9-B03-M03-T03,fizika-9-kitob.pdf,32,,10-savol,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B03-M03,masalalar.html#F9-B03-M03-T03
+F9-B03-M03-T04,fizika-9-kitob.pdf,32,,11-savol,,hisoblash,Amaliy,avtomatik,kg,±2 %,F9-B03-M03,masalalar.html#F9-B03-M03-T04
+F9-B03-M03-T05,fizika-9-kitob.pdf,32,,12-savol,,hisoblash,Amaliy,avtomatik,min,±2 %,F9-B03-M03,masalalar.html#F9-B03-M03-T05
+F9-B03-M03-T06,fizika-9-kitob.pdf,32,,13-savol,,hisoblash,Amaliy,avtomatik,km,±1 %,F9-B03-M03,masalalar.html#F9-B03-M03-T06
+F9-B03-M04-T01,fizika-9-kitob.pdf,34,,14-savol,,hisoblash,Amaliy,avtomatik,%,±2 %,F9-B03-M04,masalalar.html#F9-B03-M04-T01
+F9-B03-M04-T02,fizika-9-kitob.pdf,34,,15-savol,,hisoblash,Amaliy,avtomatik,K,±2 %,F9-B03-M04,masalalar.html#F9-B03-M04-T02
+F9-B03-M04-T03,fizika-9-kitob.pdf,34,,16-savol,,hisoblash,Amaliy,avtomatik,J,±2.6 %,F9-B03-M04,masalalar.html#F9-B03-M04-T03
+F9-B03-M04-T04,fizika-9-kitob.pdf,34,,17-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M04,masalalar.html#F9-B03-M04-T04
+F9-B03-M04-T05,fizika-9-kitob.pdf,34,,18-savol,,hisoblash,Amaliy,avtomatik,K,±3 %,F9-B03-M04,masalalar.html#F9-B03-M04-T05
+F9-B03-M05-T01,fizika-9-kitob.pdf,35,,19-savol,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B03-M05,masalalar.html#F9-B03-M05-T01
+F9-B03-M05-T02,fizika-9-kitob.pdf,35,,20-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M05,masalalar.html#F9-B03-M05-T02
+F9-B03-M05-T03,fizika-9-kitob.pdf,35,,21-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M05,masalalar.html#F9-B03-M05-T03
+F9-B03-M05-T04,fizika-9-kitob.pdf,35,,22-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B03-M05,masalalar.html#F9-B03-M05-T04
+F9-B04-M01-T01,fizika-9-kitob.pdf,39,,1-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M01,masalalar.html#F9-B04-M01-T01
+F9-B04-M01-T02,fizika-9-kitob.pdf,39,,2-savol,,hisoblash,Amaliy,avtomatik,mg,±2.1 %,F9-B04-M01,masalalar.html#F9-B04-M01-T02
+F9-B04-M01-T03,fizika-9-kitob.pdf,39,,3-savol,,hisoblash,Amaliy,avtomatik,mN,±1 %,F9-B04-M01,masalalar.html#F9-B04-M01-T03
+F9-B04-M01-T04,fizika-9-kitob.pdf,39,,4-savol,,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B04-M01,masalalar.html#F9-B04-M01-T04
+F9-B04-M01-T05,fizika-9-kitob.pdf,39,,5-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M01,masalalar.html#F9-B04-M01-T05
+F9-B04-M02-T01,fizika-9-kitob.pdf,41,,6-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M02,masalalar.html#F9-B04-M02-T01
+F9-B04-M02-T02,fizika-9-kitob.pdf,41,,7-savol,,hisoblash,Amaliy,avtomatik,mm,±1 %,F9-B04-M02,masalalar.html#F9-B04-M02-T02
+F9-B04-M02-T03,fizika-9-kitob.pdf,41,,8-savol,,hisoblash,Amaliy,avtomatik,N/m,±1 %,F9-B04-M02,masalalar.html#F9-B04-M02-T03
+F9-B04-M02-T04,fizika-9-kitob.pdf,41,,9-savol,,hisoblash,Amaliy,avtomatik,mm,±2 %,F9-B04-M02,masalalar.html#F9-B04-M02-T04
+F9-B04-M03-T01,fizika-9-kitob.pdf,41,,10-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M03,masalalar.html#F9-B04-M03-T01
+F9-B04-M03-T02,fizika-9-kitob.pdf,41,,11-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M03,masalalar.html#F9-B04-M03-T02
+F9-B04-M03-T03,fizika-9-kitob.pdf,41,,12-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M03,masalalar.html#F9-B04-M03-T03
+F9-B04-M04-T01,fizika-9-kitob.pdf,42,,13-savol,,hisoblash,Amaliy,avtomatik,m,±2 %,F9-B04-M04,masalalar.html#F9-B04-M04-T01
+F9-B04-M04-T02,fizika-9-kitob.pdf,42,,14-savol,,hisoblash,Amaliy,avtomatik,MPa,±1 %,F9-B04-M04,masalalar.html#F9-B04-M04-T02
+F9-B04-M04-T03,fizika-9-kitob.pdf,42,,15-savol,,hisoblash,Amaliy,avtomatik,GPa,±2 %,F9-B04-M04,masalalar.html#F9-B04-M04-T03
+F9-B04-M04-T04,fizika-9-kitob.pdf,42,,16-savol,,hisoblash,Amaliy,avtomatik,m,±1 %,F9-B04-M04,masalalar.html#F9-B04-M04-T04
+F9-B04-M04-T05,fizika-9-kitob.pdf,42,,17-savol,,hisoblash,Amaliy,avtomatik,mm,±2.2 %,F9-B04-M04,masalalar.html#F9-B04-M04-T05
+F9-B04-M05-T01,fizika-9-kitob.pdf,44,,18-savol,,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B04-M05,masalalar.html#F9-B04-M05-T01
+F9-B04-M05-T02,fizika-9-kitob.pdf,44,,19-savol,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B04-M05,masalalar.html#F9-B04-M05-T02
+F9-B04-M05-T03,fizika-9-kitob.pdf,44,,20-savol,,hisoblash,Amaliy,avtomatik,MJ,±1 %,F9-B04-M05,masalalar.html#F9-B04-M05-T03
+F9-B04-M05-T04,fizika-9-kitob.pdf,44,,21-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M05,masalalar.html#F9-B04-M05-T04
+F9-B04-M06-T01,fizika-9-kitob.pdf,44,,22-savol,,hisoblash,Amaliy,avtomatik,MJ,±1 %,F9-B04-M06,masalalar.html#F9-B04-M06-T01
+F9-B04-M06-T02,fizika-9-kitob.pdf,44,,23-savol,,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B04-M06,masalalar.html#F9-B04-M06-T02
+F9-B04-M06-T03,fizika-9-kitob.pdf,44,,24-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M06,masalalar.html#F9-B04-M06-T03
+F9-B04-M06-T04,fizika-9-kitob.pdf,44,,25-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M06,masalalar.html#F9-B04-M06-T04
+F9-B04-M06-T05,fizika-9-kitob.pdf,44,,26-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M06,masalalar.html#F9-B04-M06-T05
+F9-B04-M07-T01,fizika-9-kitob.pdf,46,,27-savol,,hisoblash,Amaliy,avtomatik,%,±1.6 %,F9-B04-M07,masalalar.html#F9-B04-M07-T01
+F9-B04-M07-T02,fizika-9-kitob.pdf,46,,28-savol,,hisoblash,Amaliy,avtomatik,%,±1 %,F9-B04-M07,masalalar.html#F9-B04-M07-T02
+F9-B04-M07-T03,fizika-9-kitob.pdf,46,,29-savol,,hisoblash,Amaliy,avtomatik,g/m³,±1 %,F9-B04-M07,masalalar.html#F9-B04-M07-T03
+F9-B04-M07-T04,fizika-9-kitob.pdf,46,,30-savol,,hisoblash,Amaliy,avtomatik,%,±1 %,F9-B04-M07,masalalar.html#F9-B04-M07-T04
+F9-B04-M07-T05,fizika-9-kitob.pdf,46,,31-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B04-M07,masalalar.html#F9-B04-M07-T05
+F9-B05-M01-T01,fizika-9-kitob.pdf,52,,1-savol,,hisoblash,Amaliy,avtomatik,s,±1 %,F9-B05-M01,masalalar.html#F9-B05-M01-T01
+F9-B05-M01-T02,fizika-9-kitob.pdf,52,,2-savol,,hisoblash,Amaliy,avtomatik,min,±1 %,F9-B05-M01,masalalar.html#F9-B05-M01-T02
+F9-B05-M01-T03,fizika-9-kitob.pdf,52,,3-savol,,hisoblash,Amaliy,avtomatik,m/s,±1 %,F9-B05-M01,masalalar.html#F9-B05-M01-T03
+F9-B05-M01-T04,fizika-9-kitob.pdf,52,,4-savol,,hisoblash,Amaliy,avtomatik,1/s,±1 %,F9-B05-M01,masalalar.html#F9-B05-M01-T04
+F9-B05-M02-T01,fizika-9-kitob.pdf,53,,5-savol,,hisoblash,Amaliy,avtomatik,°,±2.9 %,F9-B05-M02,masalalar.html#F9-B05-M02-T01
+F9-B05-M02-T02,fizika-9-kitob.pdf,53,,6-savol,,hisoblash,Amaliy,avtomatik,m; m,±3 %,F9-B05-M02,masalalar.html#F9-B05-M02-T02
+F9-B05-M02-T03,fizika-9-kitob.pdf,53,,7-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M02,masalalar.html#F9-B05-M02-T03
+F9-B05-M02-T04,fizika-9-kitob.pdf,53,,8-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M02,masalalar.html#F9-B05-M02-T04
+F9-B05-M03-T01,fizika-9-kitob.pdf,54,,9-savol,,hisoblash,Amaliy,avtomatik,m/s,±3 %,F9-B05-M03,masalalar.html#F9-B05-M03-T01
+F9-B05-M03-T02,fizika-9-kitob.pdf,54,,10-savol,,hisoblash,Amaliy,avtomatik,,±3 %,F9-B05-M03,masalalar.html#F9-B05-M03-T02
+F9-B05-M03-T03,fizika-9-kitob.pdf,54,,11-savol,,hisoblash,Amaliy,avtomatik,°,±1 %,F9-B05-M03,masalalar.html#F9-B05-M03-T03
+F9-B05-M03-T04,fizika-9-kitob.pdf,54,,12-savol,,hisoblash,Amaliy,avtomatik,m/s,±3 %,F9-B05-M03,masalalar.html#F9-B05-M03-T04
+F9-B05-M03-T05,fizika-9-kitob.pdf,54,,13-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M03,masalalar.html#F9-B05-M03-T05
+F9-B05-M04-T01,fizika-9-kitob.pdf,56,,14-savol,,hisoblash,Amaliy,avtomatik,°,±1 %,F9-B05-M04,masalalar.html#F9-B05-M04-T01
+F9-B05-M04-T02,fizika-9-kitob.pdf,56,,15-savol,,hisoblash,Amaliy,avtomatik,,±1 %,F9-B05-M04,masalalar.html#F9-B05-M04-T02
+F9-B05-M04-T03,fizika-9-kitob.pdf,56,,16-savol,,hisoblash,Amaliy,avtomatik,m/s,±3 %,F9-B05-M04,masalalar.html#F9-B05-M04-T03
+F9-B05-M04-T04,fizika-9-kitob.pdf,56,,17-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M04,masalalar.html#F9-B05-M04-T04
+F9-B05-M04-T05,fizika-9-kitob.pdf,56,,18-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M04,masalalar.html#F9-B05-M04-T05
+F9-B05-M05-T01,fizika-9-kitob.pdf,57,,19-savol,,hisoblash,Amaliy,avtomatik,dptr; dptr; dptr,±3 %,F9-B05-M05,masalalar.html#F9-B05-M05-T01
+F9-B05-M05-T02,fizika-9-kitob.pdf,57,,20-savol,,hisoblash,Amaliy,avtomatik,dptr,±2 %,F9-B05-M05,masalalar.html#F9-B05-M05-T02
+F9-B05-M05-T03,fizika-9-kitob.pdf,57,,21-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M05,masalalar.html#F9-B05-M05-T03
+F9-B05-M06-T01,fizika-9-kitob.pdf,57,,22-savol,,hisoblash,Amaliy,avtomatik,cm; ,±2 %,F9-B05-M06,masalalar.html#F9-B05-M06-T01
+F9-B05-M06-T02,fizika-9-kitob.pdf,57,,23-savol,,hisoblash,Amaliy,avtomatik,cm; dptr,±3 %,F9-B05-M06,masalalar.html#F9-B05-M06-T02
+F9-B05-M06-T03,fizika-9-kitob.pdf,57,,24-savol,,hisoblash,Amaliy,avtomatik,cm,±1 %,F9-B05-M06,masalalar.html#F9-B05-M06-T03
+F9-B05-M06-T04,fizika-9-kitob.pdf,57,,25-savol,,hisoblash,Amaliy,avtomatik,dptr,±2 %,F9-B05-M06,masalalar.html#F9-B05-M06-T04
+F9-B05-M06-T05,fizika-9-kitob.pdf,57,,26-savol,,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B05-M06,masalalar.html#F9-B05-M06-T05
+F9-B05-M06-T06,fizika-9-kitob.pdf,57,,27-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M06,masalalar.html#F9-B05-M06-T06
+F9-B05-M07-T01,fizika-9-kitob.pdf,59,,28-savol,,hisoblash,Amaliy,avtomatik,marta; cm,±2 %,F9-B05-M07,masalalar.html#F9-B05-M07-T01
+F9-B05-M07-T02,fizika-9-kitob.pdf,59,,29-savol,,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B05-M07,masalalar.html#F9-B05-M07-T02
+F9-B05-M07-T03,fizika-9-kitob.pdf,59,,30-savol,,hisoblash,Amaliy,avtomatik,cm,±2 %,F9-B05-M07,masalalar.html#F9-B05-M07-T03
+F9-B05-M07-T04,fizika-9-kitob.pdf,59,,31-savol,,hisoblash,Amaliy,avtomatik,cm,±1 %,F9-B05-M07,masalalar.html#F9-B05-M07-T04
+F9-B05-M07-T05,fizika-9-kitob.pdf,59,,32-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M07,masalalar.html#F9-B05-M07-T05
+F9-B05-M07-T06,fizika-9-kitob.pdf,59,,33-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B05-M07,masalalar.html#F9-B05-M07-T06
+F9-B06-M01-T01,fizika-9-kitob.pdf,65,,1-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M01,masalalar.html#F9-B06-M01-T01
+F9-B06-M01-T02,fizika-9-kitob.pdf,65,,2-savol,,hisoblash,Amaliy,avtomatik,min,±1 %,F9-B06-M01,masalalar.html#F9-B06-M01-T02
+F9-B06-M01-T03,fizika-9-kitob.pdf,65,,3-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M01,masalalar.html#F9-B06-M01-T03
+F9-B06-M01-T04,fizika-9-kitob.pdf,65,,4-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M01,masalalar.html#F9-B06-M01-T04
+F9-B06-M02-T01,fizika-9-kitob.pdf,66,,5-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M02,masalalar.html#F9-B06-M02-T01
+F9-B06-M02-T02,fizika-9-kitob.pdf,66,,6-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M02,masalalar.html#F9-B06-M02-T02
+F9-B06-M02-T03,fizika-9-kitob.pdf,66,,7-savol,,tushuntirish,Savol,o‘zini baholash,,,F9-B06-M02,masalalar.html#F9-B06-M02-T03
+F9-Z-T01,Muallif mashqi,,,1-sahna,,hisoblash,Qo‘shimcha,avtomatik,g/cm³,±1 %,F9-Z,masalalar.html#F9-Z-T01
+F9-Z-T02,Muallif mashqi,,,2-sahna,,hisoblash,Qo‘shimcha,avtomatik,g/cm³,±3 %,F9-Z,masalalar.html#F9-Z-T02
+F9-Z-T03,Muallif mashqi,,,3-sahna,,hisoblash,Qo‘shimcha,avtomatik,g/cm³,±3 %,F9-Z,masalalar.html#F9-Z-T03
+F9-Z-T04,Muallif mashqi,,,4-sahna,,hisoblash,Qo‘shimcha,avtomatik,kg/m³,±2 %,F9-Z,masalalar.html#F9-Z-T04
+F9-Z-T05,Muallif mashqi,,,5-sahna,,hisoblash,Qo‘shimcha,avtomatik,%,±2 %,F9-Z,masalalar.html#F9-Z-T05
+F9-Z-T06,Muallif mashqi,,,6-sahna,,hisoblash,Qo‘shimcha,avtomatik,%,±1 %,F9-Z,masalalar.html#F9-Z-T06
+F9-Z-T07,Muallif mashqi,,,7-sahna,,hisoblash,Qo‘shimcha,avtomatik,g/cm³,±0.5 %,F9-Z,masalalar.html#F9-Z-T07
+F9-Z-T08,Muallif mashqi,,,8-sahna,,hisoblash,Qo‘shimcha,avtomatik,cm³,±3 %,F9-Z,masalalar.html#F9-Z-T08
+F9-W01-01-T01,fizika-9-mashq-daftari.pdf,5,1.1,1.1/1,,jadval,Diqqat,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T01
+F9-W01-01-T02,fizika-9-mashq-daftari.pdf,6,1.1,1.1/2,,chizma va grafik,Diqqat,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T02
+F9-W01-01-T03,fizika-9-mashq-daftari.pdf,6,1.1,1.1/3,,jadval,Amaliy,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T03
+F9-W01-01-T04,fizika-9-mashq-daftari.pdf,6,1.1,1.1/4,,tushuntirish,Amaliy,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T04
+F9-W01-01-T05-a,fizika-9-mashq-daftari.pdf,6,1.1,1.1/5,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T05
+F9-W01-01-T05-b,fizika-9-mashq-daftari.pdf,6,1.1,1.1/5,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T05
+F9-W01-01-T05-d,fizika-9-mashq-daftari.pdf,6,1.1,1.1/5,d,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-01-T05
+F9-W01-02-T01,fizika-9-mashq-daftari.pdf,7,1.2,1.2/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T01
+F9-W01-02-T02-a,fizika-9-mashq-daftari.pdf,7,1.2,1.2/2,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T02
+F9-W01-02-T02-b,fizika-9-mashq-daftari.pdf,7,1.2,1.2/2,b,chizma va grafik,Amaliy,avtomatik,mm; mm,±3 %,F9-B01-M01,mashq-1-1.html#F9-W01-02-T02
+F9-W01-02-T02-d,fizika-9-mashq-daftari.pdf,7,1.2,1.2/2,d,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T02
+F9-W01-02-T03,fizika-9-mashq-daftari.pdf,8,1.2,1.2/3,,tushuntirish,Amaliy,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T03
+F9-W01-02-T04-a,fizika-9-mashq-daftari.pdf,8,1.2,1.2/4,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T04
+F9-W01-02-T04-b,fizika-9-mashq-daftari.pdf,8,1.2,1.2/4,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M01,mashq-1-1.html#F9-W01-02-T04
+F9-W01-03-T01-a,fizika-9-mashq-daftari.pdf,9,1.3,1.3/1,a,hisoblash,Diqqat,avtomatik,m³,±2 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T01
+F9-W01-03-T01-b,fizika-9-mashq-daftari.pdf,9,1.3,1.3/1,b,hisoblash,Diqqat,avtomatik,m³,±2 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T01
+F9-W01-03-T01-d,fizika-9-mashq-daftari.pdf,9,1.3,1.3/1,d,hisoblash,Diqqat,avtomatik,m³,±3 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T01
+F9-W01-03-T02,fizika-9-mashq-daftari.pdf,9,1.3,1.3/2,,hisoblash,Amaliy,avtomatik,m,±2 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T02
+F9-W01-03-T03,fizika-9-mashq-daftari.pdf,9,1.3,1.3/3,,hisoblash,Amaliy,avtomatik,cm²,±2 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T03
+F9-W01-03-T04-a,fizika-9-mashq-daftari.pdf,9,1.3,1.3/4,a,hisoblash,Murakkab,avtomatik,m³,±3 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T04
+F9-W01-03-T04-b,fizika-9-mashq-daftari.pdf,9,1.3,1.3/4,b,hisoblash,Murakkab,avtomatik,m²,±1 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T04
+F9-W01-03-T04-d,fizika-9-mashq-daftari.pdf,9,1.3,1.3/4,d,hisoblash,Murakkab,avtomatik,m,±1 %,F9-B01-M02,mashq-1-2.html#F9-W01-03-T04
+F9-W01-03-T04-e,fizika-9-mashq-daftari.pdf,9,1.3,1.3/4,e,hisoblash,Murakkab,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-03-T04
+F9-W01-04-T01-a,fizika-9-mashq-daftari.pdf,10,1.4,1.4/1,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-04-T01
+F9-W01-04-T01-b,fizika-9-mashq-daftari.pdf,10,1.4,1.4/1,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-04-T01
+F9-W01-04-T01-d,fizika-9-mashq-daftari.pdf,10,1.4,1.4/1,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-04-T01
+F9-W01-04-T02,fizika-9-mashq-daftari.pdf,11,1.4,1.4/2,,hisoblash,Amaliy,avtomatik,mol; g; g; mol; g,±3 %,F9-B01-M02,mashq-1-2.html#F9-W01-04-T02
+F9-W01-04-T03-a,fizika-9-mashq-daftari.pdf,11,1.4,1.4/3,a,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M02,mashq-1-2.html#F9-W01-04-T03
+F9-W01-04-T03-b,fizika-9-mashq-daftari.pdf,11,1.4,1.4/3,b,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B01-M02,mashq-1-2.html#F9-W01-04-T03
+F9-W01-04-T04-a,fizika-9-mashq-daftari.pdf,11,1.4,1.4/4,a,hisoblash,Murakkab,avtomatik,ta,±1 %,F9-B01-M02,mashq-1-2.html#F9-W01-04-T04
+F9-W01-04-T04-b,fizika-9-mashq-daftari.pdf,11,1.4,1.4/4,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-04-T04
+F9-W01-04-T04-d,fizika-9-mashq-daftari.pdf,11,1.4,1.4/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B01-M02,mashq-1-2.html#F9-W01-04-T04
+F9-W01-05-T01,fizika-9-mashq-daftari.pdf,12,1.5,1.5/1,,hisoblash,Diqqat,avtomatik,K; °C; K; °C; K; °C,±2.7 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T01
+F9-W01-05-T02-a,fizika-9-mashq-daftari.pdf,12,1.5,1.5/2,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M03,mashq-1-3.html#F9-W01-05-T02
+F9-W01-05-T02-b,fizika-9-mashq-daftari.pdf,12,1.5,1.5/2,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B01-M03,mashq-1-3.html#F9-W01-05-T02
+F9-W01-05-T02-d,fizika-9-mashq-daftari.pdf,12,1.5,1.5/2,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M03,mashq-1-3.html#F9-W01-05-T02
+F9-W01-05-T03-a,fizika-9-mashq-daftari.pdf,13,1.5,1.5/3,a,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T03
+F9-W01-05-T03-b,fizika-9-mashq-daftari.pdf,13,1.5,1.5/3,b,hisoblash,Amaliy,avtomatik,°C,±1 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T03
+F9-W01-05-T04,fizika-9-mashq-daftari.pdf,13,1.5,1.5/4,,hisoblash,Amaliy,avtomatik,ta,±1 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T04
+F9-W01-05-T05-a,fizika-9-mashq-daftari.pdf,13,1.5,1.5/5,a,hisoblash,Murakkab,avtomatik,Pa,±2 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T05
+F9-W01-05-T05-b,fizika-9-mashq-daftari.pdf,13,1.5,1.5/5,b,hisoblash,Murakkab,avtomatik,marta,±2 %,F9-B01-M03,mashq-1-3.html#F9-W01-05-T05
+F9-W01-06-T01-a,fizika-9-mashq-daftari.pdf,14,1.6,1.6/1,a,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B01-M04,mashq-1-4.html#F9-W01-06-T01
+F9-W01-06-T01-b,fizika-9-mashq-daftari.pdf,14,1.6,1.6/1,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B01-M04,mashq-1-4.html#F9-W01-06-T01
+F9-W01-06-T01-d,fizika-9-mashq-daftari.pdf,14,1.6,1.6/1,d,tushuntirish,Diqqat,avtomatik,,±2 %,F9-B01-M04,mashq-1-4.html#F9-W01-06-T01
+F9-W01-06-T02,fizika-9-mashq-daftari.pdf,14,1.6,1.6/2,,hisoblash,Amaliy,avtomatik,m/s; m/s; m/s,±1 %,F9-B01-M04,mashq-1-4.html#F9-W01-06-T02
+F9-W01-06-T03-a,fizika-9-mashq-daftari.pdf,15,1.6,1.6/3,a,tushuntirish,Amaliy,o‘zini baholash,,,F9-B01-M04,mashq-1-4.html#F9-W01-06-T03
+F9-W01-06-T03-b,fizika-9-mashq-daftari.pdf,15,1.6,1.6/3,b,tushuntirish,Amaliy,avtomatik,m/s; m/s,±1 %,F9-B01-M04,mashq-1-4.html#F9-W01-06-T03
+F9-W01-06-T03-d,fizika-9-mashq-daftari.pdf,15,1.6,1.6/3,d,tushuntirish,Amaliy,o‘zini baholash,,,F9-B01-M04,mashq-1-4.html#F9-W01-06-T03
+F9-W01-06-T04-a,fizika-9-mashq-daftari.pdf,15,1.6,1.6/4,a,hisoblash,Murakkab,avtomatik,m/s,±2 %,F9-B01-M04,mashq-1-4.html#F9-W01-06-T04
+F9-W01-06-T04-b,fizika-9-mashq-daftari.pdf,15,1.6,1.6/4,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B01-M04,mashq-1-4.html#F9-W01-06-T04
+F9-W01-07-T01,fizika-9-mashq-daftari.pdf,16,1.7,1.7/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M05,mashq-1-5.html#F9-W01-07-T01
+F9-W01-07-T02,fizika-9-mashq-daftari.pdf,16,1.7,1.7/2,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T02
+F9-W01-07-T03,fizika-9-mashq-daftari.pdf,16,1.7,1.7/3,,hisoblash,Amaliy,avtomatik,l,±1 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T03
+F9-W01-07-T04,fizika-9-mashq-daftari.pdf,17,1.7,1.7/4,,hisoblash,Amaliy,avtomatik,kg/m³,±1 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T04
+F9-W01-07-T05-a,fizika-9-mashq-daftari.pdf,17,1.7,1.7/5,a,hisoblash,Murakkab,avtomatik,kg,±1 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T05
+F9-W01-07-T05-b,fizika-9-mashq-daftari.pdf,17,1.7,1.7/5,b,hisoblash,Murakkab,avtomatik,kg,±1 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T05
+F9-W01-07-T05-d,fizika-9-mashq-daftari.pdf,17,1.7,1.7/5,d,hisoblash,Murakkab,avtomatik,kg,±3 %,F9-B01-M05,mashq-1-5.html#F9-W01-07-T05
+F9-W01-08-T01,fizika-9-mashq-daftari.pdf,18,1.8,1.8/1,,jadval,Diqqat,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-08-T01
+F9-W01-08-T02,fizika-9-mashq-daftari.pdf,18,1.8,1.8/2,,hisoblash,Amaliy,avtomatik,kPa,±1 %,F9-B01-M06,mashq-1-6.html#F9-W01-08-T02
+F9-W01-08-T03,fizika-9-mashq-daftari.pdf,18,1.8,1.8/3,,hisoblash,Amaliy,avtomatik,l,±3 %,F9-B01-M06,mashq-1-6.html#F9-W01-08-T03
+F9-W01-08-T04-a,fizika-9-mashq-daftari.pdf,18,1.8,1.8/4,a,hisoblash,Amaliy,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-08-T04
+F9-W01-08-T04-b,fizika-9-mashq-daftari.pdf,18,1.8,1.8/4,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-08-T04
+F9-W01-08-T04-d,fizika-9-mashq-daftari.pdf,18,1.8,1.8/4,d,hisoblash,Amaliy,avtomatik,kPa,±1 %,F9-B01-M06,mashq-1-6.html#F9-W01-08-T04
+F9-W01-08-T05-a,fizika-9-mashq-daftari.pdf,19,1.8,1.8/5,a,hisoblash,Murakkab,avtomatik,kPa,±2 %,F9-B01-M06,mashq-1-6.html#F9-W01-08-T05
+F9-W01-08-T05-b,fizika-9-mashq-daftari.pdf,19,1.8,1.8/5,b,hisoblash,Murakkab,avtomatik,l,±3 %,F9-B01-M06,mashq-1-6.html#F9-W01-08-T05
+F9-W01-08-T05-d,fizika-9-mashq-daftari.pdf,19,1.8,1.8/5,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-08-T05
+F9-W01-09-T01,fizika-9-mashq-daftari.pdf,20,1.9,1.9/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-09-T01
+F9-W01-09-T02,fizika-9-mashq-daftari.pdf,20,1.9,1.9/2,,hisoblash,Amaliy,avtomatik,K; K; kPa,±3 %,F9-B01-M06,mashq-1-6.html#F9-W01-09-T02
+F9-W01-09-T03,fizika-9-mashq-daftari.pdf,21,1.9,1.9/3,,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-09-T03
+F9-W01-09-T04,fizika-9-mashq-daftari.pdf,21,1.9,1.9/4,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B01-M06,mashq-1-6.html#F9-W01-09-T04
+F9-W02-01-T01,fizika-9-mashq-daftari.pdf,23,2.1,2.1/1,,jadval,Diqqat,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T01
+F9-W02-01-T02-a,fizika-9-mashq-daftari.pdf,24,2.1,2.1/2,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T02
+F9-W02-01-T02-b,fizika-9-mashq-daftari.pdf,24,2.1,2.1/2,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T02
+F9-W02-01-T02-d,fizika-9-mashq-daftari.pdf,24,2.1,2.1/2,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T02
+F9-W02-01-T03-a,fizika-9-mashq-daftari.pdf,24,2.1,2.1/3,a,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M01,mashq-2-1.html#F9-W02-01-T03
+F9-W02-01-T03-b,fizika-9-mashq-daftari.pdf,24,2.1,2.1/3,b,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M01,mashq-2-1.html#F9-W02-01-T03
+F9-W02-01-T04,fizika-9-mashq-daftari.pdf,24,2.1,2.1/4,,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M01,mashq-2-1.html#F9-W02-01-T04
+F9-W02-01-T05-a,fizika-9-mashq-daftari.pdf,24,2.1,2.1/5,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T05
+F9-W02-01-T05-b,fizika-9-mashq-daftari.pdf,24,2.1,2.1/5,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T05
+F9-W02-01-T05-d,fizika-9-mashq-daftari.pdf,24,2.1,2.1/5,d,tushuntirish,Murakkab,o‘zini baholash,,,F9-B02-M01,mashq-2-1.html#F9-W02-01-T05
+F9-W02-02-T01-a,fizika-9-mashq-daftari.pdf,25,2.2,2.2/1,a,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B02-M02,mashq-2-2.html#F9-W02-02-T01
+F9-W02-02-T01-b,fizika-9-mashq-daftari.pdf,25,2.2,2.2/1,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B02-M02,mashq-2-2.html#F9-W02-02-T01
+F9-W02-02-T01-d,fizika-9-mashq-daftari.pdf,25,2.2,2.2/1,d,tushuntirish,Diqqat,avtomatik,,±1 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T01
+F9-W02-02-T02,fizika-9-mashq-daftari.pdf,25,2.2,2.2/2,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M02,mashq-2-2.html#F9-W02-02-T02
+F9-W02-02-T03,fizika-9-mashq-daftari.pdf,25,2.2,2.2/3,,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T03
+F9-W02-02-T04-a,fizika-9-mashq-daftari.pdf,26,2.2,2.2/4,a,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T04
+F9-W02-02-T04-b,fizika-9-mashq-daftari.pdf,26,2.2,2.2/4,b,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T04
+F9-W02-02-T04-d,fizika-9-mashq-daftari.pdf,26,2.2,2.2/4,d,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T04
+F9-W02-02-T04-e,fizika-9-mashq-daftari.pdf,26,2.2,2.2/4,e,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T04
+F9-W02-02-T05-a,fizika-9-mashq-daftari.pdf,26,2.2,2.2/5,a,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B02-M02,mashq-2-2.html#F9-W02-02-T05
+F9-W02-02-T05-b,fizika-9-mashq-daftari.pdf,26,2.2,2.2/5,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B02-M02,mashq-2-2.html#F9-W02-02-T05
+F9-W02-03-T01,fizika-9-mashq-daftari.pdf,27,2.3,2.3/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M03,mashq-2-3.html#F9-W02-03-T01
+F9-W02-03-T02,fizika-9-mashq-daftari.pdf,27,2.3,2.3/2,,hisoblash,Diqqat,avtomatik,J,±2.4 %,F9-B02-M03,mashq-2-3.html#F9-W02-03-T02
+F9-W02-03-T03,fizika-9-mashq-daftari.pdf,28,2.3,2.3/3,,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M03,mashq-2-3.html#F9-W02-03-T03
+F9-W02-03-T04-a,fizika-9-mashq-daftari.pdf,28,2.3,2.3/4,a,hisoblash,Amaliy,avtomatik,°C,±2 %,F9-B02-M03,mashq-2-3.html#F9-W02-03-T04
+F9-W02-03-T04-b,fizika-9-mashq-daftari.pdf,28,2.3,2.3/4,b,hisoblash,Amaliy,avtomatik,kJ,±2 %,F9-B02-M03,mashq-2-3.html#F9-W02-03-T04
+F9-W02-03-T04-d,fizika-9-mashq-daftari.pdf,28,2.3,2.3/4,d,hisoblash,Amaliy,avtomatik,J/(kg·K),±3 %,F9-B02-M03,mashq-2-3.html#F9-W02-03-T04
+F9-W02-03-T04-e,fizika-9-mashq-daftari.pdf,28,2.3,2.3/4,e,hisoblash,Amaliy,o‘zini baholash,,,F9-B02-M03,mashq-2-3.html#F9-W02-03-T04
+F9-W02-03-T05,fizika-9-mashq-daftari.pdf,29,2.3,2.3/5,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B02-M03,mashq-2-3.html#F9-W02-03-T05
+F9-W02-04-T01,fizika-9-mashq-daftari.pdf,29,2.4,2.4/1,,hisoblash,Diqqat,avtomatik,MJ; kg; MJ; kg,±3 %,F9-B02-M03,mashq-2-3.html#F9-W02-04-T01
+F9-W02-04-T02-a,fizika-9-mashq-daftari.pdf,29,2.4,2.4/2,a,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B02-M03,mashq-2-3.html#F9-W02-04-T02
+F9-W02-04-T02-b,fizika-9-mashq-daftari.pdf,29,2.4,2.4/2,b,hisoblash,Amaliy,avtomatik,MJ,±1 %,F9-B02-M03,mashq-2-3.html#F9-W02-04-T02
+F9-W02-04-T02-d,fizika-9-mashq-daftari.pdf,29,2.4,2.4/2,d,hisoblash,Amaliy,avtomatik,%,±2 %,F9-B02-M03,mashq-2-3.html#F9-W02-04-T02
+F9-W02-04-T02-e,fizika-9-mashq-daftari.pdf,29,2.4,2.4/2,e,hisoblash,Amaliy,o‘zini baholash,,,F9-B02-M03,mashq-2-3.html#F9-W02-04-T02
+F9-W02-04-T03,fizika-9-mashq-daftari.pdf,30,2.4,2.4/3,,hisoblash,Murakkab,avtomatik,kg,±1 %,F9-B02-M03,mashq-2-3.html#F9-W02-04-T03
+F9-W02-05-T01-a,fizika-9-mashq-daftari.pdf,30,2.5,2.5/1,a,hisoblash,Diqqat,avtomatik,°C,±2 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T01
+F9-W02-05-T01-b,fizika-9-mashq-daftari.pdf,30,2.5,2.5/1,b,hisoblash,Diqqat,avtomatik,°C,±1.5 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T01
+F9-W02-05-T02,fizika-9-mashq-daftari.pdf,31,2.5,2.5/2,,hisoblash,Amaliy,avtomatik,l,±2 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T02
+F9-W02-05-T03,fizika-9-mashq-daftari.pdf,31,2.5,2.5/3,,hisoblash,Amaliy,avtomatik,°C,±1 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T03
+F9-W02-05-T04-a,fizika-9-mashq-daftari.pdf,31,2.5,2.5/4,a,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T04
+F9-W02-05-T04-b,fizika-9-mashq-daftari.pdf,31,2.5,2.5/4,b,hisoblash,Murakkab,avtomatik,J/(kg·K),±1 %,F9-B02-M04,mashq-2-4.html#F9-W02-05-T04
+F9-W02-05-T04-d,fizika-9-mashq-daftari.pdf,31,2.5,2.5/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B02-M04,mashq-2-4.html#F9-W02-05-T04
+F9-W02-06-T01,fizika-9-mashq-daftari.pdf,32,2.6,2.6/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M04,mashq-2-4.html#F9-W02-06-T01
+F9-W02-06-T02-a,fizika-9-mashq-daftari.pdf,32,2.6,2.6/2,a,hisoblash,Amaliy,o‘zini baholash,,,F9-B02-M04,mashq-2-4.html#F9-W02-06-T02
+F9-W02-06-T02-b,fizika-9-mashq-daftari.pdf,32,2.6,2.6/2,b,hisoblash,Amaliy,avtomatik,°C,±2.8 %,F9-B02-M04,mashq-2-4.html#F9-W02-06-T02
+F9-W02-06-T02-d,fizika-9-mashq-daftari.pdf,32,2.6,2.6/2,d,hisoblash,Amaliy,avtomatik,kJ; kJ,±1 %,F9-B02-M04,mashq-2-4.html#F9-W02-06-T02
+F9-W02-06-T02-e,fizika-9-mashq-daftari.pdf,32,2.6,2.6/2,e,hisoblash,Amaliy,o‘zini baholash,,,F9-B02-M04,mashq-2-4.html#F9-W02-06-T02
+F9-W02-06-T03,fizika-9-mashq-daftari.pdf,33,2.6,2.6/3,,jadval,Murakkab,o‘zini baholash,,,F9-B02-M04,mashq-2-4.html#F9-W02-06-T03
+F9-W02-07-T01,fizika-9-mashq-daftari.pdf,34,2.7,2.7/1,,jadval,Diqqat,o‘zini baholash,,,F9-B02-M05,mashq-2-5.html#F9-W02-07-T01
+F9-W02-07-T02,fizika-9-mashq-daftari.pdf,34,2.7,2.7/2,,hisoblash,Amaliy,avtomatik,J,±1.8 %,F9-B02-M05,mashq-2-5.html#F9-W02-07-T02
+F9-W02-07-T03,fizika-9-mashq-daftari.pdf,34,2.7,2.7/3,,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M05,mashq-2-5.html#F9-W02-07-T03
+F9-W02-07-T04,fizika-9-mashq-daftari.pdf,34,2.7,2.7/4,,hisoblash,Amaliy,avtomatik,J,±2 %,F9-B02-M05,mashq-2-5.html#F9-W02-07-T04
+F9-W02-07-T05-a,fizika-9-mashq-daftari.pdf,34,2.7,2.7/5,a,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B02-M05,mashq-2-5.html#F9-W02-07-T05
+F9-W02-07-T05-b,fizika-9-mashq-daftari.pdf,34,2.7,2.7/5,b,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B02-M05,mashq-2-5.html#F9-W02-07-T05
+F9-W02-07-T05-d,fizika-9-mashq-daftari.pdf,34,2.7,2.7/5,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B02-M05,mashq-2-5.html#F9-W02-07-T05
+F9-W02-08-T01-a,fizika-9-mashq-daftari.pdf,35,2.8,2.8/1,a,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B02-M05,mashq-2-5.html#F9-W02-08-T01
+F9-W02-08-T01-b,fizika-9-mashq-daftari.pdf,35,2.8,2.8/1,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B02-M05,mashq-2-5.html#F9-W02-08-T01
+F9-W02-08-T01-d,fizika-9-mashq-daftari.pdf,35,2.8,2.8/1,d,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B02-M05,mashq-2-5.html#F9-W02-08-T01
+F9-W02-08-T02,fizika-9-mashq-daftari.pdf,35,2.8,2.8/2,,jadval,Amaliy,o‘zini baholash,,,F9-B02-M05,mashq-2-5.html#F9-W02-08-T02
+F9-W02-08-T03,fizika-9-mashq-daftari.pdf,36,2.8,2.8/3,,hisoblash,Amaliy,avtomatik,J; K,±2 %,F9-B02-M05,mashq-2-5.html#F9-W02-08-T03
+F9-W02-08-T04,fizika-9-mashq-daftari.pdf,36,2.8,2.8/4,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B02-M05,mashq-2-5.html#F9-W02-08-T04
+F9-W02-09-T01-a,fizika-9-mashq-daftari.pdf,37,2.9,2.9/1,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T01
+F9-W02-09-T01-b,fizika-9-mashq-daftari.pdf,37,2.9,2.9/1,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T01
+F9-W02-09-T01-d,fizika-9-mashq-daftari.pdf,37,2.9,2.9/1,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T01
+F9-W02-09-T01-e,fizika-9-mashq-daftari.pdf,37,2.9,2.9/1,e,tushuntirish,Diqqat,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T01
+F9-W02-09-T02-a,fizika-9-mashq-daftari.pdf,37,2.9,2.9/2,a,hisoblash,Amaliy,avtomatik,kJ,±3 %,F9-B02-M06,mashq-2-6.html#F9-W02-09-T02
+F9-W02-09-T02-b,fizika-9-mashq-daftari.pdf,37,2.9,2.9/2,b,hisoblash,Amaliy,avtomatik,W,±1 %,F9-B02-M06,mashq-2-6.html#F9-W02-09-T02
+F9-W02-09-T02-d,fizika-9-mashq-daftari.pdf,37,2.9,2.9/2,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T02
+F9-W02-09-T03-a,fizika-9-mashq-daftari.pdf,37,2.9,2.9/3,a,hisoblash,Murakkab,avtomatik,ta,±2 %,F9-B02-M06,mashq-2-6.html#F9-W02-09-T03
+F9-W02-09-T03-b,fizika-9-mashq-daftari.pdf,37,2.9,2.9/3,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T03
+F9-W02-09-T03-d,fizika-9-mashq-daftari.pdf,37,2.9,2.9/3,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B02-M06,mashq-2-6.html#F9-W02-09-T03
+F9-W03-01-T01,fizika-9-mashq-daftari.pdf,39,3.1,3.1/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B03-M01,mashq-3-1.html#F9-W03-01-T01
+F9-W03-01-T02,fizika-9-mashq-daftari.pdf,40,3.1,3.1/2,,hisoblash,Diqqat,avtomatik,J; kJ; kJ,±3 %,F9-B03-M01,mashq-3-1.html#F9-W03-01-T02
+F9-W03-01-T03-a,fizika-9-mashq-daftari.pdf,40,3.1,3.1/3,a,hisoblash,Amaliy,avtomatik,MJ,±1.8 %,F9-B03-M01,mashq-3-1.html#F9-W03-01-T03
+F9-W03-01-T03-b,fizika-9-mashq-daftari.pdf,40,3.1,3.1/3,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B03-M01,mashq-3-1.html#F9-W03-01-T03
+F9-W03-01-T03-d,fizika-9-mashq-daftari.pdf,40,3.1,3.1/3,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B03-M01,mashq-3-1.html#F9-W03-01-T03
+F9-W03-01-T04,fizika-9-mashq-daftari.pdf,40,3.1,3.1/4,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M01,mashq-3-1.html#F9-W03-01-T04
+F9-W03-02-T01,fizika-9-mashq-daftari.pdf,41,3.2,3.2/1,,jadval,Diqqat,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T01
+F9-W03-02-T02-a,fizika-9-mashq-daftari.pdf,41,3.2,3.2/2,a,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B03-M02,mashq-3-2.html#F9-W03-02-T02
+F9-W03-02-T02-b,fizika-9-mashq-daftari.pdf,41,3.2,3.2/2,b,hisoblash,Amaliy,avtomatik,ta,±2 %,F9-B03-M02,mashq-3-2.html#F9-W03-02-T02
+F9-W03-02-T02-d,fizika-9-mashq-daftari.pdf,41,3.2,3.2/2,d,hisoblash,Amaliy,avtomatik,ta,±2 %,F9-B03-M02,mashq-3-2.html#F9-W03-02-T02
+F9-W03-02-T02-e,fizika-9-mashq-daftari.pdf,41,3.2,3.2/2,e,hisoblash,Amaliy,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T02
+F9-W03-02-T03,fizika-9-mashq-daftari.pdf,42,3.2,3.2/3,,jadval,Amaliy,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T03
+F9-W03-02-T04-a,fizika-9-mashq-daftari.pdf,42,3.2,3.2/4,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T04
+F9-W03-02-T04-b,fizika-9-mashq-daftari.pdf,42,3.2,3.2/4,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T04
+F9-W03-02-T04-d,fizika-9-mashq-daftari.pdf,42,3.2,3.2/4,d,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M02,mashq-3-2.html#F9-W03-02-T04
+F9-W03-03-T01,fizika-9-mashq-daftari.pdf,43,3.3,3.3/1,,hisoblash,Diqqat,avtomatik,J; J,±2.9 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T01
+F9-W03-03-T02,fizika-9-mashq-daftari.pdf,43,3.3,3.3/2,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B03-M03,mashq-3-3.html#F9-W03-03-T02
+F9-W03-03-T03-a,fizika-9-mashq-daftari.pdf,43,3.3,3.3/3,a,hisoblash,Amaliy,avtomatik,J,±1 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T03
+F9-W03-03-T03-b,fizika-9-mashq-daftari.pdf,43,3.3,3.3/3,b,hisoblash,Amaliy,avtomatik,%,±3 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T03
+F9-W03-03-T03-d,fizika-9-mashq-daftari.pdf,43,3.3,3.3/3,d,hisoblash,Amaliy,avtomatik,%,±3 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T03
+F9-W03-03-T04,fizika-9-mashq-daftari.pdf,44,3.3,3.3/4,,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B03-M03,mashq-3-3.html#F9-W03-03-T04
+F9-W03-03-T05-a,fizika-9-mashq-daftari.pdf,44,3.3,3.3/5,a,hisoblash,Murakkab,avtomatik,J; J,±3 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T05
+F9-W03-03-T05-b,fizika-9-mashq-daftari.pdf,44,3.3,3.3/5,b,hisoblash,Murakkab,avtomatik,%,±1 %,F9-B03-M03,mashq-3-3.html#F9-W03-03-T05
+F9-W03-04-T01,fizika-9-mashq-daftari.pdf,45,3.4,3.4/1,,hisoblash,Diqqat,avtomatik,kg; MJ,±2 %,F9-B03-M03,mashq-3-3.html#F9-W03-04-T01
+F9-W03-04-T02,fizika-9-mashq-daftari.pdf,45,3.4,3.4/2,,hisoblash,Amaliy,avtomatik,kg,±3 %,F9-B03-M03,mashq-3-3.html#F9-W03-04-T02
+F9-W03-04-T03,fizika-9-mashq-daftari.pdf,45,3.4,3.4/3,,hisoblash,Amaliy,avtomatik,kW,±1 %,F9-B03-M03,mashq-3-3.html#F9-W03-04-T03
+F9-W03-04-T04-a,fizika-9-mashq-daftari.pdf,45,3.4,3.4/4,a,hisoblash,Murakkab,avtomatik,MJ; MJ,±1 %,F9-B03-M03,mashq-3-3.html#F9-W03-04-T04
+F9-W03-04-T04-b,fizika-9-mashq-daftari.pdf,45,3.4,3.4/4,b,hisoblash,Murakkab,avtomatik,marta,±2.1 %,F9-B03-M03,mashq-3-3.html#F9-W03-04-T04
+F9-W03-05-T01,fizika-9-mashq-daftari.pdf,46,3.5,3.5/1,,hisoblash,Diqqat,avtomatik,%,±2 %,F9-B03-M04,mashq-3-4.html#F9-W03-05-T01
+F9-W03-05-T02-a,fizika-9-mashq-daftari.pdf,46,3.5,3.5/2,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T02
+F9-W03-05-T02-b,fizika-9-mashq-daftari.pdf,46,3.5,3.5/2,b,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T02
+F9-W03-05-T02-d,fizika-9-mashq-daftari.pdf,46,3.5,3.5/2,d,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T02
+F9-W03-05-T03,fizika-9-mashq-daftari.pdf,47,3.5,3.5/3,,hisoblash,Amaliy,avtomatik,%,±2 %,F9-B03-M04,mashq-3-4.html#F9-W03-05-T03
+F9-W03-05-T04-a,fizika-9-mashq-daftari.pdf,48,3.5,3.5/4,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T04
+F9-W03-05-T04-b,fizika-9-mashq-daftari.pdf,48,3.5,3.5/4,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T04
+F9-W03-05-T04-d,fizika-9-mashq-daftari.pdf,48,3.5,3.5/4,d,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M04,mashq-3-4.html#F9-W03-05-T04
+F9-W03-06-T01-a,fizika-9-mashq-daftari.pdf,48,3.6,3.6/1,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B03-M05,mashq-3-5.html#F9-W03-06-T01
+F9-W03-06-T01-b,fizika-9-mashq-daftari.pdf,48,3.6,3.6/1,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B03-M05,mashq-3-5.html#F9-W03-06-T01
+F9-W03-06-T01-d,fizika-9-mashq-daftari.pdf,48,3.6,3.6/1,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B03-M05,mashq-3-5.html#F9-W03-06-T01
+F9-W03-06-T02-a,fizika-9-mashq-daftari.pdf,49,3.6,3.6/2,a,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B03-M05,mashq-3-5.html#F9-W03-06-T02
+F9-W03-06-T02-b,fizika-9-mashq-daftari.pdf,49,3.6,3.6/2,b,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B03-M05,mashq-3-5.html#F9-W03-06-T02
+F9-W03-06-T03,fizika-9-mashq-daftari.pdf,49,3.6,3.6/3,,jadval,Amaliy,o‘zini baholash,,,F9-B03-M05,mashq-3-5.html#F9-W03-06-T03
+F9-W03-06-T04,fizika-9-mashq-daftari.pdf,49,3.6,3.6/4,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B03-M05,mashq-3-5.html#F9-W03-06-T04
+F9-W04-01-T01,fizika-9-mashq-daftari.pdf,52,4.1,4.1/1,,chizma va grafik,Diqqat,o‘zini baholash,,,F9-B04-M01,mashq-4-1.html#F9-W04-01-T01
+F9-W04-01-T02,fizika-9-mashq-daftari.pdf,52,4.1,4.1/2,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M01,mashq-4-1.html#F9-W04-01-T02
+F9-W04-01-T03-a,fizika-9-mashq-daftari.pdf,52,4.1,4.1/3,a,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M01,mashq-4-1.html#F9-W04-01-T03
+F9-W04-01-T03-b,fizika-9-mashq-daftari.pdf,52,4.1,4.1/3,b,hisoblash,Amaliy,avtomatik,mN,±1 %,F9-B04-M01,mashq-4-1.html#F9-W04-01-T03
+F9-W04-01-T03-d,fizika-9-mashq-daftari.pdf,52,4.1,4.1/3,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M01,mashq-4-1.html#F9-W04-01-T03
+F9-W04-01-T04,fizika-9-mashq-daftari.pdf,53,4.1,4.1/4,,hisoblash,Amaliy,avtomatik,N/m,±3 %,F9-B04-M01,mashq-4-1.html#F9-W04-01-T04
+F9-W04-01-T05-a,fizika-9-mashq-daftari.pdf,53,4.1,4.1/5,a,hisoblash,Murakkab,avtomatik,mm,±2 %,F9-B04-M01,mashq-4-1.html#F9-W04-01-T05
+F9-W04-01-T05-b,fizika-9-mashq-daftari.pdf,53,4.1,4.1/5,b,hisoblash,Murakkab,avtomatik,marta,±2 %,F9-B04-M01,mashq-4-1.html#F9-W04-01-T05
+F9-W04-01-T05-d,fizika-9-mashq-daftari.pdf,53,4.1,4.1/5,d,hisoblash,Murakkab,avtomatik,J,±1 %,F9-B04-M01,mashq-4-1.html#F9-W04-01-T05
+F9-W04-02-T01,fizika-9-mashq-daftari.pdf,54,4.2,4.2/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T01
+F9-W04-02-T02-a,fizika-9-mashq-daftari.pdf,54,4.2,4.2/2,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T02
+F9-W04-02-T02-b,fizika-9-mashq-daftari.pdf,54,4.2,4.2/2,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T02
+F9-W04-02-T02-d,fizika-9-mashq-daftari.pdf,54,4.2,4.2/2,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T02
+F9-W04-02-T03-a,fizika-9-mashq-daftari.pdf,54,4.2,4.2/3,a,hisoblash,Amaliy,avtomatik,mm; mm; mm,±1 %,F9-B04-M02,mashq-4-2.html#F9-W04-02-T03
+F9-W04-02-T03-b,fizika-9-mashq-daftari.pdf,54,4.2,4.2/3,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T03
+F9-W04-02-T03-d,fizika-9-mashq-daftari.pdf,54,4.2,4.2/3,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T03
+F9-W04-02-T04-a,fizika-9-mashq-daftari.pdf,55,4.2,4.2/4,a,hisoblash,Murakkab,avtomatik,m,±1 %,F9-B04-M02,mashq-4-2.html#F9-W04-02-T04
+F9-W04-02-T04-b,fizika-9-mashq-daftari.pdf,55,4.2,4.2/4,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B04-M02,mashq-4-2.html#F9-W04-02-T04
+F9-W04-03-T01,fizika-9-mashq-daftari.pdf,55,4.3,4.3/1,,jadval,Diqqat,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T01
+F9-W04-03-T02-a,fizika-9-mashq-daftari.pdf,56,4.3,4.3/2,a,jadval,Amaliy,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T02
+F9-W04-03-T02-b,fizika-9-mashq-daftari.pdf,56,4.3,4.3/2,b,jadval,Amaliy,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T02
+F9-W04-03-T02-d,fizika-9-mashq-daftari.pdf,56,4.3,4.3/2,d,jadval,Amaliy,avtomatik,°C,±2 %,F9-B04-M03,mashq-4-3.html#F9-W04-03-T02
+F9-W04-03-T03-a,fizika-9-mashq-daftari.pdf,56,4.3,4.3/3,a,tushuntirish,Murakkab,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T03
+F9-W04-03-T03-b,fizika-9-mashq-daftari.pdf,56,4.3,4.3/3,b,tushuntirish,Murakkab,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T03
+F9-W04-03-T03-d,fizika-9-mashq-daftari.pdf,56,4.3,4.3/3,d,tushuntirish,Murakkab,o‘zini baholash,,,F9-B04-M03,mashq-4-3.html#F9-W04-03-T03
+F9-W04-04-T01-a,fizika-9-mashq-daftari.pdf,57,4.4,4.4/1,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-04-T01
+F9-W04-04-T01-b,fizika-9-mashq-daftari.pdf,57,4.4,4.4/1,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-04-T01
+F9-W04-04-T01-d,fizika-9-mashq-daftari.pdf,57,4.4,4.4/1,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-04-T01
+F9-W04-04-T01-e,fizika-9-mashq-daftari.pdf,57,4.4,4.4/1,e,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-04-T01
+F9-W04-04-T02,fizika-9-mashq-daftari.pdf,57,4.4,4.4/2,,hisoblash,Diqqat,avtomatik,MPa; ,±3 %,F9-B04-M04,mashq-4-4.html#F9-W04-04-T02
+F9-W04-04-T03,fizika-9-mashq-daftari.pdf,57,4.4,4.4/3,,hisoblash,Amaliy,avtomatik,GPa,±2 %,F9-B04-M04,mashq-4-4.html#F9-W04-04-T03
+F9-W04-04-T04,fizika-9-mashq-daftari.pdf,57,4.4,4.4/4,,hisoblash,Amaliy,avtomatik,mm,±2 %,F9-B04-M04,mashq-4-4.html#F9-W04-04-T04
+F9-W04-04-T05-a,fizika-9-mashq-daftari.pdf,57,4.4,4.4/5,a,hisoblash,Murakkab,avtomatik,MPa,±2 %,F9-B04-M04,mashq-4-4.html#F9-W04-04-T05
+F9-W04-04-T05-b,fizika-9-mashq-daftari.pdf,57,4.4,4.4/5,b,hisoblash,Murakkab,avtomatik,cm²,±2 %,F9-B04-M04,mashq-4-4.html#F9-W04-04-T05
+F9-W04-04-T05-d,fizika-9-mashq-daftari.pdf,57,4.4,4.4/5,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-04-T05
+F9-W04-05-T01,fizika-9-mashq-daftari.pdf,58,4.5,4.5/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-05-T01
+F9-W04-05-T02-a,fizika-9-mashq-daftari.pdf,58,4.5,4.5/2,a,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-05-T02
+F9-W04-05-T02-b,fizika-9-mashq-daftari.pdf,58,4.5,4.5/2,b,hisoblash,Amaliy,avtomatik,MPa,±1 %,F9-B04-M04,mashq-4-4.html#F9-W04-05-T02
+F9-W04-05-T02-d,fizika-9-mashq-daftari.pdf,58,4.5,4.5/2,d,hisoblash,Amaliy,avtomatik,GPa,±3 %,F9-B04-M04,mashq-4-4.html#F9-W04-05-T02
+F9-W04-05-T02-e,fizika-9-mashq-daftari.pdf,58,4.5,4.5/2,e,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-05-T02
+F9-W04-05-T03,fizika-9-mashq-daftari.pdf,59,4.5,4.5/3,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B04-M04,mashq-4-4.html#F9-W04-05-T03
+F9-W04-06-T01-a,fizika-9-mashq-daftari.pdf,60,4.6,4.6/1,a,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M05,mashq-4-5.html#F9-W04-06-T01
+F9-W04-06-T01-b,fizika-9-mashq-daftari.pdf,60,4.6,4.6/1,b,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M05,mashq-4-5.html#F9-W04-06-T01
+F9-W04-06-T01-d,fizika-9-mashq-daftari.pdf,60,4.6,4.6/1,d,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M05,mashq-4-5.html#F9-W04-06-T01
+F9-W04-06-T02,fizika-9-mashq-daftari.pdf,60,4.6,4.6/2,,hisoblash,Amaliy,avtomatik,kJ,±1 %,F9-B04-M05,mashq-4-5.html#F9-W04-06-T02
+F9-W04-06-T03,fizika-9-mashq-daftari.pdf,60,4.6,4.6/3,,hisoblash,Amaliy,avtomatik,kg,±1 %,F9-B04-M05,mashq-4-5.html#F9-W04-06-T03
+F9-W04-06-T04-a,fizika-9-mashq-daftari.pdf,60,4.6,4.6/4,a,hisoblash,Murakkab,avtomatik,kJ,±1.6 %,F9-B04-M05,mashq-4-5.html#F9-W04-06-T04
+F9-W04-06-T04-b,fizika-9-mashq-daftari.pdf,60,4.6,4.6/4,b,hisoblash,Murakkab,avtomatik,kJ,±1 %,F9-B04-M05,mashq-4-5.html#F9-W04-06-T04
+F9-W04-06-T04-d,fizika-9-mashq-daftari.pdf,60,4.6,4.6/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B04-M05,mashq-4-5.html#F9-W04-06-T04
+F9-W04-07-T01,fizika-9-mashq-daftari.pdf,61,4.7,4.7/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B04-M06,mashq-4-6.html#F9-W04-07-T01
+F9-W04-07-T02-a,fizika-9-mashq-daftari.pdf,62,4.7,4.7/2,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B04-M06,mashq-4-6.html#F9-W04-07-T02
+F9-W04-07-T02-b,fizika-9-mashq-daftari.pdf,62,4.7,4.7/2,b,chizma va grafik,Amaliy,avtomatik,°C,±1.1 %,F9-B04-M06,mashq-4-6.html#F9-W04-07-T02
+F9-W04-07-T02-d,fizika-9-mashq-daftari.pdf,62,4.7,4.7/2,d,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B04-M06,mashq-4-6.html#F9-W04-07-T02
+F9-W04-07-T03,fizika-9-mashq-daftari.pdf,62,4.7,4.7/3,,hisoblash,Amaliy,avtomatik,min,±1 %,F9-B04-M06,mashq-4-6.html#F9-W04-07-T03
+F9-W04-07-T04,fizika-9-mashq-daftari.pdf,62,4.7,4.7/4,,hisoblash,Murakkab,avtomatik,W,±1 %,F9-B04-M06,mashq-4-6.html#F9-W04-07-T04
+F9-W04-08-T01,fizika-9-mashq-daftari.pdf,63,4.8,4.8/1,,jadval,Diqqat,o‘zini baholash,,,F9-B04-M06,mashq-4-6.html#F9-W04-08-T01
+F9-W04-08-T02-a,fizika-9-mashq-daftari.pdf,64,4.8,4.8/2,a,hisoblash,Amaliy,avtomatik,°C; s,±3 %,F9-B04-M06,mashq-4-6.html#F9-W04-08-T02
+F9-W04-08-T02-b,fizika-9-mashq-daftari.pdf,64,4.8,4.8/2,b,hisoblash,Amaliy,avtomatik,kJ/kg,±2 %,F9-B04-M06,mashq-4-6.html#F9-W04-08-T02
+F9-W04-08-T02-d,fizika-9-mashq-daftari.pdf,64,4.8,4.8/2,d,hisoblash,Amaliy,avtomatik,J/(kg·K),±3 %,F9-B04-M06,mashq-4-6.html#F9-W04-08-T02
+F9-W04-08-T03,fizika-9-mashq-daftari.pdf,64,4.8,4.8/3,,hisoblash,Murakkab,avtomatik,°C,±1 %,F9-B04-M06,mashq-4-6.html#F9-W04-08-T03
+F9-W04-09-T01-a,fizika-9-mashq-daftari.pdf,65,4.9,4.9/1,a,hisoblash,Diqqat,avtomatik,%,±1 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T01
+F9-W04-09-T01-b,fizika-9-mashq-daftari.pdf,65,4.9,4.9/1,b,hisoblash,Diqqat,avtomatik,°C,±2 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T01
+F9-W04-09-T01-d,fizika-9-mashq-daftari.pdf,65,4.9,4.9/1,d,hisoblash,Diqqat,avtomatik,%,±1 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T01
+F9-W04-09-T02-a,fizika-9-mashq-daftari.pdf,66,4.9,4.9/2,a,hisoblash,Amaliy,avtomatik,%,±1.6 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T02
+F9-W04-09-T02-b,fizika-9-mashq-daftari.pdf,66,4.9,4.9/2,b,hisoblash,Amaliy,avtomatik,g/m³,±1 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T02
+F9-W04-09-T02-d,fizika-9-mashq-daftari.pdf,66,4.9,4.9/2,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B04-M07,mashq-4-7.html#F9-W04-09-T02
+F9-W04-09-T03,fizika-9-mashq-daftari.pdf,66,4.9,4.9/3,,hisoblash,Amaliy,avtomatik,g,±1 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T03
+F9-W04-09-T04-a,fizika-9-mashq-daftari.pdf,66,4.9,4.9/4,a,hisoblash,Murakkab,avtomatik,%,±3 %,F9-B04-M07,mashq-4-7.html#F9-W04-09-T04
+F9-W04-09-T04-b,fizika-9-mashq-daftari.pdf,66,4.9,4.9/4,b,hisoblash,Murakkab,o‘zini baholash,,,F9-B04-M07,mashq-4-7.html#F9-W04-09-T04
+F9-W04-09-T04-d,fizika-9-mashq-daftari.pdf,66,4.9,4.9/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B04-M07,mashq-4-7.html#F9-W04-09-T04
+F9-W05-01-T01,fizika-9-mashq-daftari.pdf,69,5.1,5.1/1,,hisoblash,Diqqat,avtomatik,s; s; s; m,±2 %,F9-B05-M01,mashq-5-1.html#F9-W05-01-T01
+F9-W05-01-T02,fizika-9-mashq-daftari.pdf,69,5.1,5.1/2,,hisoblash,Diqqat,avtomatik,km,±3 %,F9-B05-M01,mashq-5-1.html#F9-W05-01-T02
+F9-W05-01-T03,fizika-9-mashq-daftari.pdf,70,5.1,5.1/3,,hisoblash,Amaliy,avtomatik,km,±1 %,F9-B05-M01,mashq-5-1.html#F9-W05-01-T03
+F9-W05-01-T04-a,fizika-9-mashq-daftari.pdf,70,5.1,5.1/4,a,hisoblash,Amaliy,avtomatik,m/s,±2 %,F9-B05-M01,mashq-5-1.html#F9-W05-01-T04
+F9-W05-01-T04-b,fizika-9-mashq-daftari.pdf,70,5.1,5.1/4,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B05-M01,mashq-5-1.html#F9-W05-01-T04
+F9-W05-01-T05,fizika-9-mashq-daftari.pdf,70,5.1,5.1/5,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B05-M01,mashq-5-1.html#F9-W05-01-T05
+F9-W05-02-T01-a,fizika-9-mashq-daftari.pdf,71,5.2,5.2/1,a,hisoblash,Diqqat,avtomatik,°,±2 %,F9-B05-M02,mashq-5-2.html#F9-W05-02-T01
+F9-W05-02-T01-b,fizika-9-mashq-daftari.pdf,71,5.2,5.2/1,b,hisoblash,Diqqat,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T01
+F9-W05-02-T01-d,fizika-9-mashq-daftari.pdf,71,5.2,5.2/1,d,hisoblash,Diqqat,avtomatik,°,±2 %,F9-B05-M02,mashq-5-2.html#F9-W05-02-T01
+F9-W05-02-T02-a,fizika-9-mashq-daftari.pdf,71,5.2,5.2/2,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T02
+F9-W05-02-T02-b,fizika-9-mashq-daftari.pdf,71,5.2,5.2/2,b,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T02
+F9-W05-02-T02-d,fizika-9-mashq-daftari.pdf,71,5.2,5.2/2,d,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T02
+F9-W05-02-T03,fizika-9-mashq-daftari.pdf,71,5.2,5.2/3,,hisoblash,Amaliy,avtomatik,cm,±1.2 %,F9-B05-M02,mashq-5-2.html#F9-W05-02-T03
+F9-W05-02-T04-a,fizika-9-mashq-daftari.pdf,72,5.2,5.2/4,a,hisoblash,Murakkab,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T04
+F9-W05-02-T04-b,fizika-9-mashq-daftari.pdf,72,5.2,5.2/4,b,hisoblash,Murakkab,avtomatik,°,±2 %,F9-B05-M02,mashq-5-2.html#F9-W05-02-T04
+F9-W05-02-T04-d,fizika-9-mashq-daftari.pdf,72,5.2,5.2/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B05-M02,mashq-5-2.html#F9-W05-02-T04
+F9-W05-03-T01,fizika-9-mashq-daftari.pdf,73,5.3,5.3/1,,chizma va grafik,Diqqat,o‘zini baholash,,,F9-B05-M03,mashq-5-3.html#F9-W05-03-T01
+F9-W05-03-T02-a,fizika-9-mashq-daftari.pdf,73,5.3,5.3/2,a,hisoblash,Amaliy,avtomatik,°,±1 %,F9-B05-M03,mashq-5-3.html#F9-W05-03-T02
+F9-W05-03-T02-b,fizika-9-mashq-daftari.pdf,73,5.3,5.3/2,b,hisoblash,Amaliy,avtomatik,m/s,±1 %,F9-B05-M03,mashq-5-3.html#F9-W05-03-T02
+F9-W05-03-T03-a,fizika-9-mashq-daftari.pdf,73,5.3,5.3/3,a,hisoblash,Amaliy,o‘zini baholash,,,F9-B05-M03,mashq-5-3.html#F9-W05-03-T03
+F9-W05-03-T03-b,fizika-9-mashq-daftari.pdf,73,5.3,5.3/3,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B05-M03,mashq-5-3.html#F9-W05-03-T03
+F9-W05-03-T03-d,fizika-9-mashq-daftari.pdf,73,5.3,5.3/3,d,hisoblash,Amaliy,avtomatik,,±3 %,F9-B05-M03,mashq-5-3.html#F9-W05-03-T03
+F9-W05-03-T04,fizika-9-mashq-daftari.pdf,74,5.3,5.3/4,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B05-M03,mashq-5-3.html#F9-W05-03-T04
+F9-W05-04-T01-a,fizika-9-mashq-daftari.pdf,75,5.4,5.4/1,a,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B05-M04,mashq-5-4.html#F9-W05-04-T01
+F9-W05-04-T01-b,fizika-9-mashq-daftari.pdf,75,5.4,5.4/1,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B05-M04,mashq-5-4.html#F9-W05-04-T01
+F9-W05-04-T01-d,fizika-9-mashq-daftari.pdf,75,5.4,5.4/1,d,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B05-M04,mashq-5-4.html#F9-W05-04-T01
+F9-W05-04-T01-e,fizika-9-mashq-daftari.pdf,75,5.4,5.4/1,e,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B05-M04,mashq-5-4.html#F9-W05-04-T01
+F9-W05-04-T02-a,fizika-9-mashq-daftari.pdf,75,5.4,5.4/2,a,hisoblash,Amaliy,avtomatik,°,±2.2 %,F9-B05-M04,mashq-5-4.html#F9-W05-04-T02
+F9-W05-04-T02-b,fizika-9-mashq-daftari.pdf,75,5.4,5.4/2,b,hisoblash,Amaliy,avtomatik,°,±2.4 %,F9-B05-M04,mashq-5-4.html#F9-W05-04-T02
+F9-W05-04-T02-d,fizika-9-mashq-daftari.pdf,75,5.4,5.4/2,d,hisoblash,Amaliy,o‘zini baholash,,,F9-B05-M04,mashq-5-4.html#F9-W05-04-T02
+F9-W05-04-T03-a,fizika-9-mashq-daftari.pdf,76,5.4,5.4/3,a,hisoblash,Amaliy,avtomatik,°,±1 %,F9-B05-M04,mashq-5-4.html#F9-W05-04-T03
+F9-W05-04-T03-b,fizika-9-mashq-daftari.pdf,76,5.4,5.4/3,b,hisoblash,Amaliy,avtomatik,ms,±3 %,F9-B05-M04,mashq-5-4.html#F9-W05-04-T03
+F9-W05-04-T04,fizika-9-mashq-daftari.pdf,76,5.4,5.4/4,,hisoblash,Murakkab,avtomatik,°,±1 %,F9-B05-M04,mashq-5-4.html#F9-W05-04-T04
+F9-W05-05-T01,fizika-9-mashq-daftari.pdf,77,5.5,5.5/1,,hisoblash,Diqqat,avtomatik,dptr; dptr; cm; cm,±3 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T01
+F9-W05-05-T02,fizika-9-mashq-daftari.pdf,77,5.5,5.5/2,,hisoblash,Amaliy,avtomatik,cm,±2 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T02
+F9-W05-05-T03-a,fizika-9-mashq-daftari.pdf,77,5.5,5.5/3,a,hisoblash,Amaliy,avtomatik,cm,±1 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T03
+F9-W05-05-T03-b,fizika-9-mashq-daftari.pdf,77,5.5,5.5/3,b,hisoblash,Amaliy,avtomatik,dptr,±2 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T03
+F9-W05-05-T04-a,fizika-9-mashq-daftari.pdf,77,5.5,5.5/4,a,hisoblash,Murakkab,avtomatik,dptr,±2 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T04
+F9-W05-05-T04-b,fizika-9-mashq-daftari.pdf,77,5.5,5.5/4,b,hisoblash,Murakkab,avtomatik,cm,±2 %,F9-B05-M05,mashq-5-5.html#F9-W05-05-T04
+F9-W05-05-T04-d,fizika-9-mashq-daftari.pdf,77,5.5,5.5/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B05-M05,mashq-5-5.html#F9-W05-05-T04
+F9-W05-06-T01-a,fizika-9-mashq-daftari.pdf,78,5.6,5.6/1,a,chizma va grafik,Diqqat,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T01
+F9-W05-06-T01-b,fizika-9-mashq-daftari.pdf,78,5.6,5.6/1,b,chizma va grafik,Diqqat,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T01
+F9-W05-06-T02-a,fizika-9-mashq-daftari.pdf,79,5.6,5.6/2,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T02
+F9-W05-06-T02-b,fizika-9-mashq-daftari.pdf,79,5.6,5.6/2,b,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T02
+F9-W05-06-T03-a,fizika-9-mashq-daftari.pdf,79,5.6,5.6/3,a,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T03
+F9-W05-06-T03-b,fizika-9-mashq-daftari.pdf,79,5.6,5.6/3,b,chizma va grafik,Amaliy,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T03
+F9-W05-06-T04-a,fizika-9-mashq-daftari.pdf,80,5.6,5.6/4,a,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T04
+F9-W05-06-T04-b,fizika-9-mashq-daftari.pdf,80,5.6,5.6/4,b,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-06-T04
+F9-W05-07-T01,fizika-9-mashq-daftari.pdf,80,5.7,5.7/1,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-07-T01
+F9-W05-07-T02,fizika-9-mashq-daftari.pdf,81,5.7,5.7/2,,hisoblash,Amaliy,avtomatik,cm; ,±2 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T02
+F9-W05-07-T03,fizika-9-mashq-daftari.pdf,81,5.7,5.7/3,,hisoblash,Amaliy,avtomatik,cm; ,±2 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T03
+F9-W05-07-T04,fizika-9-mashq-daftari.pdf,81,5.7,5.7/4,,hisoblash,Amaliy,avtomatik,dptr; cm,±2 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T04
+F9-W05-07-T05-a,fizika-9-mashq-daftari.pdf,81,5.7,5.7/5,a,hisoblash,Murakkab,avtomatik,,±2 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T05
+F9-W05-07-T05-b,fizika-9-mashq-daftari.pdf,81,5.7,5.7/5,b,hisoblash,Murakkab,avtomatik,m,±2 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T05
+F9-W05-07-T05-d,fizika-9-mashq-daftari.pdf,81,5.7,5.7/5,d,hisoblash,Murakkab,avtomatik,dptr,±1 %,F9-B05-M06,mashq-5-6.html#F9-W05-07-T05
+F9-W05-07-T05-e,fizika-9-mashq-daftari.pdf,81,5.7,5.7/5,e,hisoblash,Murakkab,o‘zini baholash,,,F9-B05-M06,mashq-5-6.html#F9-W05-07-T05
+F9-W05-08-T01,fizika-9-mashq-daftari.pdf,82,5.8,5.8/1,,jadval,Diqqat,o‘zini baholash,,,F9-B05-M07,mashq-5-7.html#F9-W05-08-T01
+F9-W05-08-T02,fizika-9-mashq-daftari.pdf,83,5.8,5.8/2,,hisoblash,Amaliy,avtomatik,dptr; dptr; dptr,±2 %,F9-B05-M07,mashq-5-7.html#F9-W05-08-T02
+F9-W05-08-T03,fizika-9-mashq-daftari.pdf,83,5.8,5.8/3,,jadval,Murakkab,o‘zini baholash,,,F9-B05-M07,mashq-5-7.html#F9-W05-08-T03
+F9-W05-09-T01,fizika-9-mashq-daftari.pdf,83,5.9,5.9/1,,hisoblash,Diqqat,avtomatik,marta; cm; dptr,±3 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T01
+F9-W05-09-T02-a,fizika-9-mashq-daftari.pdf,83,5.9,5.9/2,a,hisoblash,Amaliy,avtomatik,marta,±2 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T02
+F9-W05-09-T02-b,fizika-9-mashq-daftari.pdf,83,5.9,5.9/2,b,hisoblash,Amaliy,avtomatik,mm,±2 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T02
+F9-W05-09-T03,fizika-9-mashq-daftari.pdf,84,5.9,5.9/3,,hisoblash,Amaliy,avtomatik,cm; cm,±2 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T03
+F9-W05-09-T04-a,fizika-9-mashq-daftari.pdf,84,5.9,5.9/4,a,hisoblash,Murakkab,avtomatik,,±3 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T04
+F9-W05-09-T04-b,fizika-9-mashq-daftari.pdf,84,5.9,5.9/4,b,hisoblash,Murakkab,avtomatik,mm,±1.5 %,F9-B05-M07,mashq-5-7.html#F9-W05-09-T04
+F9-W05-09-T04-d,fizika-9-mashq-daftari.pdf,84,5.9,5.9/4,d,hisoblash,Murakkab,o‘zini baholash,,,F9-B05-M07,mashq-5-7.html#F9-W05-09-T04
+F9-W06-01-T01-a,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,a,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T01-b,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,b,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T01-d,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,d,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T01-e,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,e,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T01-f,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,f,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T01-g,fizika-9-mashq-daftari.pdf,85,6.1,6.1/1,g,tushuntirish,Diqqat,avtomatik,,so‘z,F9-B06-M01,mashq-6-1.html#F9-W06-01-T01
+F9-W06-01-T02,fizika-9-mashq-daftari.pdf,85,6.1,6.1/2,,tushuntirish,Diqqat,o‘zini baholash,,,F9-B06-M01,mashq-6-1.html#F9-W06-01-T02
+F9-W06-01-T03,fizika-9-mashq-daftari.pdf,86,6.1,6.1/3,,jadval,Amaliy,o‘zini baholash,,,F9-B06-M01,mashq-6-1.html#F9-W06-01-T03
+F9-W06-01-T04-a,fizika-9-mashq-daftari.pdf,86,6.1,6.1/4,a,hisoblash,Amaliy,avtomatik,h,±1 %,F9-B06-M01,mashq-6-1.html#F9-W06-01-T04
+F9-W06-01-T04-b,fizika-9-mashq-daftari.pdf,86,6.1,6.1/4,b,hisoblash,Amaliy,o‘zini baholash,,,F9-B06-M01,mashq-6-1.html#F9-W06-01-T04
+F9-W06-01-T04-d,fizika-9-mashq-daftari.pdf,86,6.1,6.1/4,d,hisoblash,Amaliy,avtomatik,h,±1 %,F9-B06-M01,mashq-6-1.html#F9-W06-01-T04
+F9-W06-01-T05,fizika-9-mashq-daftari.pdf,86,6.1,6.1/5,,tushuntirish,Murakkab,o‘zini baholash,,,F9-B06-M01,mashq-6-1.html#F9-W06-01-T05
+F9-W06-02-T01,fizika-9-mashq-daftari.pdf,87,6.2,6.2/1,,jadval,Diqqat,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T01
+F9-W06-02-T02-a,fizika-9-mashq-daftari.pdf,87,6.2,6.2/2,a,tushuntirish,Amaliy,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T02
+F9-W06-02-T02-b,fizika-9-mashq-daftari.pdf,87,6.2,6.2/2,b,tushuntirish,Amaliy,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T02
+F9-W06-02-T02-d,fizika-9-mashq-daftari.pdf,87,6.2,6.2/2,d,tushuntirish,Amaliy,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T02
+F9-W06-02-T03,fizika-9-mashq-daftari.pdf,88,6.2,6.2/3,,jadval,Amaliy,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T03
+F9-W06-02-T04-a,fizika-9-mashq-daftari.pdf,88,6.2,6.2/4,a,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T04
+F9-W06-02-T04-b,fizika-9-mashq-daftari.pdf,88,6.2,6.2/4,b,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T04
+F9-W06-02-T04-d,fizika-9-mashq-daftari.pdf,88,6.2,6.2/4,d,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T04
+F9-W06-02-T04-e,fizika-9-mashq-daftari.pdf,88,6.2,6.2/4,e,chizma va grafik,Murakkab,o‘zini baholash,,,F9-B06-M02,mashq-6-2.html#F9-W06-02-T04

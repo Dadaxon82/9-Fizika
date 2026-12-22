@@ -47,7 +47,7 @@ def main():
         # <base href="/Umumiy-fizika/"> (404.html) havola emas; 404.html sayt ildizida turgani uchun nisbiy yo'llar
         # baribir shu papkaga bog'lanadi. Boshqa "/..." havolalar GitHub Pages loyiha saytida buziladi — ular xato sifatida chiqadi.
         links = re.sub(r"<base\b[^>]*>", "", txt)
-        for attr, url in re.findall(r'\b(href|src)="([^"]+)"', links):
+        for attr, url in re.findall(r'(?<![\w-])(href|src)="([^"]+)"', links):
             url = html.unescape(url)
             if re.match(r"^(https?:|//|mailto:|tel:|data:|javascript:)", url):
                 continue

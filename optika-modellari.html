@@ -7,7 +7,7 @@
 <meta name="description" content="9-sinf Fizika elektron darsligi ilovasi: geometrik optika bo‘yicha interaktiv 3D simulyatsiya — kamalak, yupqa linzada tasvir yasash, linza formulasi, optik skam’ya, ko‘z nuqsonlari, to‘la ichki qaytish va qutblanish.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <script>(function(c,q){c.add('solo');if(/[?&]embed=1/.test(q))c.add('embed');})(document.documentElement.classList,location.search);</script>
-<script src="js/alifbo.js?v=22"></script>
+<script src="js/eski-alifbo.js?v=22"></script>
 <link rel="stylesheet" href="vendor/fonts/fonts.css?v=22">
 <style>
 :root{
@@ -135,6 +135,7 @@ body.intro #soloNav,body.cinema #soloNav{display:none!important}
 @media (max-aspect-ratio:1/1),(max-width:520px){#side{left:8px;right:8px;top:auto;bottom:8px;width:auto;height:46%}#side h2{font-size:20px}#sideInner{padding:12px 12px 14px}#toast{max-width:calc(100% - 70px)}html.solo-multi #soloNav{max-width:calc(100% - 66px)}}
 /* «Harakatni kamaytirish» (prefers-reduced-motion): o'tish va animatsiyalar o'chiriladi */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}#loader .ring{animation:none}}
+input[type="checkbox"]{width:24px;height:24px}
 </style>
 </head>
 <body class="intro">
@@ -458,7 +459,7 @@ defStation({id:'kamalak',num:'Kirish',name:'Kamalak: tomchidagi sinish va qaytis
  panel(){return `<div class="kicker">Kirish · Kamalak</div><h2>Kamalak: tomchida sinish va qaytish</h2>
 <p>Quyosh nuri suv tomchisiga kirishda sinadi, tomchining orqa devoridan qaytadi va chiqishda yana sinadi. Sindirish ko‘rsatkichi to‘lqin uzunligiga bog‘liq (<b>dispersiya</b>), shuning uchun ranglar turli burchak ostida chiqadi.</p>
 <div class="card"><h4>Nur</h4>
-<label class="lbl">Nishon masofasi b/R <b id="kBv"></b></label><input type="range" id="kB" min="0" max="0.99" step="0.005">
+<label class="lbl">Nishon masofasi b/R <b id="kBv"></b></label><input type="range" id="kB" aria-label="Nişon masofasi b/R" min="0" max="0.99" step="0.005">
 <div class="seg" id="kMode"><button class="btn" data-v="oq">Oq nur</button><button class="btn" data-v="qizil">Qizil</button><button class="btn" data-v="binafsha">Binafsha</button></div>
 <div class="seg" id="kK"><button class="btn" data-v="1">Birlamchi (1 qaytish)</button><button class="btn" data-v="2">Ikkilamchi (2 qaytish)</button></div>
 <label class="chk"><input type="checkbox" id="kMany">Ko‘p parallel nurlar</label>
