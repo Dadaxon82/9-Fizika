@@ -4,7 +4,7 @@
 (() => {
   const EXC = new Set(['push', 'pull', 'touch', 'match', 'batch', 'watch', 'fresh', 'english', 'chip', 'cmos', 'avalanche', 'datasheet', 'datasheets', 'latch', 'matching', 'punch', 'trench', 'manchester', 'vishay', 'flash', 'cache', 'chrome', 'chat', 'chatgpt', 'shift', 'schottky', 'shockley', 'mosfet', 'nanohub', 'bench', 'search', 'switch', 'patch', 'branch', 'each', 'hash', 'bash', 'shell', 'check', 'chart', 'child', 'tech', 'much', 'such', 'which', 'machine', 'shared']);
   const toNew = s => String(s).replace(/[A-Za-zÀ-ž‘ʻ'`]+/g, w => {
-    if (EXC.has(w.toLowerCase().replace(/[‘ʻ'`]/g, ''))) return w;
+    if (w === 'CH' || EXC.has(w.toLowerCase().replace(/[‘ʻ'`]/g, ''))) return w;
     return w.replace(/([oOgG])[‘ʻ'`]/g, (m, c) => ({ o: 'ö', O: 'Ö', g: 'ğ', G: 'Ğ' })[c])
       .replace(/SH/g, 'Ş').replace(/Sh/g, 'Ş').replace(/sh/g, 'ş')
       .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç');

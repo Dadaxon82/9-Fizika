@@ -1,0 +1,138 @@
+[
+ [
+  "Fizik hisob: yo‘l, ko‘chish, vaqt",
+  "Node.js, brauzersiz",
+  "9 ta sinov xatosiz",
+  "9 tadan 9 tasi o‘tdi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Laboratoriya namoyishi: 11 qadam, ovoz bilan",
+  "Kompyuterdagi Chrome",
+  "Ovoz tugagach keyingi qadam, oxirida boshlang‘ich holat",
+  "Shunday bo‘ldi; pauza, to‘xtatish va til almashtirish ishladi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Mustaqil tajriba: to‘rt xil yo‘l",
+  "Kompyuterdagi Chrome",
+  "To‘g‘ri o‘qish yoziladi, noto‘g‘risi qaytariladi",
+  "To‘rt qator yozildi, xato son qaytarildi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Pauza, CSV fayl, natijaning saqlanishi",
+  "Kompyuterdagi Chrome",
+  "Uchalasi ishlaydi",
+  "Uchalasi ishladi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "3D o‘rniga ustdan ko‘rinish",
+  "Kompyuterdagi Chrome",
+  "Tajriba 3D siz ham bajariladi",
+  "Bajarildi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Internetsiz ishlash",
+  "Kompyuterdagi Chrome",
+  "Sahifa va laboratoriya ochiladi",
+  "Ochildi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Test va reja javoblari",
+  "Kompyuterdagi Chrome",
+  "Barcha to‘g‘ri javoblar qabul qilinadi",
+  "Qabul qilindi, test 10/10",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Yechim tekshirgichi: 14 ta topshiriq",
+  "Node.js, brauzersiz",
+  "Namuna yechim o‘tadi, har tipik xato o‘z izohini oladi",
+  "21 tadan 21 sinov o‘tdi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Mashq daftari va Masalalar: 14 ta topshiriq",
+  "Kompyuterdagi Chrome",
+  "Ovozli shart, xato, yordam, tuzatish va yangi vaziyat oxirigacha ishlaydi",
+  "3D da o‘zbekcha va inglizcha, 2D da ruscha o‘tdi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Ekran eni 320 dan 1280 px gacha, uch til",
+  "Kompyuterdagi Chrome",
+  "Sahifa yonga surilmaydi, dasturda xato yo‘q",
+  "90 ta ochilishda xato topilmadi",
+  "Ekran tasviri",
+  "O‘tdi"
+ ],
+ [
+  "Klaviatura bilan ishlash",
+  "Kompyuterdagi Chrome",
+  "Tajribani sichqonchasiz boshlash mumkin",
+  "Yo‘l tanlandi, faraz belgilandi, aravacha yurdi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Qulaylik: axe-core, WCAG 2.2 AA qoidalari",
+  "Kompyuterdagi Chrome",
+  "Avtomatik tekshiruvda xato yo‘q",
+  "Olti sahifada 0 ta xato",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Haqiqiy telefon va planshet",
+  "Haqiqiy qurilma kerak",
+  "Laboratoriya silliq ishlaydi",
+  "Tekshirilmagan",
+  "Yo‘q",
+  "Sinalmadi"
+ ],
+ [
+  "Safari va Firefox brauzerlari",
+  "Haqiqiy qurilma kerak",
+  "Sahifa to‘liq ishlaydi",
+  "Tekshirilmagan",
+  "Yo‘q",
+  "Sinalmadi"
+ ],
+ [
+  "Ovozlarni avtomatik tinglash",
+  "Nutqni taniydigan model",
+  "Shart va laboratoriya gaplari taniladi",
+  "82 ta o‘zbekcha gapdan o‘rtacha 98 % harf mos keldi",
+  "Sinov yozuvi",
+  "O‘tdi"
+ ],
+ [
+  "Ovozlarning tabiiyligi",
+  "O‘quvchi va o‘qituvchi tinglashi kerak",
+  "Talaffuz tushunarli va yoqimli",
+  "Odamlar hali baholamagan",
+  "Yo‘q",
+  "Sinalmadi"
+ ],
+ [
+  "Fizik, metodist, o‘qituvchi va o‘quvchi fikri",
+  "Sinf",
+  "Yozma xulosa olinadi",
+  "Hali so‘ralmagan",
+  "Yo‘q",
+  "Sinalmadi"
+ ]
+]

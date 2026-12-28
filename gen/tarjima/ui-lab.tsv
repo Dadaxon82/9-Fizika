@@ -1,0 +1,137 @@
+To‘g‘ri chiziq	Прямая линия	Straight line
+Burchakli yo‘l	С поворотом	With a turn
+Borib qaytish	Вперёд и назад	Forward and back
+To‘liq aylana	Полная окружность	Full circle
+Yarim aylana	Полуокружность	Semicircle
+O‘z yo‘lim	Мой маршрут	My own route
+Gilam burchagida	В углу коврика	At the corner of the mat
+Gilam o‘rtasida	В середине коврика	In the middle of the mat
+yo‘l ko‘chish modulidan katta bo‘ladi	путь будет больше модуля перемещения	distance will be greater than the magnitude of displacement
+yo‘l ko‘chish moduliga teng bo‘ladi	путь будет равен модулю перемещения	distance will equal the magnitude of displacement
+yo‘l ko‘chish modulidan kichik bo‘ladi	путь будет меньше модуля перемещения	distance will be less than the magnitude of displacement
+Yo‘l ko‘chish modulidan kichik bo‘la oladimi?	Может ли путь быть меньше модуля перемещения?	Can distance be less than the magnitude of displacement?
+Ha, aylana bo‘ylab harakatda	Да, при движении по окружности	Yes, when moving in a circle
+Yo‘q, hech qachon	Нет, никогда	No, never
+Ha, tezlik katta bo‘lsa	Да, если скорость большая	Yes, if the speed is high
+Qachon yo‘l va ko‘chish moduli teng chiqdi?	Когда путь и модуль перемещения оказались равны?	When were distance and the magnitude of displacement equal?
+Aravacha bir yo‘nalishda to‘g‘ri chiziq bo‘ylab yurganda	Когда тележка ехала по прямой в одном направлении	When the cart moved in a straight line in one direction
+Aravacha boshlang‘ich nuqtaga qaytganda	Когда тележка вернулась в начальную точку	When the cart returned to its starting point
+Sanoq boshi o‘zgartirilganda	Когда изменили начало отсчёта	When the origin was changed
+Jadvalda s va |Δr| ustunlarini to‘g‘ri chiziq hamda qaytish qatorlarida solishtiring.	Сравните столбцы s и |Δr| в строках «Прямая линия» и «Вперёд и назад».	Compare the s and |Δr| columns in the straight-line and forward-and-back rows.
+Sanoq boshi boshqa joyga ko‘chirilsa, nima o‘zgaradi?	Что изменится, если перенести начало отсчёта?	What changes if the origin is moved?
+Bosib o‘tilgan yo‘l	Пройденный путь	Distance travelled
+Ko‘chish moduli	Модуль перемещения	Magnitude of displacement
+Faqat nuqtalarning koordinatalari	Только координаты точек	Only the coordinates of the points
+Bir xil yo‘lni ikki xil sanoq boshi bilan takrorlab, x va y ustunlarini s va |Δr| bilan solishtiring.	Повторите один маршрут с двумя началами отсчёта и сравните столбцы x и y со столбцами s и |Δr|.	Repeat one route with two different origins and compare the x and y columns with s and |Δr|.
+Farazim va o‘zgartirgan kattaligim aniq yozilgan	Моя гипотеза и изменяемая величина записаны чётко	My hypothesis and the quantity I changed are clearly written
+Har o‘lchovda son, birlik va aniqlik bor	В каждом измерении есть число, единица и точность	Every measurement has a number, a unit and a precision
+Bog‘lanishni jadval yoki grafik bilan ko‘rsatdim	Я показал связь таблицей или графиком	I showed the relationship with a table or graph
+Farazimni baholadim va tajriba cheklovini yozdim	Я оценил гипотезу и записал ограничение опыта	I evaluated my hypothesis and noted a limit of the experiment
+3D laboratoriya yuklanmoqda…	3D-лаборатория загружается…	Loading the 3D laboratory…
+3D ko‘rinish bu qurilmada ochilmadi. Tajribaning ustdan ko‘rinishi ishlayapti: hisob va asboblar o‘sha-o‘sha.	3D-вид на этом устройстве не открылся. Работает вид сверху: расчёт и приборы те же самые.	The 3D view did not open on this device. The top view works instead, with the same calculations and instruments.
+Avval farazingizni tanlang.	Сначала выберите гипотезу.	Choose your hypothesis first.
+Avval gilamda kamida ikkita nuqta belgilang.	Сначала отметьте на коврике не меньше двух точек.	First mark at least two points on the mat.
+Yo‘l s	Путь s	Distance s
+Ko‘chish moduli |Δr|	Модуль перемещения |Δr|	Magnitude of displacement |Δr|
+B nuqtaning x koordinatasi	Координата x точки B	x coordinate of point B
+B nuqtaning y koordinatasi	Координата y точки B	y coordinate of point B
+Hodometr ekranini yana o‘qing. «Ekran» tugmasi kamerani yaqinlashtiradi.	Ещё раз прочитайте экран одометра. Кнопка «Экран» приближает камеру.	Read the odometer screen again. The “Screen” button moves the camera closer.
+Lupada B nishonining markazi qaysi chiziqda turganini o‘qing. Santimetrni metrga aylantirishni unutmang.	Прочитайте через лупу, на каком делении стоит центр метки B. Не забудьте перевести сантиметры в метры.	Read through the magnifier which line the centre of target B is on. Remember to convert centimetres to metres.
+Koordinatani tanlangan sanoq boshidan o‘lchang. Sanoq boshidan chapda bo‘lsa, x manfiy.	Отсчитывайте координату от выбранного начала. Слева от начала отсчёта x отрицателен.	Measure the coordinate from the chosen origin. To the left of the origin x is negative.
+Koordinatani tanlangan sanoq boshidan o‘lchang. Sanoq boshidan pastda bo‘lsa, y manfiy.	Отсчитывайте координату от выбранного начала. Ниже начала отсчёта y отрицателен.	Measure the coordinate from the chosen origin. Below the origin y is negative.
+son yozing, masalan 1,25 yoki 125 cm.	запишите число, например 1,25 или 125 см.	type a number, for example 1.25 or 125 cm.
+Tizim ko‘rsatadi	Показывает система	The system demonstrates
+O‘zim bajaraman	Выполняю сам	I do it myself
+Ikkinchi rejim namoyish oxirigacha ko‘rilgach ochiladi.	Второй режим откроется, когда вы досмотрите демонстрацию.	The second mode opens after you have watched the whole demonstration.
+Umumiy	Общий вид	Overview
+Tepadan	Сверху	From above
+Ekran	Экран	Screen
+Avval diqqat bilan kuzating	Сначала внимательно посмотрите	Watch carefully first
+Tizim tajribani boshidan oxirigacha o‘zi bajaradi va har qadamni tushuntiradi. Istalgan joyda to‘xtatib, orqaga qaytishingiz mumkin.	Система сама проведёт опыт от начала до конца и объяснит каждый шаг. Можно остановить в любом месте и вернуться назад.	The system carries out the whole experiment and explains each step. You can pause or go back at any point.
+← Oldingi	← Назад	← Back
+❚❚ Pauza	❚❚ Пауза	❚❚ Pause
+▶ Davom	▶ Продолжить	▶ Continue
+Keyingi →	Далее →	Next →
+▶ Namoyishni boshlash	▶ Начать демонстрацию	▶ Start the demonstration
+Matnni ovoz bilan o‘qish	Читать текст вслух	Read the text aloud
+O‘zim bajaraman →	Выполняю сам →	I do it myself →
+Reja	План	Plan
+Harakat	Движение	Motion
+O‘lchash	Измерение	Measure
+Natija	Результат	Result
+1. Yo‘lni tanlang	1. Выберите маршрут	1. Choose a route
+Gilamni bosing: har bosish 10 cm katak tuguniga yangi nuqta qo‘yadi. Topshiriq: yo‘l 1,60 m, ko‘chish moduli 0,80 m bo‘lsin.	Нажимайте на коврик: каждое нажатие ставит новую точку в узел сетки 10 см. Задание: путь 1,60 м, модуль перемещения 0,80 м.	Click the mat: each click puts a new point on the 10 cm grid. Task: distance 1.60 m, magnitude of displacement 0.80 m.
+Nuqtalar soni:	Число точек:	Number of points:
+Nuqta qo‘shish	Добавить точку	Add point
+2. Sharoit	2. Условия	2. Conditions
+Sanoq boshi	Начало отсчёта	Origin
+3. Farazim	3. Моя гипотеза	3. My hypothesis
+Shu harakatda…	При этом движении…	In this motion…
+▶ Aravachani yurgizish	▶ Запустить тележку	▶ Run the cart
+Aravacha yurmoqda. Hodometr va soatni kuzating, kerak bo‘lsa to‘xtatib qarang.	Тележка едет. Следите за одометром и часами, при необходимости остановите.	The cart is moving. Watch the odometer and the clock; pause if you need to.
+A va B nuqtalar ustma-ust tushdi, tasmani tortishga joy yo‘q. Bu holda ko‘chish moduli qancha?	Точки A и B совпали, ленту тянуть некуда. Чему в этом случае равен модуль перемещения?	Points A and B coincide, so there is nowhere to pull the tape. What is the magnitude of displacement now?
+Lupada qizil nishon markazi turgan chiziqni o‘qing. Tasmadagi sonlar santimetrda.	Прочитайте деление, на котором стоит центр красной метки. Числа на ленте в сантиметрах.	Read the line at the centre of the red target. The numbers on the tape are in centimetres.
+Aravacha to‘xtadi. Yo‘lni hodometrdan o‘qing, ko‘chish modulini ruletka bilan o‘lchang.	Тележка остановилась. Путь прочитайте на одометре, модуль перемещения измерьте рулеткой.	The cart has stopped. Read the distance on the odometer and measure the magnitude of displacement with the tape.
+Hodometrni ko‘rish	Посмотреть одометр	View the odometer
+Ruletkani A dan B ga tortish	Протянуть рулетку от A до B	Pull the tape from A to B
+Ko‘chish moduli |Δr|, m	Модуль перемещения |Δr|, м	Magnitude of displacement |Δr|, m
+B nuqta: x, m	Точка B: x, м	Point B: x, m
+B nuqta: y, m	Точка B: y, м	Point B: y, m
+Tekshirish va jadvalga yozish	Проверить и записать в таблицу	Check and add to the table
+Farazingiz tasdiqlandi.	Ваша гипотеза подтвердилась.	Your hypothesis is confirmed.
+Farazingiz tasdiqlanmadi. Sababini xulosada tushuntiring.	Ваша гипотеза не подтвердилась. Объясните причину в выводе.	Your hypothesis is not confirmed. Explain why in your conclusion.
+Topshiriq bajarildi: yo‘l 1,60 m, ko‘chish moduli 0,80 m.	Задание выполнено: путь 1,60 м, модуль перемещения 0,80 м.	Task completed: distance 1.60 m, magnitude of displacement 0.80 m.
+Yangi tajriba	Новый опыт	New trial
+Kamida uch xil yo‘lni tanlab, har biriga faraz yozing.	Выберите не меньше трёх разных маршрутов и к каждому запишите гипотезу.	Choose at least three different routes and state a hypothesis for each.
+Ko‘rsatkichni birinchi urinishda to‘g‘ri o‘qishga harakat qiling: lupani va hodometrni ikki marta tekshiring.	Старайтесь верно прочитать показание с первого раза: дважды проверьте лупу и одометр.	Try to read correctly the first time: check the magnifier and the odometer twice.
+Uchala savolga jadval yoki grafikdan dalil topib javob bering.	Ответьте на все три вопроса, найдя доказательство в таблице или на графике.	Answer all three questions using evidence from the table or graph.
+Xulosani kamida ikki gapda yozing va to‘rt mezon bilan tekshiring.	Запишите вывод не менее чем в двух предложениях и проверьте по четырём критериям.	Write a conclusion of at least two sentences and check it against the four criteria.
+Faraz va reja	Гипотеза и план	Hypothesis and plan
+Tahlil	Анализ	Analysis
+Xulosa	Вывод	Conclusion
+O‘lchov jadvali	Таблица измерений	Table of measurements
+Yo‘l shakli	Форма маршрута	Route
+Hali o‘lchov yo‘q. Kamida uch xil yo‘lni sinang.	Измерений пока нет. Испытайте не меньше трёх маршрутов.	No measurements yet. Try at least three routes.
+v va t qiymatlarini tizim yozadi, qolganini siz o‘qigansiz. Model ideal: takror o‘lchovda bir xil natija chiqadi. Haqiqiy tajribada natijalar biroz farq qiladi.	Значения v и t записывает система, остальное прочитали вы. Модель идеальная: повторное измерение даёт тот же результат. В реальном опыте результаты немного отличаются.	The system records v and t; you read the rest. The model is ideal: repeated measurements give the same result. In a real experiment results vary slightly.
+CSV faylga saqlash	Сохранить в CSV	Save as CSV
+Oxirgi qatorni o‘chirish	Удалить последнюю строку	Delete last row
+Grafik	График	Graph
+Nuqta yonidagi son jadval qatorining raqami.	Число у точки – номер строки таблицы.	The number next to a point is its row in the table.
+Xulosa chiqaring	Сделайте вывод	Draw a conclusion
+Xulosa savollari uch xil yo‘l o‘lchangach ochiladi. Hozircha:	Вопросы откроются после измерения трёх разных маршрутов. Пока:	The questions open after you measure three different routes. So far:
+To‘g‘ri.	Верно.	Correct.
+Dalilga qarang.	Посмотрите на данные.	Look at the evidence.
+Xulosam: farazim, dalilim va tajribaning cheklovi	Мой вывод: гипотеза, доказательство и ограничение опыта	My conclusion: hypothesis, evidence and a limit of the experiment
+O‘zimni tekshiraman	Проверяю себя	I check myself
+Tadqiqot bahosi	Оценка исследования	Investigation score
+ball. Bu dastlabki baho: yozma xulosani o‘qituvchi tekshiradi.	балл. Это предварительная оценка: письменный вывод проверяет учитель.	points. This is a provisional score: the teacher checks your written conclusion.
+Avval namoyishni oxirigacha ko‘ring: shunda jihozlar bilan qanday ishlashni bilib olasiz.	Сначала досмотрите демонстрацию: так вы узнаете, как работать с приборами.	Watch the demonstration to the end first: it shows you how to use the equipment.
+Jihozlar bilan tanishamiz	Знакомимся с приборами	Meet the equipment
+Bu robot-aravacha. Uning o‘rtasida marker bor: u gilamda iz qoldiradi. Aravachaning o‘lchami yo‘lga nisbatan kichik, shuning uchun uni bitta nuqta deb olamiz. Bu nuqta marker uchi.	Это робот-тележка. В середине у неё маркер, который оставляет след на коврике. Тележка мала по сравнению с маршрутом, поэтому считаем её одной точкой. Эта точка – кончик маркера.	This is a robot cart. A marker in its middle leaves a line on the mat. The cart is small compared with its route, so we treat it as a single point: the tip of the marker.
+Hodometr yo‘lni sanaydi	Одометр считает путь	The odometer counts distance
+Orqadagi ekran hodometrdir. U g‘ildirak necha marta aylanganini sanaydi va bosib o‘tilgan yo‘l s ni metrda ko‘rsatadi. Hozir unda nol turibdi.	Экран сзади – это одометр. Он считает обороты колеса и показывает пройденный путь s в метрах. Сейчас на нём ноль.	The screen at the back is the odometer. It counts wheel turns and shows the distance s in metres. Now it reads zero.
+Sanoq sistemasini quramiz	Строим систему отсчёта	Setting up the frame of reference
+Gilamga ikkita chizg‘ich qo‘yamiz: biri x o‘qi, ikkinchisi y o‘qi. Ular tutashgan joy sanoq boshi. Yonida soat turibdi. Sanoq jismi, koordinata o‘qlari va soat birga sanoq sistemasini hosil qiladi.	Кладём на коврик две линейки: одна – ось x, другая – ось y. Место, где они сходятся, – начало отсчёта. Рядом стоят часы. Тело отсчёта, оси координат и часы вместе образуют систему отсчёта.	We place two rulers on the mat: one is the x axis, the other the y axis. They meet at the origin. A clock stands beside them. The reference body, the coordinate axes and the clock together form a frame of reference.
+Boshlang‘ich nuqta	Начальная точка	Starting point
+Aravacha turgan joyga yashil bayroq qo‘yamiz. Bu A nuqta. Uning koordinatalari x = 0 va y = 0.	Там, где стоит тележка, ставим зелёный флажок. Это точка A. Её координаты x = 0 и y = 0.	We put a green flag where the cart stands. This is point A. Its coordinates are x = 0 and y = 0.
+Birinchi bo‘lak	Первый участок	First part
+Aravacha x o‘qi bo‘ylab yurdi. Qizil iz uning trayektoriyasi. Hodometr 0,80 m ni ko‘rsatdi.	Тележка проехала вдоль оси x. Красный след – её траектория. Одометр показал 0,80 м.	The cart moved along the x axis. The red line is its trajectory. The odometer shows 0.80 m.
+Burilish va ikkinchi bo‘lak	Поворот и второй участок	The turn and the second part
+Endi u chapga burilib, yana 0,60 m yurdi. Hodometr bo‘laklarni qo‘shib boradi: 0,80 m + 0,60 m = 1,40 m. Bu bosib o‘tilgan yo‘l.	Теперь она повернула налево и проехала ещё 0,60 м. Одометр складывает участки: 0,80 м + 0,60 м = 1,40 м. Это пройденный путь.	Now it turned left and moved another 0.60 m. The odometer adds the parts: 0.80 m + 0.60 m = 1.40 m. This is the distance travelled.
+Ko‘chish vektori	Вектор перемещения	The displacement vector
+Harakat tugagan joyga qizil bayroq qo‘yamiz: bu B nuqta. A dan B ga to‘g‘ri yo‘nalgan yashil strelka ko‘chish vektoridir. U faqat boshlang‘ich va oxirgi nuqtaga bog‘liq.	Там, где движение закончилось, ставим красный флажок: это точка B. Зелёная стрелка прямо из A в B – вектор перемещения. Он зависит только от начальной и конечной точек.	We put a red flag where the motion ended: point B. The green arrow straight from A to B is the displacement vector. It depends only on the start and end points.
+Ruletka bilan o‘lchaymiz	Измеряем рулеткой	Measuring with the tape
+Ruletkaning nol belgisini A nuqtaga qo‘yamiz va tasmani B nuqtagacha tortamiz. Aravachani chetga olib qo‘ydik, ekranidagi son saqlanadi. Lupada qizil nishon markazi qaysi chiziqqa to‘g‘ri kelganini o‘qiymiz: 1,00 m.	Ставим ноль рулетки на точку A и тянем ленту до точки B. Тележку отодвинули в сторону, число на экране сохранилось. Через лупу читаем, на какое деление попал центр красной метки: 1,00 м.	We put the zero of the tape at A and pull it to B. The cart has been moved aside; its screen keeps the reading. Through the magnifier we read the line at the centre of the red target: 1.00 m.
+Hisob bilan tekshiramiz	Проверяем расчётом	Checking by calculation
+Ko‘chish proyeksiyalari 0,80 m va 0,60 m. Pifagor teoremasiga ko‘ra ko‘chish moduli 1,00 m. Ruletka ham shuni ko‘rsatdi. Yo‘l 1,40 m, ko‘chish moduli 1,00 m: ular teng emas.	Проекции перемещения 0,80 м и 0,60 м. По теореме Пифагора модуль перемещения 1,00 м. То же показала рулетка. Путь 1,40 м, модуль перемещения 1,00 м: они не равны.	The displacement components are 0.80 m and 0.60 m. By Pythagoras’ theorem the magnitude is 1.00 m, just as the tape showed. The distance is 1.40 m and the displacement 1.00 m: they are not equal.
+Aravacha boshlang‘ich nuqtaga qaytsa	Если тележка вернётся в начало	If the cart returns to the start
+Aravacha to‘g‘ri A nuqtaga qaytdi. Hodometr 2,40 m ni ko‘rsatdi, chunki yo‘l kamaymaydi. Boshlang‘ich va oxirgi nuqta ustma-ust tushdi, demak ko‘chish nolga teng.	Тележка вернулась прямо в точку A. Одометр показал 2,40 м, потому что путь не уменьшается. Начальная и конечная точки совпали, значит, перемещение равно нулю.	The cart went straight back to A. The odometer shows 2.40 m because distance never decreases. The start and end points coincide, so the displacement is zero.
+Endi navbat sizga	Теперь ваша очередь	Now it is your turn
+Siz endi tajribani o‘zingiz bajarasiz: yo‘lni tanlaysiz, faraz yozasiz, hodometr va ruletkani o‘qiysiz, natijani jadvalga kiritasiz. Tizim javobni aytmaydi, faqat xatoni ko‘rsatadi.	Теперь вы проводите опыт сами: выбираете маршрут, записываете гипотезу, читаете одометр и рулетку, заносите результат в таблицу. Система не называет ответ, а только указывает на ошибку.	Now you carry out the experiment yourself: choose a route, state a hypothesis, read the odometer and tape, and enter the result in the table. The system does not give the answer; it only points out mistakes.
+To‘liq ekran	На весь экран	Full screen
+Jadval	Таблица	Table
+Yo‘lning ko‘chish moduliga bog‘liqligi grafigi. Sonlar jadvalda berilgan.	График пути и модуля перемещения. Числа даны в таблице.	Graph of distance against magnitude of displacement. The numbers are in the table.
+Jadval nusxasi xotiraga ham olindi. Fayl yuklanmasa, uni Excelga joylang.	Копия таблицы сохранена и в буфере. Если файл не скачался, вставьте её в Excel.	A copy of the table is also on the clipboard. If the file did not download, paste it into Excel.
+■ To‘xtatish	■ Остановить	■ Stop
+qurilma ovozi	голос устройства	device voice
+ovozsiz, faqat matn	без звука, только текст	no sound, text only

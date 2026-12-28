@@ -1,35 +1,25 @@
-# 9-sinf Fizika — interaktiv ovozli elektron darslik
+# Fizika 9: yangi avlod darsligi, 52 mavzu
 
-Umumiy o‘rta ta’lim maktablarining 9-sinf o‘quvchilari uchun xalqaro talablar (Cambridge IGCSE Physics 0625, PISA) asosidagi elektron darslik. Dizayn va tuzilma «[Umumiy fizika](https://github.com/Dadaxon82/Umumiy-fizika)» darsligi asosida.
+Holat: **foydalanuvchi ko‘rib chiqishi uchun tayyor.** 6 bob, 52 mavzu; har mavzuda uch sahifa: mavzu bayoni, mashq daftari, masalalar. O‘qituvchi uchun alohida `oqituvchi.html`.
 
-## Tarkibi
+## Ochish
+`index.html` faylini Chrome yoki Edge brauzerida oching. Internet kerak emas.
 
-O‘zbekiston umumiy o‘rta ta’limining yangi 9-sinf fizika dasturi bo‘yicha 70 soatlik kurs (6 bob), har bir dars Cambridge IGCSE Physics (0625) bo‘limlariga bog‘langan.
+## Qayta yig‘ish
+1. `npm install`
+2. `pip install bpy beautifulsoup4` (`bpy` faqat rasm va modelni qayta yasash uchun)
+3. `npm run build` (tur tekshiruvi, fizika sinovlari, laboratoriya, sahifalar)
+4. Brauzer sinovi: `CHROME=/yo‘l/chrome node tools/sinov.cjs 2d`, keyin `3d`; 1.1 topshiriqlari: `node tools/sinov-topshiriq.cjs 2d uz` (yoki `3d`, `ru`, `en`; playwright kerak); 1.2 dan keyingi mavzu: `node tools/sinov2.cjs 2-5 3d`
+5. Matn o‘zgarsa, ovozlar: `python tools/ovoz.py MODELLAR_PAPKASI` (avval `--matn` bilan o‘qilishini tekshiring); 1.2 dan keyingi mavzular uchun `tools/ovoz2.py`
+6. Yangi fotosurat: `gen/mavzular/fotoroyxat.py` ga yozing, `python3 tools/fotolar2.py ASL_SURATLAR_PAPKASI`, keyin mavzu matnida `@nom`
 
-| Bo‘lim | Fayllar |
-|---|---|
-| Bosh sahifa: boblar, darslar, laboratoriya ishlari, testlar, muallif | `index.html` |
-| Annotatsiya, tuzilma, xalqaro talablarga muvofiqlik, manbalar, tematik reja | `annotatsiya.html` |
-| 70 ta dars: yangi mavzu (nazariya, misollar, interaktiv 2D/3D model, tipik xatolar, test, savollar, atamalar kartochkalari, o‘qituvchi uchun 45 daqiqalik reja), masalalar yechish, laboratoriya va amaliy ishlar, BSB/ChSB nazoratlari | `mavzu1.html` … `mavzu70.html` |
-| Laboratoriya ishlariga kirish: o‘lchash, xatoliklar, xavfsizlik, hisobot | `laboratoriya.html` |
-| Chorak kirish (diagnostik) testlari, har biri 30 savol | `chorak1.html` … `chorak4.html` |
-| Interaktiv 3D modellar (Umumiy fizika darsligidan) | `*-modellari.html` |
+## Papkalar
+- `gen/`: mavzu matni, masalalar, tarjimalar. `gen/mavzular/m1_1.py` 1.1-mavzu, `t1_1.py` 14 ta topshiriq, `izohlar.py` xato izohlari, `fotolar.py` fotosuratlar manbasi. `gen/mavzular/t/N_M.py` qolgan 51 mavzu (matn, topshiriqlar, sahnalar), `fotoroyxat.py` ularning fotosuratlari.
+- `src/masala`: yechim tekshirgichi, muharrir va topshiriq sahnalari; `src/math`: formula tahlilchisi (eval ishlatilmaydi).
+- `js/ovoz/`: tayyor yozuvlar va gaplar vaqti; `img/foto/`: haqiqiy fotosuratlar; `js/model/m-*.js`: topshiriq modellari.
+- `src/physics`: hisob, `src/scene`: 3D va 2D ko‘rinish, `src/ui`: namoyish va mustaqil ish.
+- `blender/`: jihozlar manbasi va `lab-1-1.blend`; `js/model/lab-1-1.glb` shundan olingan.
+- `dalil/sinov.txt`: oxirgi sinov yozuvi. Natijalar jadvali `manbalar.html` sahifasida.
 
-Boblar: I. Molekulyar-kinetik nazariya asoslari (1–15) · II. Termodinamika asoslari (16–29) · III. Issiqlik dvigatellari (30–35) · IV. Suyuqlik va qattiq jismlarning xossalari. Agregat holatlar (36–50) · V. Optika (51–66) · VI. Fizika va zamonaviy dunyo (67–70).
-
-## Sahifalarni yaratish
-
-HTML sahifalar generatordan olinadi — ularni qo‘lda tahrirlamang:
-
-```
-python3 gen/build.py .          # sahifalarni yaratish
-python3 tools/check_pages.py .  # havolalarni tekshirish
-```
-
-- `gen/bob1.py` … `gen/bob5.py` — darslar mazmuni (nazariya, misollar, testlar, laboratoriya ishlari)
-- `gen/testlar.py` — nazorat va chorak testlari banki; `gen/kartochka.py` — atamalar kartochkalari
-- `gen/modellar.py` — 2D/3D interaktiv modellar sozlamalari
-- `gen/build.py` — sahifa shablonlari
-- `gen/alifbo.py` — matnni yangi o‘zbek lotin alifbosiga o‘tkazish (Ö, Ğ, Ş, Ç)
-
-Litsenziya: matn — CC BY-NC-SA 4.0 (`LICENSE`), kod — MIT (`LICENSE-CODE`).
+## Ma’lum cheklovlar
+Ma’lumotlar 2026-yil dekabrdagi manbalarga tayanadi. Haqiqiy telefon, Safari va Firefox sinalmagan. Ovozlar sun’iy; o‘zbekcha ovoz modeli faqat notijorat foydalanishga ruxsat beradi. Mutaxassis ekspertizasi o‘tkazilmagan. Ruscha va inglizcha matnni tarjimon ko‘rmagan.

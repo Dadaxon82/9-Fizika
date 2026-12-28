@@ -13,6 +13,8 @@ _word = re.compile(r"[A-Za-zÀ-ž‘ʻ’'`]+")
 
 
 def _conv_word(w):
+    if w == "CH":  # kimyoviy formula: CH₄
+        return w
     if w.split("’")[0].lower().strip("‘ʻ'`") in EXCEPT:
         return w
     w = _o.sub(lambda m: {"o": "ö", "O": "Ö", "g": "ğ", "G": "Ğ"}[m.group(1)], w)

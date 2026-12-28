@@ -1,0 +1,55 @@
+START = FINISH	СТАРТ = ФИНИШ	START = FINISH
+Belgi markazdan ko‘proq siljidi, chunki u balandga ham ko‘tarildi.	Метка сместилась больше, чем центр, потому что она ещё и поднялась.	The mark moved farther than the centre because it also rose.
+Bir marta to‘liq aylanganda markaz 2,2 m siljiydi, yarmi 1,1 m.	За полный оборот центр смещается на 2,2 м, половина – 1,1 м.	In a full turn the centre moves 2.2 m; half of that is 1.1 m.
+Birliklar mos, o‘tkazish shart emas.	Единицы согласованы, переводить не нужно.	The units match; no conversion is needed.
+Hamma bo‘laklar qo‘shiladi.	Складываются все участки.	All parts are added.
+Ikki aylana 800 m, yarim aylana 200 m.	Два круга – 800 м, половина круга – 200 м.	Two laps are 800 m and half a lap is 200 m.
+Ikkita son, birligi va xatosi bilan; yo‘l ko‘chish modulidan kichik emas.	Два числа с единицей и погрешностью; путь не меньше модуля перемещения.	Two numbers with unit and uncertainty; distance is not less than the magnitude of displacement.
+Kasrning maxraji nol bo‘lsa nima bo‘ladi?	Что будет, если знаменатель дроби равен нулю?	What happens if the denominator of a fraction is zero?
+Marsoxod har kuni yurmaydi: u tosh va tuproqni ham tekshiradi, shuning uchun son kichik.	Марсоход едет не каждый день: он изучает камни и грунт, поэтому число небольшое.	The rover does not drive every day: it also studies rocks and soil, so the number is small.
+Masalan, to‘g‘ri chiziqda 1,5 m oldinga va 0,5 m orqaga: yo‘l 2,0 m, ko‘chish 1,0 m.	Например, по прямой 1,5 м вперёд и 0,5 м назад: путь 2,0 м, перемещение 1,0 м.	For example, 1.5 m forward and 0.5 m back in a straight line: distance 2.0 m, displacement 1.0 m.
+Mashina qaysi tomonga burilganini g‘ildirak aylanishlari sonidan bilsa bo‘ladimi?	Можно ли по числу оборотов колеса узнать, куда повернула машина?	Can the number of wheel turns tell you which way the car turned?
+Nisbat birdan kichik bo‘la olmaydi.	Отношение не может быть меньше единицы.	The ratio cannot be less than one.
+Orqaga qaytgan bo‘lak yo‘lni va ko‘chishni qanday o‘zgartiradi?	Как обратный участок меняет путь и перемещение?	How does the return part change distance and displacement?
+Qaysi biri burilishlarga bog‘liq?	Что из них зависит от поворотов?	Which of them depends on turns?
+Shimol va janubga yurishlar bir-birini yo‘qotdi.	Движения на север и на юг взаимно уничтожились.	The walks north and south cancelled out.
+Siz haqiqatda qaysi chiziq bo‘ylab yurdingiz?	По какой линии вы шли на самом деле?	Along which line did you actually walk?
+To‘g‘ri chiziqda qaytmasdan yurganda yo‘l ko‘chish moduliga teng.	При движении по прямой без возвращения путь равен модулю перемещения.	For straight motion without turning back, distance equals the magnitude of displacement.
+To‘g‘ri yo‘lda 1; burchaklida 1,4; yarim aylanada 1,57; borib qaytishda 3,8. To‘liq aylanada ko‘chish nol, nolga bo‘lib bo‘lmaydi.	По прямой 1; с поворотом 1,4; по полуокружности 1,57; туда и обратно 3,8. Для полной окружности перемещение равно нулю, а на ноль делить нельзя.	Straight 1; with a turn 1.4; semicircle 1.57; forward and back 3.8. For a full circle the displacement is zero, and we cannot divide by zero.
+U faqat g‘ildirak aylanishini sanaydi, yo‘nalishni bilmaydi.	Он считает только обороты колеса и не знает направления.	It only counts wheel turns and does not know the direction.
+Yonilg‘i va vaqt yo‘lga bog‘liq, shuning uchun yo‘l bo‘yicha hisoblash asosli. Ortiqcha aylanib yurish xavfi bor, shuning uchun reja oldindan ko‘rsatilishi kerak.	Топливо и время зависят от пути, поэтому расчёт по пути обоснован. Есть риск лишних объездов, поэтому маршрут нужно показать заранее.	Fuel and time depend on distance, so charging by distance is reasonable. There is a risk of unnecessary detours, so the route should be shown in advance.
+Yo‘l trayektoriya uzunligi, ko‘chish boshlang‘ich nuqtadan oxirgisiga yo‘nalgan vektor.	Путь – длина траектории, перемещение – вектор из начальной точки в конечную.	Distance is the length of the trajectory; displacement is a vector from the initial to the final point.
+Yo‘lovchi ham, haydovchi ham nimani yo‘qotishi mumkin?	Что могут потерять и пассажир, и водитель?	What could both the passenger and the driver lose?
+Yo‘lovchi noldan o‘tdi: 3 m va 5 m, jami 8 m.	Пассажир прошёл через ноль: 3 м и 5 м, всего 8 м.	The passenger passed zero: 3 m and 5 m, 8 m in total.
+belgi ko‘chishi	перемещение метки	displacement of the mark
+bir kunlik o‘rtacha yo‘l	средний путь за один день	average distance per day
+faqat bitta shartni bajarish.	выполнено только одно условие.	meeting only one of the conditions.
+faqat «menimcha» deyish.	сказать только «я так думаю».	only saying “I think so”.
+hodometr buzuq deb tushuntirish.	объяснение, что одометр сломан.	explaining that the odometer is broken.
+ikkala shart hisob bilan tekshirilgan.	оба условия проверены расчётом.	both conditions checked by calculation.
+ikkala son metrda, xato yozilgan.	оба числа в метрах, погрешность указана.	both numbers in metres, uncertainty given.
+ikkala ta’rif va «vektor» so‘zi bor.	есть оба определения и слово «вектор».	both definitions and the word “vector” are present.
+ikkalasini ham «masofa» deb yozish.	назвать и то и другое «расстоянием».	calling both of them just “length”.
+kamida ikkita dalil, bittasi qarshi tomon fikri.	не менее двух аргументов, один – мнение другой стороны.	at least two arguments, one from the opposing view.
+ko‘chish moduli	модуль перемещения	magnitude of displacement
+markaz ko‘chishi	перемещение центра	displacement of the centre
+nisbat = s : |Δr⃗|	отношение = s : |Δr⃗|	ratio = s : |Δr⃗|
+nol holatida nisbatni 0 deb yozish.	записать, что при нуле отношение равно 0.	writing the ratio as 0 in the zero case.
+r = 35 cm, yarim aylanish	r = 35 см, пол-оборота	r = 35 cm, half a turn
+s : |Δr⃗| nisbati	отношение s : |Δr⃗|	the ratio s : |Δr⃗|
+s = 45,22 km, N = 2006 kun	s = 45,22 км, N = 2006 дней	s = 45.22 km, N = 2006 days
+shimolga 3 km, janubga 3 km, sharqqa 4 km	на север 3 км, на юг 3 км, на восток 4 км	3 km north, 3 km south, 4 km east
+tartib to‘g‘ri va nol holati izohlangan.	порядок верный, случай нуля объяснён.	the order is right and the zero case is explained.
+yarim aylana uzunligi = πr	длина полуокружности = πr	length of a semicircle = πr
+yo‘lni partalar ustidan to‘g‘ri o‘lchash.	измерить путь напрямую над партами.	measuring the distance straight over the desks.
+yo‘nalish yo‘qligi aytilgan.	сказано, что нет направления.	states that direction is missing.
+Δx = 1,10 m; belgi pastdan tepaga o‘tdi	Δx = 1,10 м; метка перешла снизу вверх	Δx = 1.10 m; the mark moved from bottom to top
+Δx = 8 m, orqaga qaytmagan	Δx = 8 м, назад не возвращался	Δx = 8 m, no turning back
+[1-bo‘lim]	[Раздел 1]	[Section 1]
+[2-bo‘lim]	[Раздел 2]	[Section 2]
+[3-bo‘lim]	[Раздел 3]	[Section 3]
+[4-bo‘lim]	[Раздел 4]	[Section 4]
+[5-bo‘lim]	[Раздел 5]	[Section 5]
+[8-bo‘lim]	[Раздел 8]	[Section 8]
+[11-bo‘lim]	[Раздел 11]	[Section 11]
+[12-bo‘lim]	[Раздел 12]	[Section 12]

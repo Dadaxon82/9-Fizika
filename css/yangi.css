@@ -1,0 +1,15 @@
+/* 52 mavzuli yangi darslikka xos bloklar */
+.bob52 { margin:1.1rem 0; padding:1.1rem 1.2rem; border:1px solid var(--line); border-radius:18px; background:var(--card, transparent); }
+.bob52 > h3 { margin:.1rem 0 .3rem; } .bob52 .mv { list-style:none; margin:.8rem 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr)); gap:.7rem; }
+.mv > li { padding:.75rem .9rem; border:1px solid var(--line); border-radius:14px; } .mv > li.tayyor { border-color:var(--accent,#1d6fd6); box-shadow:inset 4px 0 0 var(--accent,#1d6fd6); }
+.mv h4 { margin:0 0 .15rem; font-size:1.02rem; line-height:1.35; } .mv p { margin:0 0 .45rem; font-size:.88rem; }
+.uch { display:flex; flex-wrap:wrap; gap:.4rem; margin:0; padding:0; list-style:none; } .uch li { margin:0; } .uch a, .uch span { display:inline-flex; align-items:center; min-height:44px; padding:.3rem .75rem; border-radius:10px; font-size:.86rem; font-weight:600; border:1px solid var(--line); }
+.uch a { background:var(--accent,#1d6fd6); border-color:transparent; color:#fff; text-decoration:none; } .uch a:hover, .uch a:focus-visible { text-decoration:underline; } .uch span { border-style:dashed; opacity:.82; }
+.xar { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem; margin:.8rem 0; padding:0; } .xar li { flex:1 1 150px; margin:0; padding:.7rem .8rem; border:1px solid var(--line); border-radius:12px; } .xar b { display:block; font-size:.8rem; opacity:.8; }
+.boshrasm { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:1.6rem; align-items:center; } .boshrasm figure { margin:0; } .boshrasm img { display:block; width:100%; height:auto; border-radius:18px; } @media (max-width:860px) { .boshrasm { grid-template-columns:minmax(0,1fr); } }
+.jr figcaption { overflow-wrap:anywhere; } .rang-u { font-size:.78rem; opacity:.85; }
+.toc ol { max-height:70vh; overflow:auto; }
+.vk { font-style:normal; position:relative; display:inline-block; line-height:1; padding-top:.18em; } .vk::before { content:"→"; position:absolute; left:0; right:0; top:-.52em; text-align:center; font-size:.72em; line-height:1; }
+.doc-sec figure.jr { max-width:none; width:100%; } .doc-sec .uch, .doc-sec .mv, .doc-sec .xar { padding-left:0; margin-left:0; }
+.ans-row input[type=text] { min-width:min(100%,300px); }
+.doc-sec figure.jr svg { position:absolute; inset:0; width:100%; height:100%; max-width:none; margin:0; padding:0; background:none; border-radius:0; }

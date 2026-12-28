@@ -1,0 +1,373 @@
+2026-12-26. Google Chrome, kompyuter (telefon, Safari, Firefox sinalmagan).
+
+== Tur tekshiruvi, birlik testlar, yig‘ish
+tsc: xatosiz
+# tests 30
+# pass 30
+# fail 0
+6 sahifa; 1421 matn birligi; tarjimasiz: 0
+
+== Laboratoriya, 2D
+O‘TDI  ikkinchi rejim namoyishdan oldin yopiq
+O‘TDI  ovozni o‘chirish
+O‘TDI  namoyish 11 qadamni o‘zi oxirigacha ko‘rsatib, boshlang‘ich holatga qaytdi
+O‘TDI  togri: farazsiz yurmaydi
+O‘TDI  pauzada vaqt to‘xtaydi
+O‘TDI  togri: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  burchak: noto‘g‘ri o‘qish qabul qilinmaydi
+O‘TDI  burchak: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  aylana: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  ozim: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  o‘z yo‘li topshirig‘i (1,60 / 0,80) bajarildi
+O‘TDI  CSV: 4 qator va sarlavha
+O‘TDI  sahifa qayta ochilganda jadval saqlangan
+O‘TDI  test natijasi 10/10
+O‘TDI  1-band taxmini tekshirildi
+O‘TDI  1-band yangi masala
+O‘TDI  2-band taxmini tekshirildi
+O‘TDI  2-band yangi masala
+O‘TDI  3-band taxmini tekshirildi
+O‘TDI  3-band yangi masala
+O‘TDI  konsolda xato yo‘q: 
+
+== Laboratoriya, 3D
+O‘TDI  ikkinchi rejim namoyishdan oldin yopiq
+O‘TDI  ovozni o‘chirish
+O‘TDI  namoyish 11 qadamni o‘zi oxirigacha ko‘rsatib, boshlang‘ich holatga qaytdi
+O‘TDI  togri: farazsiz yurmaydi
+O‘TDI  pauzada vaqt to‘xtaydi
+O‘TDI  togri: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  burchak: noto‘g‘ri o‘qish qabul qilinmaydi
+O‘TDI  burchak: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  aylana: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  ozim: to‘g‘ri o‘qish jadvalga yozildi
+O‘TDI  o‘z yo‘li topshirig‘i (1,60 / 0,80) bajarildi
+O‘TDI  CSV: 4 qator va sarlavha
+O‘TDI  sahifa qayta ochilganda jadval saqlangan
+O‘TDI  konsolda xato yo‘q: 
+
+== 14 topshiriq, 3D, UZ
+O‘TDI  D1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D1/Δx: tipik xato «Δx = x1 - x2» o‘z izohini oldi
+O‘TDI  D1/Δx: yordam
+O‘TDI  D1/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1/s: tipik xato «s = x2» o‘z izohini oldi
+O‘TDI  D1/s: yordam
+O‘TDI  D1/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1: o‘xshash yangi vaziyat ochildi
+O‘TDI  D2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D2/s: tipik xato «s = L/n» o‘z izohini oldi
+O‘TDI  D2/s: yordam
+O‘TDI  D2/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D2: o‘xshash yangi vaziyat ochildi
+O‘TDI  D3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D3/s: tipik xato «s = √(a²+b²)» o‘z izohini oldi
+O‘TDI  D3/s: yordam
+O‘TDI  D3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3/Δr: tipik xato «Δr = a + b» o‘z izohini oldi
+O‘TDI  D3/Δr: yordam
+O‘TDI  D3/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3: o‘xshash yangi vaziyat ochildi
+O‘TDI  D4: ovozli shart (yozuv), subtitr 6/6
+O‘TDI  D4/s: tipik xato «s = h·n2 + h·n3» o‘z izohini oldi
+O‘TDI  D4/s: yordam
+O‘TDI  D4/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4/Δy: tipik xato «Δy = h·n3» o‘z izohini oldi
+O‘TDI  D4/Δy: yordam
+O‘TDI  D4/Δy: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4: o‘xshash yangi vaziyat ochildi
+O‘TDI  D5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D5/Δr: tipik xato «Δr = √(x2²+y2²)» o‘z izohini oldi
+O‘TDI  D5/Δr: yordam
+O‘TDI  D5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D5: o‘xshash yangi vaziyat ochildi
+O‘TDI  D6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D6/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  D6/s: yordam
+O‘TDI  D6/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6/Δr: tipik xato «Δr = πR» o‘z izohini oldi
+O‘TDI  D6/Δr: yordam
+O‘TDI  D6/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6: o‘xshash yangi vaziyat ochildi
+O‘TDI  mashq-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  mashq-1-1.html: natijalar saqlandi
+O‘TDI  M1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M1: javobsiz tekshiruv yo‘l-yo‘riq beradi
+O‘TDI  M1: to‘liq javob qabul qilindi
+O‘TDI  M2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M2/Δr: tipik xato «Δr = Δx + Δy» o‘z izohini oldi
+O‘TDI  M2/Δr: yordam
+O‘TDI  M2/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2/k: tipik xato «k = √(Δx²+Δy²)/s» o‘z izohini oldi
+O‘TDI  M2/k: yordam
+O‘TDI  M2/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2: o‘xshash yangi vaziyat ochildi
+O‘TDI  M3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M3/s: tipik xato «s = x3 - x1» o‘z izohini oldi
+O‘TDI  M3/s: yordam
+O‘TDI  M3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3/Δx: tipik xato «Δx = x2 - x1» o‘z izohini oldi
+O‘TDI  M3/Δx: yordam
+O‘TDI  M3/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3: o‘xshash yangi vaziyat ochildi
+O‘TDI  M5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M5/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  M5/s: yordam
+O‘TDI  M5/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5/Δr: tipik xato «Δr = 2πR·t/T» o‘z izohini oldi
+O‘TDI  M5/Δr: yordam
+O‘TDI  M5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5: o‘xshash yangi vaziyat ochildi
+O‘TDI  M4: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M4/Δx: tipik xato «Δx = 2πr» o‘z izohini oldi
+O‘TDI  M4/Δx: yordam
+O‘TDI  M4/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4/Δr: tipik xato «Δr = πr» o‘z izohini oldi
+O‘TDI  M4/Δr: yordam
+O‘TDI  M4/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4: o‘xshash yangi vaziyat ochildi
+O‘TDI  M6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M6/q: tipik xato «q = N/s» o‘z izohini oldi
+O‘TDI  M6/q: yordam
+O‘TDI  M6/q: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6/k: tipik xato «k = s/(N·d)» o‘z izohini oldi
+O‘TDI  M6/k: yordam
+O‘TDI  M6/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6: o‘xshash yangi vaziyat ochildi
+O‘TDI  M7: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M7/Δr: tipik xato «Δr = √(Δx²+Δy²)» o‘z izohini oldi
+O‘TDI  M7/Δr: yordam
+O‘TDI  M7/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M7: o‘xshash yangi vaziyat ochildi
+O‘TDI  M8: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M8/a: tipik xato «a = s - Δx» o‘z izohini oldi
+O‘TDI  M8/a: yordam
+O‘TDI  M8/a: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8/b: tipik xato «b = s - Δx» o‘z izohini oldi
+O‘TDI  M8/b: yordam
+O‘TDI  M8/b: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8: o‘xshash yangi vaziyat ochildi
+O‘TDI  masala-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  masala-1-1.html: natijalar saqlandi
+O‘TDI  konsolda xato yo‘q: 
+
+== 14 topshiriq, 3D, EN
+O‘TDI  D1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D1/Δx: tipik xato «Δx = x1 - x2» o‘z izohini oldi
+O‘TDI  D1/Δx: yordam
+O‘TDI  D1/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1/s: tipik xato «s = x2» o‘z izohini oldi
+O‘TDI  D1/s: yordam
+O‘TDI  D1/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1: o‘xshash yangi vaziyat ochildi
+O‘TDI  D2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D2/s: tipik xato «s = L/n» o‘z izohini oldi
+O‘TDI  D2/s: yordam
+O‘TDI  D2/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D2: o‘xshash yangi vaziyat ochildi
+O‘TDI  D3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D3/s: tipik xato «s = √(a²+b²)» o‘z izohini oldi
+O‘TDI  D3/s: yordam
+O‘TDI  D3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3/Δr: tipik xato «Δr = a + b» o‘z izohini oldi
+O‘TDI  D3/Δr: yordam
+O‘TDI  D3/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3: o‘xshash yangi vaziyat ochildi
+O‘TDI  D4: ovozli shart (yozuv), subtitr 6/6
+O‘TDI  D4/s: tipik xato «s = h·n2 + h·n3» o‘z izohini oldi
+O‘TDI  D4/s: yordam
+O‘TDI  D4/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4/Δy: tipik xato «Δy = h·n3» o‘z izohini oldi
+O‘TDI  D4/Δy: yordam
+O‘TDI  D4/Δy: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4: o‘xshash yangi vaziyat ochildi
+O‘TDI  D5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D5/Δr: tipik xato «Δr = √(x2²+y2²)» o‘z izohini oldi
+O‘TDI  D5/Δr: yordam
+O‘TDI  D5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D5: o‘xshash yangi vaziyat ochildi
+O‘TDI  D6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D6/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  D6/s: yordam
+O‘TDI  D6/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6/Δr: tipik xato «Δr = πR» o‘z izohini oldi
+O‘TDI  D6/Δr: yordam
+O‘TDI  D6/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6: o‘xshash yangi vaziyat ochildi
+O‘TDI  mashq-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  mashq-1-1.html: natijalar saqlandi
+O‘TDI  M1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M1: javobsiz tekshiruv yo‘l-yo‘riq beradi
+O‘TDI  M1: to‘liq javob qabul qilindi
+O‘TDI  M2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M2/Δr: tipik xato «Δr = Δx + Δy» o‘z izohini oldi
+O‘TDI  M2/Δr: yordam
+O‘TDI  M2/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2/k: tipik xato «k = √(Δx²+Δy²)/s» o‘z izohini oldi
+O‘TDI  M2/k: yordam
+O‘TDI  M2/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2: o‘xshash yangi vaziyat ochildi
+O‘TDI  M3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M3/s: tipik xato «s = x3 - x1» o‘z izohini oldi
+O‘TDI  M3/s: yordam
+O‘TDI  M3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3/Δx: tipik xato «Δx = x2 - x1» o‘z izohini oldi
+O‘TDI  M3/Δx: yordam
+O‘TDI  M3/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3: o‘xshash yangi vaziyat ochildi
+O‘TDI  M5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M5/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  M5/s: yordam
+O‘TDI  M5/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5/Δr: tipik xato «Δr = 2πR·t/T» o‘z izohini oldi
+O‘TDI  M5/Δr: yordam
+O‘TDI  M5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5: o‘xshash yangi vaziyat ochildi
+O‘TDI  M4: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M4/Δx: tipik xato «Δx = 2πr» o‘z izohini oldi
+O‘TDI  M4/Δx: yordam
+O‘TDI  M4/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4/Δr: tipik xato «Δr = πr» o‘z izohini oldi
+O‘TDI  M4/Δr: yordam
+O‘TDI  M4/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4: o‘xshash yangi vaziyat ochildi
+O‘TDI  M6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M6/q: tipik xato «q = N/s» o‘z izohini oldi
+O‘TDI  M6/q: yordam
+O‘TDI  M6/q: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6/k: tipik xato «k = s/(N·d)» o‘z izohini oldi
+O‘TDI  M6/k: yordam
+O‘TDI  M6/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6: o‘xshash yangi vaziyat ochildi
+O‘TDI  M7: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M7/Δr: tipik xato «Δr = √(Δx²+Δy²)» o‘z izohini oldi
+O‘TDI  M7/Δr: yordam
+O‘TDI  M7/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M7: o‘xshash yangi vaziyat ochildi
+O‘TDI  M8: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M8/a: tipik xato «a = s - Δx» o‘z izohini oldi
+O‘TDI  M8/a: yordam
+O‘TDI  M8/a: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8/b: tipik xato «b = s - Δx» o‘z izohini oldi
+O‘TDI  M8/b: yordam
+O‘TDI  M8/b: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8: o‘xshash yangi vaziyat ochildi
+O‘TDI  masala-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  masala-1-1.html: natijalar saqlandi
+O‘TDI  konsolda xato yo‘q: 
+
+== 14 topshiriq, 2D, RU
+O‘TDI  D1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D1/Δx: tipik xato «Δx = x1 - x2» o‘z izohini oldi
+O‘TDI  D1/Δx: yordam
+O‘TDI  D1/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1/s: tipik xato «s = x2» o‘z izohini oldi
+O‘TDI  D1/s: yordam
+O‘TDI  D1/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D1: o‘xshash yangi vaziyat ochildi
+O‘TDI  D2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D2/s: tipik xato «s = L/n» o‘z izohini oldi
+O‘TDI  D2/s: yordam
+O‘TDI  D2/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D2: o‘xshash yangi vaziyat ochildi
+O‘TDI  D3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D3/s: tipik xato «s = √(a²+b²)» o‘z izohini oldi
+O‘TDI  D3/s: yordam
+O‘TDI  D3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3/Δr: tipik xato «Δr = a + b» o‘z izohini oldi
+O‘TDI  D3/Δr: yordam
+O‘TDI  D3/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D3: o‘xshash yangi vaziyat ochildi
+O‘TDI  D4: ovozli shart (yozuv), subtitr 6/6
+O‘TDI  D4/s: tipik xato «s = h·n2 + h·n3» o‘z izohini oldi
+O‘TDI  D4/s: yordam
+O‘TDI  D4/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4/Δy: tipik xato «Δy = h·n3» o‘z izohini oldi
+O‘TDI  D4/Δy: yordam
+O‘TDI  D4/Δy: to‘g‘ri yechim qabul qilindi
+O‘TDI  D4: o‘xshash yangi vaziyat ochildi
+O‘TDI  D5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D5/Δr: tipik xato «Δr = √(x2²+y2²)» o‘z izohini oldi
+O‘TDI  D5/Δr: yordam
+O‘TDI  D5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D5: o‘xshash yangi vaziyat ochildi
+O‘TDI  D6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  D6/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  D6/s: yordam
+O‘TDI  D6/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6/Δr: tipik xato «Δr = πR» o‘z izohini oldi
+O‘TDI  D6/Δr: yordam
+O‘TDI  D6/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  D6: o‘xshash yangi vaziyat ochildi
+O‘TDI  mashq-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  mashq-1-1.html: natijalar saqlandi
+O‘TDI  M1: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M1: javobsiz tekshiruv yo‘l-yo‘riq beradi
+O‘TDI  M1: to‘liq javob qabul qilindi
+O‘TDI  M2: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M2/Δr: tipik xato «Δr = Δx + Δy» o‘z izohini oldi
+O‘TDI  M2/Δr: yordam
+O‘TDI  M2/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2/k: tipik xato «k = √(Δx²+Δy²)/s» o‘z izohini oldi
+O‘TDI  M2/k: yordam
+O‘TDI  M2/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M2: o‘xshash yangi vaziyat ochildi
+O‘TDI  M3: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M3/s: tipik xato «s = x3 - x1» o‘z izohini oldi
+O‘TDI  M3/s: yordam
+O‘TDI  M3/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3/Δx: tipik xato «Δx = x2 - x1» o‘z izohini oldi
+O‘TDI  M3/Δx: yordam
+O‘TDI  M3/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M3: o‘xshash yangi vaziyat ochildi
+O‘TDI  M5: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M5/s: tipik xato «s = 2πR» o‘z izohini oldi
+O‘TDI  M5/s: yordam
+O‘TDI  M5/s: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5/Δr: tipik xato «Δr = 2πR·t/T» o‘z izohini oldi
+O‘TDI  M5/Δr: yordam
+O‘TDI  M5/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M5: o‘xshash yangi vaziyat ochildi
+O‘TDI  M4: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M4/Δx: tipik xato «Δx = 2πr» o‘z izohini oldi
+O‘TDI  M4/Δx: yordam
+O‘TDI  M4/Δx: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4/Δr: tipik xato «Δr = πr» o‘z izohini oldi
+O‘TDI  M4/Δr: yordam
+O‘TDI  M4/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M4: o‘xshash yangi vaziyat ochildi
+O‘TDI  M6: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M6/q: tipik xato «q = N/s» o‘z izohini oldi
+O‘TDI  M6/q: yordam
+O‘TDI  M6/q: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6/k: tipik xato «k = s/(N·d)» o‘z izohini oldi
+O‘TDI  M6/k: yordam
+O‘TDI  M6/k: to‘g‘ri yechim qabul qilindi
+O‘TDI  M6: o‘xshash yangi vaziyat ochildi
+O‘TDI  M7: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M7/Δr: tipik xato «Δr = √(Δx²+Δy²)» o‘z izohini oldi
+O‘TDI  M7/Δr: yordam
+O‘TDI  M7/Δr: to‘g‘ri yechim qabul qilindi
+O‘TDI  M7: o‘xshash yangi vaziyat ochildi
+O‘TDI  M8: ovozli shart (yozuv), subtitr 5/5
+O‘TDI  M8/a: tipik xato «a = s - Δx» o‘z izohini oldi
+O‘TDI  M8/a: yordam
+O‘TDI  M8/a: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8/b: tipik xato «b = s - Δx» o‘z izohini oldi
+O‘TDI  M8/b: yordam
+O‘TDI  M8/b: to‘g‘ri yechim qabul qilindi
+O‘TDI  M8: o‘xshash yangi vaziyat ochildi
+O‘TDI  masala-1-1.html: faqat bitta 3D oyna ochiq
+O‘TDI  masala-1-1.html: natijalar saqlandi
+O‘TDI  konsolda xato yo‘q: 
+
+== Sahifalar ochilishi: 5 kenglik, 3 til, 6 sahifa
+90 ochilish 0 xato
+2026-12-26: 5 xonali kasrlar ovozda o‘qilmay qolgan edi (4.7), tools/nutq.py tuzatildi; 4-8 va 5-1 brauzer 3D: 60 tekshiruvdan, xatosiz.
+
+== 2026-12-26, 52 mavzu, yakuniy
+tsc --noEmit: xatosiz. node --test: 82 sinov, 82 tasi o‘tdi (52 mavzuning masala yechimlari ham shu yerda).
+Brauzer (Chrome, 3D): 1.2 dan 6.4 gacha har mavzu yozilgach tools/sinov2.cjs bilan sinaldi, xatosiz. Suratlar qo‘yilgach 1-2 va 2-4 (2D) qayta sinaldi, xatosiz.
+Sahifalardagi ichki havolalar: yo‘q fayl 0. Tarjimasiz matn: 0.
+1.2–6.4 mavzularda 53 ta haqiqiy fotosurat: 47 tasi NASA arxividan, 6 tasi Wikimedia Commons’dan.
+Sinalmagan: haqiqiy telefon, Safari, Firefox, ovozni odam eshitib tekshirishi, mutaxassis ko‘rigi.
